@@ -78,7 +78,7 @@ There is no server. A GitHub Action runs the collector every two hours, writes `
 
 ## Requirements
 
-- **Node.js 20+** (22 recommended) and npm 10+.
+- **Node.js 22.12+** (24 recommended; required by Vitest 5) and npm 10+.
 - **Rust 1.94+** with the `stable-x86_64-pc-windows-msvc` toolchain.
 - **Visual Studio Build Tools** with:
   - Desktop development with C++
