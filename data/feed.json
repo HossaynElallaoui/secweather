@@ -1,8 +1,638 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:38:32.757Z",
+  "generatedAt": "2026-12-10T23:40:51.907Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_cef71ceef53a1d6da0230edd",
+      "title": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+      "summary": "## Executive summary Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Costly Unicode normalization in ASP.NET Core Identity can be triggered with crafted input to consume excessive CPU and cause a denial of service. ## Announcement Announcement for this issue can be found at https://github.com/dotnet/announcements/issues/550 ## CVSS Details - **Version:** 3.1 - **Severity:** High - **Score:** 7.5 (base score) - **Vector:**…",
+      "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-10T23:34:16.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 0,
+      "cve": "CVE-2026-133289",
+      "cwes": [],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x86",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x86",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.Extensions.Identity.Core",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.Extensions.Identity.Core",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.Extensions.Identity.Core",
+          "versions": [
+            ">= 2.3.0, <= 2.3.14"
+          ],
+          "fixedIn": [
+            "2.3.15"
+          ],
+          "ecosystem": "nuget"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_128c18783425487f283fee50",
+      "title": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+      "summary": "## Executive summary Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. MVC XML formatter registration can mishandle validation of System.Xml.Linq.XObject and System.Xml.XmlNode graphs, allowing crafted requests to consume excessive resources. ## Announcement Announcement for this issue can be found at https://github.com/dotnet/announcements/issues/551 ## CVSS Details - **Version:** 3.1 - **Severity:** Medium - **Score:** 5.3 (base score) - **Vector:**…",
+      "url": "https://github.com/advisories/GHSA-cxwx-m655-xx65",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-10T23:31:30.000Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 0,
+      "cve": "CVE-2026-133291",
+      "cwes": [],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x86",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.win-x86",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.App.Runtime.osx-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.AspNetCore.Mvc.Formatters.Xml",
+          "versions": [
+            ">= 2.3.0, <= 2.3.14"
+          ],
+          "fixedIn": [
+            "2.3.15"
+          ],
+          "ecosystem": "nuget"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8d2eb1b0a6adb5ca46842a78",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sources": [
+        "bleepingcomputer"
+      ],
+      "kind": "news",
+      "published": "2026-12-10T23:15:51.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c16d11a9b5e9171db34ddb6b",
+      "title": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+      "summary": "### Impact Node.js applications that accept connection strings from less trusted sources (e.g., the user) may share bearer tokens with the domain specified in the connection string, even if that domain is not allowed to receive these tokens. When constructing a `MongoClient`, a Node.js application may provide both an `OIDC_CALLBACK` (or `OIDC_HUMAN_CALLBACK`) and an `ENVIRONMENT`. In the situation where both a callback and environment are specified, tokens acquired from the callback may be inappropriately shared to the domain of the connection string, even if it is not in the list of…",
+      "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-10T23:11:32.000Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.9,
+      "cve": "CVE-2026-126835",
+      "cwes": [],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "mongodb",
+          "versions": [
+            ">= 6.7.0, < 7.9.0"
+          ],
+          "fixedIn": [
+            "7.9.0"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_710893f5ec1eaa516e015136",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
@@ -5517,28 +6147,6 @@
           "ecosystem": "pip"
         }
       ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2030f3a56cd3ca3258d16cb5",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "source": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sources": [
-        "bleepingcomputer"
-      ],
-      "kind": "news",
-      "published": "2026-12-09T20:57:15.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -28104,78 +28712,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_0b98759e2c81408728de434b",
-      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP SYNTEX Polylang polylang allows Code Injection.This issue affects Polylang: from n/a before 3.9.2.",
-      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP SYNTEX Polylang polylang allows Code Injection.This issue affects Polylang: from n/a before 3.9.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143982",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-05T16:18:26.460Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-143982",
-      "cwes": [
-        "CWE-80"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3a371025b85e4e94dd7f5c29",
-      "title": "Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross Site Request Forgery.This issue affects Mail Mint: from n/a before 1.32.2.",
-      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross Site Request Forgery.This issue affects Mail Mint: from n/a before 1.32.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141087",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-05T16:18:25.760Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-141087",
-      "cwes": [
-        "CWE-352"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_05886e277d6ea80e7d445199",
-      "title": "Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPFunnels: from n/a before 3.13.10.",
-      "summary": "Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPFunnels: from n/a before 3.13.10.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141061",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-05T16:18:25.003Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-141061",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -28190,7 +28726,7 @@
       },
       "github-advisories": {
         "ok": true,
-        "items": 184
+        "items": 182
       },
       "bleepingcomputer": {
         "ok": true,
@@ -28213,6 +28749,6 @@
         "items": 10
       }
     },
-    "durationMs": 85388
+    "durationMs": 11049
   }
 }
