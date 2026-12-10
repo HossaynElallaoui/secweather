@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "jenkins",
+  "technology": "jenkins",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.jenkins.io/security/",
+  "check": {
+    "windows": "Manage Jenkins > System Information (or: java -jar jenkins.war --version)",
+    "linux": "Manage Jenkins > System Information (or: java -jar jenkins.war --version)",
+    "macos": "Manage Jenkins > System Information (or: java -jar jenkins.war --version)",
+    "any": "Manage Jenkins > About Jenkins"
+  },
+  "fixSteps": [
+    "Check the version in Manage Jenkins > About Jenkins.",
+    "Back up JENKINS_HOME, then upgrade the war/package to the fixed weekly or LTS release.",
+    "Update plugins through Manage Jenkins > Plugins, restart, and verify the version.",
+    "Review the advisory for plugin-specific fixes."
+  ],
+  "workaround": [
+    "Restrict access to the Jenkins UI and agent ports to trusted networks.",
+    "Disable the affected plugin or endpoint until it is updated."
+  ],
+  "notes": "Jenkins advisories often cover plugins, not only the core. Update both."
+}

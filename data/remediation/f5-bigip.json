@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "f5-bigip",
+  "technology": "f5-bigip",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.f5.com/services/support/security-notices",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": null,
+    "any": "tmsh show sys version  (BIG-IP CLI)"
+  },
+  "fixSteps": [
+    "Check the version with tmsh show sys version.",
+    "Download the fixed BIG-IP release from F5 and follow the advisory upgrade path.",
+    "Back up the configuration, install on the standby device first, then fail over.",
+    "Verify the version and re-apply the configuration if needed."
+  ],
+  "workaround": [
+    "Restrict access to the management interface and affected virtual servers.",
+    "Follow the advisory's temporary mitigation, including disabling vulnerable iRules or profiles."
+  ],
+  "notes": "BIG-IP management interfaces should never be reachable from the internet."
+}

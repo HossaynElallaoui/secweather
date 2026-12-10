@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "windows",
+  "technology": "windows",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a",
+  "check": {
+    "windows": "winver",
+    "linux": null,
+    "macos": null,
+    "any": "Settings > System > About"
+  },
+  "fixSteps": [
+    "Open Settings > Windows Update and select Check for updates.",
+    "Install all offered cumulative and security updates, including optional .NET and driver updates.",
+    "Restart the device and check again until no updates remain.",
+    "Confirm the build number with winver and compare it with the build listed in the vendor advisory."
+  ],
+  "workaround": [
+    "If you cannot update immediately, follow the mitigations in the vendor advisory for the specific CVE.",
+    "Reduce exposure: disable unused services and do not expose RDP/SMB directly to the internet."
+  ],
+  "notes": "Windows security fixes ship in cumulative updates. The build number (not the marketing version) identifies whether a fix is installed."
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "openssl",
+  "technology": "openssl",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://openssl-library.org/news/vulnerabilities/",
+  "check": {
+    "windows": "openssl version -a",
+    "linux": "openssl version -a",
+    "macos": "openssl version -a",
+    "any": "openssl version -a"
+  },
+  "fixSteps": [
+    "Check the version with openssl version -a.",
+    "Update the operating system packages (apt upgrade openssl / dnf upgrade openssl) or rebuild against the fixed OpenSSL release.",
+    "Restart every service that links OpenSSL (web servers, VPN, mail, databases) - the old library stays loaded until restart.",
+    "Verify the version and confirm the affected code path is no longer present."
+  ],
+  "workaround": [
+    "Follow the vendor advisory for configuration mitigations; many OpenSSL issues cannot be mitigated by configuration."
+  ],
+  "notes": "Statically linked applications need to be rebuilt, not just the OS package upgraded."
+}

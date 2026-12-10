@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "android",
+  "technology": "android",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://support.google.com/android/answer/7680439",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": null,
+    "any": "Settings > About phone > Android version / Security patch level"
+  },
+  "fixSteps": [
+    "Open Settings > System > System update (naming varies by vendor).",
+    "Install available Google Play system updates and vendor security patches.",
+    "Check Settings > About phone for the security patch level and compare it with the advisory."
+  ],
+  "workaround": [
+    "If the vendor no longer ships patches, isolate the device from sensitive accounts and plan replacement."
+  ],
+  "notes": "Patch availability depends on the device vendor. The Android Security Bulletin states which patch level fixes each CVE."
+}

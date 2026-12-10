@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Secrets and local databases — never commit
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.db
+*.sqlite
+*.sqlite3
+
+# Build output
+dist/
+*.log
+app-install.log
+vs-install.log
+
+# Tauri / Rust
+app/src-tauri/target/
+app/src-tauri/gen/
+
+# Local caches and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+
+# Unrelated local files in the workspace root (not part of SecWeather)
+/speedbridge/
+wifi-priority.ps1
+/341

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "citrix-netscaler",
+  "technology": "citrix-netscaler",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://support.citrix.com/security-bulletins",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": null,
+    "any": "show version  (NetScaler CLI)"
+  },
+  "fixSteps": [
+    "Check the build with show version.",
+    "Download the fixed firmware from Citrix and follow the advisory's upgrade path.",
+    "Back up the configuration, install the firmware and verify the build.",
+    "Rotate credentials and secrets if the advisory warns of prior exploitation."
+  ],
+  "workaround": [
+    "Restrict management and VPN access to trusted networks until the device is patched.",
+    "Follow the vendor's mitigation steps (for example disabling specific features)."
+  ],
+  "notes": "NetScaler/ADC appliances are frequently scanned and exploited; treat internet-facing devices as urgent."
+}

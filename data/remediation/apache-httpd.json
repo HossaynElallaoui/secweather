@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "apache-httpd",
+  "technology": "apache-httpd",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://httpd.apache.org/security/vulnerabilities_24.html",
+  "check": {
+    "windows": "httpd -v",
+    "linux": "apache2 -v   (or: httpd -v)",
+    "macos": "httpd -v",
+    "any": "httpd -v"
+  },
+  "fixSteps": [
+    "Check the installed version with httpd -v or apache2 -v.",
+    "Upgrade Apache HTTP Server to the fixed version listed in the advisory or install the distribution security update.",
+    "Validate the configuration with apachectl configtest, then restart the service.",
+    "Verify the running version and confirm the fix."
+  ],
+  "workaround": [
+    "Disable unnecessary modules (for example mod_proxy variants or mod_status) and restrict access to management endpoints."
+  ],
+  "notes": "The 2.4 branch is the supported stable branch. Distribution backports are listed in the vendor security tracker."
+}

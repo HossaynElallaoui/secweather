@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ios",
+  "technology": "ios",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://support.apple.com/en-us/118575",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": null,
+    "any": "Settings > General > About > iOS Version"
+  },
+  "fixSteps": [
+    "Open Settings > General > Software Update.",
+    "Download and install the available update.",
+    "Confirm the version in Settings > General > About and compare it with the advisory."
+  ],
+  "workaround": [
+    "Enable Lockdown Mode if the advisory describes an attack against high-risk users.",
+    "Follow the vendor advisory for any additional mitigations."
+  ],
+  "notes": "Updates may require sufficient battery, storage and a Wi-Fi connection."
+}

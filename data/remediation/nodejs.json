@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nodejs",
+  "technology": "nodejs",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://nodejs.org/en/blog/vulnerability",
+  "check": {
+    "windows": "node -v",
+    "linux": "node -v",
+    "macos": "node -v",
+    "any": "node -v"
+  },
+  "fixSteps": [
+    "Check the runtime version with node -v.",
+    "Upgrade to the fixed release of a supported LTS line.",
+    "Reinstall dependencies (npm ci) and rebuild native modules.",
+    "Restart the application and verify the version with node -v."
+  ],
+  "workaround": [
+    "Remove or disable the affected feature if the advisory documents a configuration mitigation."
+  ],
+  "notes": "Security fixes are only provided for supported LTS lines. End-of-life lines will not receive patches."
+}

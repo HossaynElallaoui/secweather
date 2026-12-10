@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "chrome",
+  "technology": "chrome",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://support.google.com/chrome/answer/95414",
+  "check": {
+    "windows": "Open chrome://version in the address bar",
+    "linux": "Open chrome://version in the address bar",
+    "macos": "Open chrome://version in the address bar",
+    "any": "Chrome menu > Help > About Google Chrome"
+  },
+  "fixSteps": [
+    "Open Chrome and go to Settings > About Chrome (or chrome://settings/help).",
+    "Chrome downloads the update automatically; select Relaunch when prompted.",
+    "Check chrome://version and compare the version with the fixed version in the advisory."
+  ],
+  "workaround": [
+    "Until the update is installed, avoid opening untrusted links and disable unnecessary extensions.",
+    "Consider using a different browser for high-risk browsing."
+  ],
+  "notes": "Chrome updates in the background, but the fix only applies after the browser is restarted."
+}

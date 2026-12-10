@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "wordpress",
+  "technology": "wordpress",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://wordpress.org/news/category/security/",
+  "check": {
+    "windows": "wp core version",
+    "linux": "wp core version",
+    "macos": "wp core version",
+    "any": "Dashboard > Updates"
+  },
+  "fixSteps": [
+    "Check the core version in Dashboard > Updates or with wp core version.",
+    "Back up the site, then install the offered core update.",
+    "Update plugins, themes and translations as well; most WordPress compromises come through outdated extensions.",
+    "Verify the version and remove unused plugins/themes."
+  ],
+  "workaround": [
+    "Enable a WAF or restrict wp-admin access by IP until updates are applied.",
+    "Deactivate vulnerable plugins if an update is not available."
+  ],
+  "notes": "WordPress can install minor security releases automatically, but major releases need manual action."
+}

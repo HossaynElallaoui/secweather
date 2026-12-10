@@ -1,0 +1,78 @@
+name: Collect security feed
+
+on:
+  schedule:
+    # Every 2 hours. GitHub may delay scheduled runs at peak times.
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'collector/**'
+      - 'data/sources.json'
+      - '.github/workflows/collect.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-feed
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: collector/package-lock.json
+
+      - name: Install collector dependencies
+        working-directory: collector
+        run: npm ci --no-audit --no-fund
+
+      - name: Typecheck
+        working-directory: collector
+        run: npm run typecheck
+
+      - name: Test
+        working-directory: collector
+        run: npm test
+
+      - name: Collect
+        working-directory: collector
+        env:
+          # Optional. Raises NVD rate limits from 5 to 50 requests / 30 s.
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          # Optional. Raises GitHub API limits from 60 to 5000 requests / hour.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run collect -- --data-dir ../data
+
+      - name: Commit updated feed
+        run: |
+          if git diff --quiet -- data/feed.json; then
+            echo "Feed unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.json
+          git commit -m "chore: refresh security feed"
+          git push
+
+      - name: Upload feed artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-feed
+          path: data/feed.json
+          if-no-files-found: warn
+          retention-days: 7

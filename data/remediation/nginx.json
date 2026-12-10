@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "nginx",
+  "technology": "nginx",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://nginx.org/en/security_advisories.html",
+  "check": {
+    "windows": "nginx -v",
+    "linux": "nginx -v",
+    "macos": "nginx -v",
+    "any": "nginx -v"
+  },
+  "fixSteps": [
+    "Check the installed version with nginx -v and compare it with the fixed version in the advisory.",
+    "Upgrade using your package manager (apt upgrade nginx / dnf upgrade nginx) or the official nginx packages.",
+    "Test the configuration with nginx -t, then reload with nginx -s reload.",
+    "Verify the new version with nginx -v."
+  ],
+  "workaround": [
+    "Restrict access to the affected endpoint at the firewall or reverse proxy until you can upgrade.",
+    "Follow the vendor advisory for configuration-level mitigations (for example disabling a vulnerable module)."
+  ],
+  "notes": "Distribution packages may backport the fix without changing the upstream version; check the distro security tracker."
+}

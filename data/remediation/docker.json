@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "docker",
+  "technology": "docker",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://docs.docker.com/engine/security/",
+  "check": {
+    "windows": "docker version",
+    "linux": "docker version",
+    "macos": "docker version",
+    "any": "docker version"
+  },
+  "fixSteps": [
+    "Check the engine and client versions with docker version.",
+    "Update Docker Engine/Desktop to the fixed release from the official repositories.",
+    "Restart the Docker service and verify the version.",
+    "Rebuild images that bundle the affected component."
+  ],
+  "workaround": [
+    "Do not expose the Docker daemon TCP socket; keep it on a local Unix socket and restrict group membership.",
+    "Use rootless mode where possible."
+  ],
+  "notes": "The Docker daemon runs as root by default; access to it is effectively host root access."
+}

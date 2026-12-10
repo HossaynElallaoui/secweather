@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "cisa-kev",
+      "name": "CISA Known Exploited Vulnerabilities",
+      "kind": "kev",
+      "enabled": true,
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "lookbackDays": 180,
+      "maxItems": 300,
+      "maxAgeDays": 180,
+      "rateLimit": { "requests": 1, "perSeconds": 2 }
+    },
+    {
+      "id": "nvd-recent",
+      "name": "NVD (recent CVEs)",
+      "kind": "nvd",
+      "enabled": true,
+      "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+      "params": { "resultsPerPage": "2000" },
+      "lookbackDays": 7,
+      "maxPages": 4,
+      "maxItems": 2000,
+      "maxAgeDays": 21,
+      "rateLimit": { "requests": 5, "perSeconds": 30 }
+    },
+    {
+      "id": "github-advisories",
+      "name": "GitHub Security Advisories",
+      "kind": "ghsa",
+      "enabled": true,
+      "url": "https://api.github.com/advisories",
+      "params": { "per_page": "100", "sort": "published", "direction": "desc" },
+      "maxPages": 2,
+      "maxItems": 200,
+      "maxAgeDays": 60,
+      "rateLimit": { "requests": 5, "perSeconds": 10 }
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "maxItems": 30,
+      "lookbackDays": 14,
+      "maxAgeDays": 30,
+      "rateLimit": { "requests": 2, "perSeconds": 10 }
+    },
+    {
+      "id": "thehackernews",
+      "name": "The Hacker News",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "maxItems": 30,
+      "lookbackDays": 14,
+      "maxAgeDays": 30,
+      "rateLimit": { "requests": 2, "perSeconds": 10 }
+    },
+    {
+      "id": "krebs",
+      "name": "Krebs on Security",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://krebsonsecurity.com/feed/",
+      "maxItems": 20,
+      "lookbackDays": 21,
+      "maxAgeDays": 45,
+      "rateLimit": { "requests": 2, "perSeconds": 10 }
+    },
+    {
+      "id": "securityweek",
+      "name": "SecurityWeek",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://www.securityweek.com/feed/",
+      "maxItems": 30,
+      "lookbackDays": 14,
+      "maxAgeDays": 30,
+      "rateLimit": { "requests": 2, "perSeconds": 10 }
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://isc.sans.edu/rssfeed.xml",
+      "maxItems": 20,
+      "lookbackDays": 14,
+      "maxAgeDays": 30,
+      "rateLimit": { "requests": 2, "perSeconds": 10 }
+    }
+  ]
+}

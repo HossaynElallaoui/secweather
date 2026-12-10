@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "postgresql",
+  "technology": "postgresql",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.postgresql.org/support/security/",
+  "check": {
+    "windows": "psql --version",
+    "linux": "psql --version   (server: SELECT version();)",
+    "macos": "psql --version",
+    "any": "SELECT version();"
+  },
+  "fixSteps": [
+    "Check the client with psql --version and the server with SELECT version();.",
+    "Install the minor release update for your PostgreSQL major version from the official repositories or your distributor.",
+    "Restart the database service and run SELECT version(); again to confirm.",
+    "Major version upgrades require pg_upgrade; check the supported lifetime of your branch."
+  ],
+  "workaround": [
+    "Restrict network access to the database port and revoke unnecessary privileges until the update is applied."
+  ],
+  "notes": "PostgreSQL only fixes security issues in supported major versions; unsupported branches must be upgraded."
+}

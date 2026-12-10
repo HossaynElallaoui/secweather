@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "firefox",
+  "technology": "firefox",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://support.mozilla.org/en-US/kb/update-firefox-latest-release",
+  "check": {
+    "windows": "Open about:support in the address bar",
+    "linux": "Open about:support in the address bar",
+    "macos": "Open about:support in the address bar",
+    "any": "Firefox menu > Help > About Firefox"
+  },
+  "fixSteps": [
+    "Open the Firefox menu and select Help > About Firefox.",
+    "Firefox checks for updates and downloads them; select Restart to update.",
+    "Compare the version shown with the fixed version in the advisory."
+  ],
+  "workaround": [
+    "Avoid untrusted sites and disable unused extensions until the update is installed."
+  ],
+  "notes": "Firefox ESR receives a subset of fixes; check that your ESR major version is still supported."
+}

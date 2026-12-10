@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "vmware-esxi",
+  "technology": "vmware-esxi",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.broadcom.com/support/vmware-security-advisories",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": null,
+    "any": "esxcli system version get   (or: vCenter > Summary)"
+  },
+  "fixSteps": [
+    "Check the host build with esxcli system version get and vCenter from the appliance console.",
+    "Install the fixed update from the Broadcom/VMware patch repository.",
+    "Put hosts into maintenance mode before updating and verify the build afterwards.",
+    "Update vCenter first if the advisory requires it."
+  ],
+  "workaround": [
+    "Isolate management interfaces (ESXi, vCenter) from untrusted networks.",
+    "Disable the OpenSLP service and other unused services as recommended by the advisory."
+  ],
+  "notes": "VMware advisories list fixed builds, not just versions. Compare the full build number."
+}

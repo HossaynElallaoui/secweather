@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "openssh",
+  "technology": "openssh",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.openssh.com/security.html",
+  "check": {
+    "windows": "ssh -V",
+    "linux": "ssh -V",
+    "macos": "ssh -V",
+    "any": "ssh -V"
+  },
+  "fixSteps": [
+    "Check the client and server versions with ssh -V.",
+    "Install the updated package from your OS vendor (apt upgrade openssh-server / dnf upgrade openssh-server).",
+    "Restart the SSH service (systemctl restart sshd or ssh) and verify the version.",
+    "Keep existing sessions in mind: restarting sshd does not drop established sessions."
+  ],
+  "workaround": [
+    "Restrict SSH exposure to trusted networks and disable password authentication in favour of keys while patching."
+  ],
+  "notes": "On Windows, OpenSSH is an optional feature; update it through Windows Update or the OpenSSH release page."
+}

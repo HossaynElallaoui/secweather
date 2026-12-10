@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fortios",
+  "technology": "fortios",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.fortiguard.com/psirt",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": null,
+    "any": "get system status  (FortiOS CLI)"
+  },
+  "fixSteps": [
+    "Check the firmware version with get system status.",
+    "Download the fixed FortiOS release from the Fortinet support portal.",
+    "Back up the configuration, install the firmware, and verify the version after reboot.",
+    "Review the advisory for upgrade paths between major branches."
+  ],
+  "workaround": [
+    "Disable the vulnerable feature or restrict administrative and SSL-VPN access to trusted networks.",
+    "Monitor for indicators of compromise published in the advisory."
+  ],
+  "notes": "Fortinet advisories list the exact fixed versions per branch; upgrading across branches may require an intermediate release."
+}

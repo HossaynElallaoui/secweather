@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "note": "Add any technology here. vendors/products/aliases are matched case-insensitively against feed items. remediation points to data/remediation/<id>.json.",
+  "technologies": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "category": "Operating system",
+      "vendor": "microsoft",
+      "products": ["windows", "windows 10", "windows 11"],
+      "aliases": ["windows", "windows 10", "windows 11", "win10", "win11", "microsoft windows"],
+      "remediation": "windows"
+    },
+    {
+      "id": "windows-server",
+      "name": "Windows Server",
+      "category": "Operating system",
+      "vendor": "microsoft",
+      "products": ["windows server", "windows server 2016", "windows server 2019", "windows server 2022", "windows server 2025"],
+      "aliases": ["windows server", "windows server 2016", "windows server 2019", "windows server 2022", "windows server 2025"],
+      "remediation": "windows"
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "category": "Operating system",
+      "vendor": "apple",
+      "products": ["mac os", "macos", "os x"],
+      "aliases": ["macos", "mac os", "os x", "apple macos"],
+      "remediation": "macos"
+    },
+    {
+      "id": "ios",
+      "name": "iOS / iPadOS",
+      "category": "Mobile OS",
+      "vendor": "apple",
+      "products": ["iphone os", "ipados", "ios"],
+      "aliases": ["ios", "ipados", "iphone os"],
+      "remediation": "ios"
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "category": "Mobile OS",
+      "vendor": "google",
+      "products": ["android"],
+      "aliases": ["android", "google android"],
+      "remediation": "android"
+    },
+    {
+      "id": "linux-kernel",
+      "name": "Linux kernel",
+      "category": "Operating system",
+      "vendor": "linux",
+      "products": ["linux kernel", "kernel"],
+      "aliases": ["linux kernel", "kernel"],
+      "remediation": null
+    },
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "category": "Linux distribution",
+      "vendor": "canonical",
+      "products": ["ubuntu linux", "ubuntu"],
+      "aliases": ["ubuntu", "ubuntu linux"],
+      "remediation": null
+    },
+    {
+      "id": "debian",
+      "name": "Debian",
+      "category": "Linux distribution",
+      "vendor": "debian",
+      "products": ["debian linux", "debian"],
+      "aliases": ["debian", "debian linux"],
+      "remediation": null
+    },
+    {
+      "id": "rhel",
+      "name": "Red Hat Enterprise Linux",
+      "category": "Linux distribution",
+      "vendor": "redhat",
+      "products": ["enterprise linux", "rhel"],
+      "aliases": ["red hat enterprise linux", "rhel", "redhat enterprise linux"],
+      "remediation": null
+    },
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "category": "Browser",
+      "vendor": "google",
+      "products": ["chrome", "google chrome"],
+      "aliases": ["chrome", "google chrome"],
+      "remediation": "chrome"
+    },
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "category": "Browser",
+      "vendor": "microsoft",
+      "products": ["edge", "edge chromium"],
+      "aliases": ["microsoft edge", "edge browser", "edge chromium"],
+      "remediation": "edge"
+    },
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "category": "Browser",
+      "vendor": "mozilla",
+      "products": ["firefox", "firefox esr"],
+      "aliases": ["firefox", "mozilla firefox", "firefox esr"],
+      "remediation": "firefox"
+    },
+    {
+      "id": "safari",
+      "name": "Safari",
+      "category": "Browser",
+      "vendor": "apple",
+      "products": ["safari"],
+      "aliases": ["safari", "apple safari"],
+      "remediation": "safari"
+    },
+    {
+      "id": "microsoft-office",
+      "name": "Microsoft Office",
+      "category": "Productivity",
+      "vendor": "microsoft",
+      "products": ["office", "microsoft 365 apps", "word", "excel", "powerpoint", "outlook"],
+      "aliases": ["microsoft office", "office 365", "microsoft 365 apps", "microsoft word", "microsoft excel", "microsoft outlook"],
+      "remediation": null
+    },
+    {
+      "id": "exchange-server",
+      "name": "Microsoft Exchange Server",
+      "category": "Email server",
+      "vendor": "microsoft",
+      "products": ["exchange server", "exchange"],
+      "aliases": ["exchange server", "microsoft exchange", "exchange"],
+      "remediation": "exchange-server"
+    },
+    {
+      "id": "iis",
+      "name": "Microsoft IIS",
+      "category": "Web server",
+      "vendor": "microsoft",
+      "products": ["internet information services", "iis"],
+      "aliases": ["iis", "internet information services", "microsoft iis"],
+      "remediation": null
+    },
+    {
+      "id": "apache-httpd",
+      "name": "Apache HTTP Server",
+      "category": "Web server",
+      "vendor": "apache",
+      "products": ["http server", "apache http server"],
+      "aliases": ["apache http server", "apache2", "httpd", "apache"],
+      "remediation": "apache-httpd"
+    },
+    {
+      "id": "nginx",
+      "name": "nginx",
+      "category": "Web server",
+      "vendor": "f5",
+      "products": ["nginx", "nginx plus"],
+      "aliases": ["nginx", "nginx plus", "f5 nginx"],
+      "remediation": "nginx"
+    },
+    {
+      "id": "openssl",
+      "name": "OpenSSL",
+      "category": "Cryptography",
+      "vendor": "openssl",
+      "products": ["openssl"],
+      "aliases": ["openssl"],
+      "remediation": "openssl"
+    },
+    {
+      "id": "openssh",
+      "name": "OpenSSH",
+      "category": "Remote access",
+      "vendor": "openbsd",
+      "products": ["openssh"],
+      "aliases": ["openssh", "ssh server"],
+      "remediation": "openssh"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "Database",
+      "vendor": "postgresql",
+      "products": ["postgresql", "postgres"],
+      "aliases": ["postgresql", "postgres"],
+      "remediation": "postgresql"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "category": "Database",
+      "vendor": "oracle",
+      "products": ["mysql"],
+      "aliases": ["mysql", "oracle mysql"],
+      "remediation": null
+    },
+    {
+      "id": "mariadb",
+      "name": "MariaDB",
+      "category": "Database",
+      "vendor": "mariadb",
+      "products": ["mariadb"],
+      "aliases": ["mariadb"],
+      "remediation": null
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "category": "Database",
+      "vendor": "mongodb",
+      "products": ["mongodb"],
+      "aliases": ["mongodb"],
+      "remediation": null
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "category": "Database",
+      "vendor": "redis",
+      "products": ["redis"],
+      "aliases": ["redis"],
+      "remediation": null
+    },
+    {
+      "id": "sql-server",
+      "name": "Microsoft SQL Server",
+      "category": "Database",
+      "vendor": "microsoft",
+      "products": ["sql server"],
+      "aliases": ["sql server", "mssql", "microsoft sql server"],
+      "remediation": null
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "Containers",
+      "vendor": "docker",
+      "products": ["docker", "docker engine", "docker desktop"],
+      "aliases": ["docker", "docker engine", "docker desktop"],
+      "remediation": "docker"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "Containers",
+      "vendor": "kubernetes",
+      "products": ["kubernetes", "k8s"],
+      "aliases": ["kubernetes", "k8s"],
+      "remediation": "kubernetes"
+    },
+    {
+      "id": "vmware-esxi",
+      "name": "VMware ESXi / vCenter",
+      "category": "Virtualization",
+      "vendor": "vmware",
+      "products": ["esxi", "vcenter server", "vcenter", "vmware esxi"],
+      "aliases": ["esxi", "vcenter", "vcenter server", "vmware esxi"],
+      "remediation": "vmware-esxi"
+    },
+    {
+      "id": "citrix-netscaler",
+      "name": "Citrix NetScaler / ADC",
+      "category": "Network appliance",
+      "vendor": "citrix",
+      "products": ["netscaler", "adc", "application delivery controller"],
+      "aliases": ["netscaler", "citrix adc", "citrix netscaler", "citrix application delivery controller"],
+      "remediation": "citrix-netscaler"
+    },
+    {
+      "id": "fortios",
+      "name": "Fortinet FortiOS / FortiGate",
+      "category": "Firewall",
+      "vendor": "fortinet",
+      "products": ["fortios", "fortigate", "fortiproxy", "fortimanager", "fortianalyzer"],
+      "aliases": ["fortios", "fortigate", "fortinet", "fortiproxy", "fortimanager", "fortianalyzer"],
+      "remediation": "fortios"
+    },
+    {
+      "id": "pan-os",
+      "name": "Palo Alto PAN-OS",
+      "category": "Firewall",
+      "vendor": "paloaltonetworks",
+      "products": ["pan-os", "globalprotect"],
+      "aliases": ["pan-os", "panos", "palo alto networks", "globalprotect"],
+      "remediation": "pan-os"
+    },
+    {
+      "id": "cisco-ios-xe",
+      "name": "Cisco IOS XE",
+      "category": "Network appliance",
+      "vendor": "cisco",
+      "products": ["ios xe", "ios-xe", "ios xe software"],
+      "aliases": ["ios xe", "ios-xe", "cisco ios xe"],
+      "remediation": null
+    },
+    {
+      "id": "cisco-asa",
+      "name": "Cisco ASA / FTD",
+      "category": "Firewall",
+      "vendor": "cisco",
+      "products": ["adaptive security appliance", "asa", "firepower threat defense", "ftd"],
+      "aliases": ["cisco asa", "adaptive security appliance", "firepower threat defense", "cisco ftd"],
+      "remediation": null
+    },
+    {
+      "id": "f5-bigip",
+      "name": "F5 BIG-IP",
+      "category": "Network appliance",
+      "vendor": "f5",
+      "products": ["big-ip", "big-ip apm", "big-ip ltm", "big-ip asm"],
+      "aliases": ["big-ip", "bigip", "f5 big-ip"],
+      "remediation": "f5-bigip"
+    },
+    {
+      "id": "sonicwall",
+      "name": "SonicWall",
+      "category": "Firewall",
+      "vendor": "sonicwall",
+      "products": ["sma100", "sma 100", "sonicos", "global management system"],
+      "aliases": ["sonicwall", "sonicos", "sma100", "sma 100"],
+      "remediation": null
+    },
+    {
+      "id": "ivanti",
+      "name": "Ivanti",
+      "category": "Remote access",
+      "vendor": "ivanti",
+      "products": ["connect secure", "policy secure", "ics", "ips", "endpoint manager"],
+      "aliases": ["ivanti", "connect secure", "policy secure", "ivanti connect secure"],
+      "remediation": null
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "category": "CMS",
+      "vendor": "wordpress",
+      "products": ["wordpress"],
+      "aliases": ["wordpress"],
+      "remediation": "wordpress"
+    },
+    {
+      "id": "drupal",
+      "name": "Drupal",
+      "category": "CMS",
+      "vendor": "drupal",
+      "products": ["drupal"],
+      "aliases": ["drupal"],
+      "remediation": null
+    },
+    {
+      "id": "typo3",
+      "name": "TYPO3 CMS",
+      "category": "CMS",
+      "vendor": "typo3",
+      "products": ["typo3"],
+      "aliases": ["typo3"],
+      "remediation": null
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "category": "CI/CD",
+      "vendor": "jenkins",
+      "products": ["jenkins"],
+      "aliases": ["jenkins"],
+      "remediation": "jenkins"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "category": "DevOps",
+      "vendor": "gitlab",
+      "products": ["gitlab"],
+      "aliases": ["gitlab"],
+      "remediation": null
+    },
+    {
+      "id": "teamcity",
+      "name": "JetBrains TeamCity",
+      "category": "CI/CD",
+      "vendor": "jetbrains",
+      "products": ["teamcity"],
+      "aliases": ["teamcity", "jetbrains teamcity"],
+      "remediation": null
+    },
+    {
+      "id": "confluence",
+      "name": "Atlassian Confluence",
+      "category": "Collaboration",
+      "vendor": "atlassian",
+      "products": ["confluence"],
+      "aliases": ["confluence", "atlassian confluence"],
+      "remediation": null
+    },
+    {
+      "id": "jira",
+      "name": "Atlassian Jira",
+      "category": "Collaboration",
+      "vendor": "atlassian",
+      "products": ["jira"],
+      "aliases": ["jira", "atlassian jira"],
+      "remediation": null
+    },
+    {
+      "id": "log4j",
+      "name": "Apache Log4j",
+      "category": "Library",
+      "vendor": "apache",
+      "products": ["log4j", "log4j2", "log4j 2"],
+      "aliases": ["log4j", "log4j2", "log4j 2"],
+      "remediation": "log4j"
+    },
+    {
+      "id": "spring-framework",
+      "name": "Spring Framework",
+      "category": "Framework",
+      "vendor": "vmware",
+      "products": ["spring framework", "spring boot"],
+      "aliases": ["spring framework", "spring boot"],
+      "remediation": null
+    },
+    {
+      "id": "struts",
+      "name": "Apache Struts",
+      "category": "Framework",
+      "vendor": "apache",
+      "products": ["struts"],
+      "aliases": ["struts", "apache struts"],
+      "remediation": null
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "Runtime",
+      "vendor": "nodejs",
+      "products": ["node.js", "nodejs"],
+      "aliases": ["node.js", "nodejs"],
+      "remediation": "nodejs"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Runtime",
+      "vendor": "python",
+      "products": ["python", "cpython"],
+      "aliases": ["python", "cpython"],
+      "remediation": null
+    },
+    {
+      "id": "java",
+      "name": "Java (Oracle JDK / OpenJDK)",
+      "category": "Runtime",
+      "vendor": "oracle",
+      "products": ["jdk", "jre", "openjdk", "java se"],
+      "aliases": ["java", "jdk", "jre", "openjdk", "oracle java"],
+      "remediation": null
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET / ASP.NET",
+      "category": "Runtime",
+      "vendor": "microsoft",
+      "products": [".net", "asp.net", ".net framework", "asp.net core"],
+      "aliases": [".net", "asp.net", ".net framework", "asp.net core", "dotnet"],
+      "remediation": null
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "category": "Framework",
+      "vendor": "vercel",
+      "products": ["next.js", "nextjs"],
+      "aliases": ["next.js", "nextjs"],
+      "remediation": null
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "Framework",
+      "vendor": "meta",
+      "products": ["react", "react-dom"],
+      "aliases": ["react", "react-dom", "reactjs"],
+      "remediation": null
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "category": "Framework",
+      "vendor": "openjs",
+      "products": ["express", "express.js"],
+      "aliases": ["express.js", "expressjs", "express framework"],
+      "remediation": null
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "category": "Framework",
+      "vendor": "djangoproject",
+      "products": ["django"],
+      "aliases": ["django"],
+      "remediation": null
+    },
+    {
+      "id": "rails",
+      "name": "Ruby on Rails",
+      "category": "Framework",
+      "vendor": "rubyonrails",
+      "products": ["rails", "ruby on rails", "actionpack", "activerecord"],
+      "aliases": ["ruby on rails", "rails"],
+      "remediation": null
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "category": "Search",
+      "vendor": "elastic",
+      "products": ["elasticsearch", "kibana", "logstash"],
+      "aliases": ["elasticsearch", "kibana", "logstash"],
+      "remediation": null
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "category": "Monitoring",
+      "vendor": "grafana",
+      "products": ["grafana"],
+      "aliases": ["grafana"],
+      "remediation": null
+    },
+    {
+      "id": "zabbix",
+      "name": "Zabbix",
+      "category": "Monitoring",
+      "vendor": "zabbix",
+      "products": ["zabbix"],
+      "aliases": ["zabbix"],
+      "remediation": null
+    },
+    {
+      "id": "synology-dsm",
+      "name": "Synology DSM",
+      "category": "NAS",
+      "vendor": "synology",
+      "products": ["diskstation manager", "dsm", "synology dsm"],
+      "aliases": ["synology dsm", "diskstation manager", "synology"],
+      "remediation": null
+    },
+    {
+      "id": "qnap-qts",
+      "name": "QNAP QTS",
+      "category": "NAS",
+      "vendor": "qnap",
+      "products": ["qts", "quts hero"],
+      "aliases": ["qnap", "qts", "quts hero"],
+      "remediation": null
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "category": "Collaboration",
+      "vendor": "zoom",
+      "products": ["zoom", "zoom workplace"],
+      "aliases": ["zoom"],
+      "remediation": null
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "Collaboration",
+      "vendor": "slack",
+      "products": ["slack"],
+      "aliases": ["slack"],
+      "remediation": null
+    },
+    {
+      "id": "microsoft-teams",
+      "name": "Microsoft Teams",
+      "category": "Collaboration",
+      "vendor": "microsoft",
+      "products": ["teams", "microsoft teams"],
+      "aliases": ["microsoft teams", "teams"],
+      "remediation": null
+    }
+  ]
+}

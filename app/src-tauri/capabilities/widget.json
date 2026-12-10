@@ -1,0 +1,15 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "widget",
+  "description": "Minimum capabilities for the SecWeather desktop widget window.",
+  "windows": ["widget"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-show",
+    "core:window:allow-hide",
+    "core:window:allow-set-position",
+    "core:window:allow-start-dragging",
+    "sql:default",
+    "sql:allow-execute"
+  ]
+}

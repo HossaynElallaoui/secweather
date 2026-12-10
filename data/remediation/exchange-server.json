@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "exchange-server",
+  "technology": "exchange-server",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://learn.microsoft.com/en-us/exchange/plan-and-deploy/security-updates",
+  "check": {
+    "windows": "Get-ExchangeServer | Format-List Name,Edition,AdminDisplayVersion",
+    "linux": null,
+    "macos": null,
+    "any": "Exchange Admin Center > Servers > Servers"
+  },
+  "fixSteps": [
+    "Check the installed build with Get-ExchangeServer | Format-List Name,Edition,AdminDisplayVersion.",
+    "Install the latest Exchange Server security update (SU) and, if required, the corresponding CU.",
+    "Run the Exchange Health Checker script after patching.",
+    "Verify the build number against the fixed build in Microsoft's advisory."
+  ],
+  "workaround": [
+    "Apply the vendor-provided mitigation (Exchange On-premises Mitigation Tool / URL Rewrite rules) if you cannot patch immediately.",
+    "Block external access to OWA/ECP and investigate for webshells and suspicious export requests."
+  ],
+  "notes": "Exchange is a frequent target of pre-authentication attacks and web shells. Patching alone may not remove an existing compromise."
+}

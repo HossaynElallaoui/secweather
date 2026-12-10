@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "kubernetes",
+  "technology": "kubernetes",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+  "check": {
+    "windows": "kubectl version",
+    "linux": "kubectl version",
+    "macos": "kubectl version",
+    "any": "kubectl version"
+  },
+  "fixSteps": [
+    "Check the control plane and node versions with kubectl version and kubectl get nodes.",
+    "Upgrade to a fixed patch release of a supported minor version (control plane first, then kubelets).",
+    "Drain nodes before upgrading kubelets and verify the cluster health afterwards.",
+    "Compare the versions with the fixed releases listed in the CVE feed."
+  ],
+  "workaround": [
+    "Restrict access to the Kubernetes API and the kubelet port; audit for exposed anonymous endpoints."
+  ],
+  "notes": "Kubernetes supports three minor versions at a time. Managed clusters are patched by the provider."
+}

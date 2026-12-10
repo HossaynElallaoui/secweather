@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "edge",
+  "technology": "edge",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.microsoft.com/edge",
+  "check": {
+    "windows": "Open edge://version in the address bar",
+    "linux": "Open edge://version in the address bar",
+    "macos": "Open edge://version in the address bar",
+    "any": "Edge menu > Help and feedback > About Microsoft Edge"
+  },
+  "fixSteps": [
+    "Open Microsoft Edge and go to edge://settings/help.",
+    "Wait for the update check to finish, then restart the browser.",
+    "Verify the version on edge://version and compare it with the fixed version in the advisory."
+  ],
+  "workaround": [
+    "Avoid untrusted sites and disable unused extensions until the browser is updated."
+  ],
+  "notes": "Edge follows the Chromium release cadence; security fixes are usually included in the stable channel update."
+}

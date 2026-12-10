@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pan-os",
+  "technology": "pan-os",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://security.paloaltonetworks.com/",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": null,
+    "any": "show system info  (PAN-OS CLI)"
+  },
+  "fixSteps": [
+    "Check the software version with show system info.",
+    "Download the fixed PAN-OS release and install it during a maintenance window.",
+    "Verify the version and the required content/threat package updates.",
+    "Follow the advisory for configuration changes needed after upgrading."
+  ],
+  "workaround": [
+    "Restrict management and GlobalProtect portal access to trusted networks.",
+    "Apply vendor threat-prevention signatures and monitor for exploitation attempts."
+  ],
+  "notes": "PAN-OS fixes often require a specific maintenance release plus a content update; follow the advisory exactly."
+}

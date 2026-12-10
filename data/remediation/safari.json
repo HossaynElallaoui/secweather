@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "safari",
+  "technology": "safari",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://www.apple.com/safari/",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": "Safari > About Safari",
+    "any": "Safari > About Safari"
+  },
+  "fixSteps": [
+    "On macOS, install the latest macOS update (Safari is updated with the OS) or the Safari update offered in System Settings > General > Software Update.",
+    "On iOS/iPadOS, update the OS from Settings > General > Software Update.",
+    "Verify the Safari version with Safari > About Safari."
+  ],
+  "workaround": [
+    "Use another up-to-date browser until the update is installed."
+  ],
+  "notes": "Safari security fixes are delivered through Apple OS updates, not through the App Store."
+}

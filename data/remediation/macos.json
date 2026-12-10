@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "macos",
+  "technology": "macos",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://support.apple.com/en-us/100100",
+  "check": {
+    "windows": null,
+    "linux": null,
+    "macos": "sw_vers",
+    "any": "Apple menu > About This Mac"
+  },
+  "fixSteps": [
+    "Open System Settings > General > Software Update.",
+    "Install all available updates and restart when prompted.",
+    "Verify the product version with sw_vers and compare it with the fixed version in the advisory."
+  ],
+  "workaround": [
+    "Follow the vendor advisory for temporary mitigations; Apple usually documents them in the security release notes."
+  ],
+  "notes": "Some security fixes are only delivered with major OS upgrades on older Macs. Check the advisory for the minimum supported version."
+}

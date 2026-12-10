@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "log4j",
+  "technology": "log4j",
+  "verified": true,
+  "lastReviewed": "2026-12-10",
+  "officialUrl": "https://logging.apache.org/log4j/2.x/security.html",
+  "check": {
+    "windows": "Check the dependency version in your build file or SBOM",
+    "linux": "Check the dependency version in your build file or SBOM",
+    "macos": "Check the dependency version in your build file or SBOM",
+    "any": "Search your dependency tree for org.apache.logging.log4j"
+  },
+  "fixSteps": [
+    "Find every application that bundles log4j-core (including fat JARs and container images).",
+    "Upgrade log4j-core to the fixed version listed in the advisory and rebuild the application.",
+    "Redeploy and rescan the produced artifact/SBOM to confirm the fixed version.",
+    "Search logs for exploitation attempts if the affected version was exposed."
+  ],
+  "workaround": [
+    "Remove the JndiLookup class as a temporary mitigation only if you cannot upgrade.",
+    "Block outbound LDAP/RMI/DNS traffic from application servers."
+  ],
+  "notes": "Log4j is usually a transitive dependency. Updating only the top-level dependency is not enough."
+}
