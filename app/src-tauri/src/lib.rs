@@ -4,6 +4,8 @@ use tauri::{
     Emitter, Manager,
 };
 
+mod live;
+
 /// Hidden startup flag used by the autostart entry so the app launches to the
 /// tray instead of stealing focus while the user signs in.
 const HIDDEN_FLAG: &str = "--hidden";
@@ -16,6 +18,18 @@ fn show_main(app: tauri::AppHandle) {
 #[tauri::command]
 fn quit_app(app: tauri::AppHandle) {
     app.exit(0);
+}
+
+/// Enable/disable the Rust-side Live fetcher (CISA KEV + RSS every ~5 min).
+#[tauri::command]
+fn set_live_mode(app: tauri::AppHandle, enabled: bool) {
+    live::set_enabled(app, enabled);
+}
+
+/// Fetch direct Live sources once (Refresh button in Live mode).
+#[tauri::command]
+async fn fetch_live_now() -> Vec<serde_json::Value> {
+    live::fetch_now().await
 }
 
 /// Show the widget on the main thread and re-apply its tool-window/bottom
@@ -46,7 +60,7 @@ pub fn run() {
             Some(vec![HIDDEN_FLAG]),
         ))
         .plugin(tauri_plugin_sql::Builder::default().build())
-        .invoke_handler(tauri::generate_handler![show_main, quit_app, show_widget])
+        .invoke_handler(tauri::generate_handler![show_main, quit_app, show_widget, set_live_mode, fetch_live_now])
         .setup(|app| {
             let show = MenuItem::with_id(app, "show", "Show SecWeather", true, None::<&str>)?;
             let refresh = MenuItem::with_id(app, "refresh", "Refresh now", true, None::<&str>)?;

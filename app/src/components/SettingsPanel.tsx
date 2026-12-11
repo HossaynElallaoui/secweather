@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import type { AppSettings, Technology, ThemePreference } from '../types';
+import type { AppSettings, Technology, ThemePreference, UpdateMode } from '../types';
 import { assertSafeFeedUrl } from '../lib/feed';
 import { isTauri } from '../lib/storage';
 import { Modal } from './Modal';
@@ -75,6 +75,37 @@ export function SettingsPanel(props: SettingsPanelProps) {
           The app only downloads from allowlisted hosts (currently <code>raw.githubusercontent.com</code>). Hosts and the
           CSP are pinned in code, so a malicious feed URL is rejected.
         </p>
+        <label className="field theme-field">
+          <span>Update mode</span>
+          <select
+            className="select"
+            value={props.settings.updateMode}
+            onChange={(event) => props.onChange({ updateMode: event.target.value as UpdateMode })}
+            aria-label="Update mode"
+          >
+            <option value="standard">Standard (5 min)</option>
+            <option value="live">Live (5 min, direct)</option>
+            <option value="manual">Manual</option>
+          </select>
+        </label>
+        {props.settings.updateMode === 'standard' && (
+          <p className="hint">
+            Checks the GitHub feed every 5 minutes using ETag / If-Modified-Since, so unchanged feeds cost
+            almost no bandwidth. Also checks once on startup.
+          </p>
+        )}
+        {props.settings.updateMode === 'live' && (
+          <p className="hint">
+            In addition to the GitHub feed, the app itself contacts the CISA Known Exploited
+            Vulnerabilities catalog and these RSS sources directly every 5 minutes: BleepingComputer,
+            The Hacker News, Krebs on Security, SecurityWeek, and SANS Internet Storm Center. Responses
+            are treated as untrusted and validated like the GitHub feed; if a source fails, the GitHub
+            feed is used as fallback.
+          </p>
+        )}
+        {props.settings.updateMode === 'manual' && (
+          <p className="hint">No automatic checks. The feed updates only when you press Refresh.</p>
+        )}
         <div className="inline-actions">
           <button type="button" className="btn" onClick={props.onRefresh} disabled={props.refreshing}>
             {props.refreshing ? 'Refreshing…' : 'Refresh now'}

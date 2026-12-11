@@ -124,14 +124,42 @@ export function assertSafeFeedUrl(raw: string): string {
   return url.toString();
 }
 
-/** Download and validate a feed. Never follows untrusted redirect hosts. */
-export async function fetchFeed(rawUrl: string, timeoutMs = 25_000): Promise<ParsedFeed> {
+export interface FeedValidators {
+  etag: string | null;
+  lastModified: string | null;
+}
+
+export interface FetchedFeed extends ParsedFeed {
+  /** True when the server answered 304 and `items` carries no new data. */
+  notModified: boolean;
+  etag: string | null;
+  lastModified: string | null;
+}
+
+/**
+ * Download and validate a feed. Never follows untrusted redirect hosts.
+ * When validators from a previous response are supplied they are sent as
+ * If-None-Match / If-Modified-Since; a 304 yields `notModified: true`.
+ */
+export async function fetchFeed(
+  rawUrl: string,
+  timeoutMs = 25_000,
+  validators?: FeedValidators,
+): Promise<FetchedFeed> {
   const url = assertSafeFeedUrl(rawUrl);
+  const headers: Record<string, string> = { Accept: 'application/json' };
+  if (validators?.etag) headers['If-None-Match'] = validators.etag;
+  if (validators?.lastModified) headers['If-Modified-Since'] = validators.lastModified;
   const response = await fetch(url, {
-    headers: { Accept: 'application/json' },
+    headers,
     redirect: 'follow',
     signal: AbortSignal.timeout(timeoutMs),
   });
+  const etag = response.headers.get('ETag') ?? validators?.etag ?? null;
+  const lastModified = response.headers.get('Last-Modified') ?? validators?.lastModified ?? null;
+  if (response.status === 304) {
+    return { generatedAt: null, items: [], dropped: 0, notModified: true, etag, lastModified };
+  }
   if (!response.ok) throw new Error(`Feed request failed: HTTP ${response.status}`);
   const finalUrl = new URL(response.url || url);
   if (!ALLOWED_FEED_HOSTS.includes(finalUrl.hostname.toLowerCase())) {
@@ -145,5 +173,5 @@ export async function fetchFeed(rawUrl: string, timeoutMs = 25_000): Promise<Par
   } catch {
     throw new Error('Feed is not valid JSON');
   }
-  return parseFeed(parsed);
+  return { ...parseFeed(parsed), notModified: false, etag, lastModified };
 }

@@ -53,6 +53,18 @@ updated.
 
 *Desktop widget — the same forecast on the desktop, behind normal windows. Win+D leaves it visible.*
 
+## Update modes
+
+Set in **Settings → Feed → Update mode**:
+
+| Mode | Behavior |
+| --- | --- |
+| **Standard (5 min)** (default) | Checks the GitHub `feed.json` on startup and every 5 minutes using `ETag` / `If-Modified-Since`, so unchanged feeds return `304` and cost almost no bandwidth. |
+| **Live (5 min, direct)** | Everything in Standard, plus the Rust side of the app directly fetches the CISA KEV catalog and the RSS sources (BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC) every 5 minutes, so urgent news doesn't wait for GitHub. |
+| **Manual** | No automatic checks. Updates only when you press **Refresh**. |
+
+Live-mode rules: fixed https host allowlist bundled with the app (from `data/sources.json`), no redirects to other hosts, 10s timeouts, size caps (8 MB KEV / 1 MB RSS), jitter (±30s) and per-source exponential backoff. Responses are untrusted and go through the same sanitizing, validation, and dedup as the collector feed (`parseItem` + the collector-identical dedupe port), then merge with the GitHub feed; if a direct source fails, the GitHub feed is the fallback. The GitHub Action runs the collector every 5 minutes (`3-58/5 * * * *`, serialized by a concurrency group, respecting per-source rate limits) and commits only on real item changes, plus an hourly heartbeat commit so `generatedAt` stays fresh and the app never shows "stale" from feed age alone. Every mode shows **Last checked** in Settings/weather meta, and each new relevant urgent item notifies only once (tracked in the local seen-set).
+
 ## Architecture
 
 ```
@@ -74,7 +86,7 @@ secweather/
     └── release.yml          tag-triggered installer release (draft, with SHA256)
 ```
 
-There is no server. A GitHub Action runs the collector every two hours, writes `data/feed.json`, and commits it. Installed apps download that file from `raw.githubusercontent.com`; the app never executes feed markup and never follows links automatically.
+There is no server. A GitHub Action runs the collector every 5 minutes, writes `data/feed.json`, and commits it when items actually change (plus an hourly heartbeat). Installed apps download that file from `raw.githubusercontent.com`; the app never executes feed markup and never follows links automatically.
 
 ## Requirements
 
@@ -333,7 +345,7 @@ Feed content is untrusted input.
 cd collector
 npm test
 
-# App: 112 tests
+# App: 121 tests
 cd app
 npm test
 npm run typecheck

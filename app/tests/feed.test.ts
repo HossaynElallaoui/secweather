@@ -1,5 +1,5 @@
-import { describe, expect, it } from 'vitest';
-import { assertSafeFeedUrl, parseFeed, parseItem } from '../src/lib/feed';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { assertSafeFeedUrl, fetchFeed, parseFeed, parseItem } from '../src/lib/feed';
 import { makeItem } from './helpers';
 
 describe('parseFeed', () => {
@@ -129,5 +129,38 @@ describe('assertSafeFeedUrl', () => {
     expect(() => assertSafeFeedUrl('https://evil.example.com/feed.json')).toThrow(/not allowed/);
     expect(() => assertSafeFeedUrl('http://raw.githubusercontent.com/x')).toThrow(/https/);
     expect(() => assertSafeFeedUrl('https://user:pass@raw.githubusercontent.com/x')).toThrow(/credentials/);
+  });
+});
+
+describe('fetchFeed conditional requests', () => {
+  const url = 'https://raw.githubusercontent.com/YOUR_USERNAME/secweather/main/data/feed.json';
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it('sends validators and reports 304 as notModified', async () => {
+    const fetchMock = vi.fn(async () => new Response(null, { status: 304, headers: { ETag: '"v1"' } }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const result = await fetchFeed(url, 1000, { etag: '"v1"', lastModified: 'Wed, 09 Dec 2026 00:00:00 GMT' });
+    expect(result.notModified).toBe(true);
+    expect(result.items).toEqual([]);
+    expect(result.etag).toBe('"v1"');
+    const init = (fetchMock.mock.calls[0] as unknown[])[1] as { headers: Record<string, string> };
+    expect(init.headers['If-None-Match']).toBe('"v1"');
+    expect(init.headers['If-Modified-Since']).toBe('Wed, 09 Dec 2026 00:00:00 GMT');
+  });
+
+  it('captures validators from a 200 response and parses the feed', async () => {
+    const body = JSON.stringify({ schemaVersion: 1, generatedAt: '2026-12-10T00:00:00Z', items: [makeItem()] });
+    const fetchMock = vi.fn(async () => new Response(body, { status: 200, headers: { ETag: '"v2"' } }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const result = await fetchFeed(url, 1000);
+    expect(result.notModified).toBe(false);
+    expect(result.etag).toBe('"v2"');
+    expect(result.items).toHaveLength(1);
+    expect(result.generatedAt).toBe('2026-12-10T00:00:00.000Z');
   });
 });

@@ -1,4 +1,4 @@
-import type { AppSettings, Technology, ThemePreference } from '../types';
+import type { AppSettings, Technology, ThemePreference, UpdateMode } from '../types';
 import { DEFAULT_FEED_URL, assertSafeFeedUrl } from './feed';
 import { normalizeTechnology } from './data';
 import { isRecord, plainText, stringArray } from './text';
@@ -13,6 +13,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   notifications: true,
   startWithWindows: false,
   theme: 'system',
+  updateMode: 'standard',
   dismissedItems: [],
   lastCheckedAt: null,
   seenInitialized: false,
@@ -64,6 +65,11 @@ export function normalizeSettings(raw: unknown): AppSettings {
   const theme: ThemePreference =
     raw.theme === 'light' || raw.theme === 'dark' || raw.theme === 'system' ? raw.theme : 'system';
 
+  const updateMode: UpdateMode =
+    raw.updateMode === 'live' || raw.updateMode === 'manual' || raw.updateMode === 'standard'
+      ? raw.updateMode
+      : 'standard';
+
   const dismissedItems: string[] = [];
   if (Array.isArray(raw.dismissedItems)) {
     for (const entry of raw.dismissedItems.slice(0, 1000)) {
@@ -83,6 +89,7 @@ export function normalizeSettings(raw: unknown): AppSettings {
     notifications: raw.notifications !== false,
     startWithWindows: raw.startWithWindows === true,
     theme,
+    updateMode,
     dismissedItems,
     lastCheckedAt: typeof raw.lastCheckedAt === 'string' && Number.isFinite(Date.parse(raw.lastCheckedAt))
       ? new Date(raw.lastCheckedAt).toISOString()

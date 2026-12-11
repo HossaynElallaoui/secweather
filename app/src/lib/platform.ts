@@ -143,3 +143,27 @@ export function onWidgetPlacement(
 ): Promise<() => void> {
   return listenEvent('secweather://widget-position', handler);
 }
+
+/** Rust -> main window: items fetched directly in Live mode (unvalidated). */
+export function onLiveItems(handler: (items: unknown[]) => void): Promise<() => void> {
+  return listenEvent<unknown[]>('secweather://live-items', handler);
+}
+
+/** Tell the Rust side whether the direct (Live) fetcher should run. */
+export async function setLiveMode(enabled: boolean): Promise<void> {
+  if (typeof window === 'undefined' || !('__TAURI_INTERNALS__' in window)) return;
+  try {
+    const { invoke } = await import('@tauri-apps/api/core');
+    await invoke('set_live_mode', { enabled });
+  } catch (error) {
+    console.error('could not set live mode', error);
+  }
+}
+
+/** Ask the Rust side to fetch direct sources now. Returns raw item objects. */
+export async function fetchLiveNow(): Promise<unknown[]> {
+  if (typeof window === 'undefined' || !('__TAURI_INTERNALS__' in window)) return [];
+  const { invoke } = await import('@tauri-apps/api/core');
+  const result = await invoke<unknown[]>('fetch_live_now');
+  return Array.isArray(result) ? result : [];
+}

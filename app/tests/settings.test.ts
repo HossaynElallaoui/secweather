@@ -93,4 +93,13 @@ describe('normalizeSettings', () => {
     ).toEqual(['sw_abc123', 'ok_id-1']);
     expect(normalizeSettings({ dismissedItems: 'nope' }).dismissedItems).toEqual([]);
   });
+
+  it('normalizes updateMode with standard as default', () => {
+    expect(normalizeSettings({}).updateMode).toBe('standard');
+    expect(normalizeSettings({ updateMode: 'standard' }).updateMode).toBe('standard');
+    expect(normalizeSettings({ updateMode: 'live' }).updateMode).toBe('live');
+    expect(normalizeSettings({ updateMode: 'manual' }).updateMode).toBe('manual');
+    expect(normalizeSettings({ updateMode: 'aggressive' }).updateMode).toBe('standard');
+    expect(normalizeSettings(null).updateMode).toBe('standard');
+  });
 });

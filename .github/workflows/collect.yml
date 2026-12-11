@@ -2,8 +2,10 @@ name: Collect security feed
 
 on:
   schedule:
-    # Every 2 hours. GitHub may delay scheduled runs at peak times.
-    - cron: '17 */2 * * *'
+    # Every 5 minutes (at :03, :08, ..., :58). GitHub may delay scheduled
+    # runs at peak times; the concurrency group below serializes runs (at
+    # most one queued), and the collector enforces per-source rate limits.
+    - cron: '3-58/5 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -56,11 +58,28 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run collect -- --data-dir ../data
 
-      - name: Commit updated feed
+      - name: Commit updated feed (with heartbeat)
         run: |
+          # Commit only on real content changes. The collector rewrites
+          # generatedAt/stats every run, so compare the items arrays: if
+          # they are identical, commit at most once an hour as a heartbeat
+          # (refreshes generatedAt so installed apps don't show "stale").
           if git diff --quiet -- data/feed.json; then
-            echo "Feed unchanged."
+            echo "Feed file unchanged."
             exit 0
+          fi
+          git show HEAD:data/feed.json > /tmp/feed.previous.json
+          if jq -S '.items' /tmp/feed.previous.json | cmp -s - <(jq -S '.items' data/feed.json); then
+            last_ts=$(git log -1 --format=%ct -- data/feed.json)
+            now_ts=$(date +%s)
+            age_min=$(( (now_ts - last_ts) / 60 ))
+            if [ "$age_min" -lt 55 ]; then
+              echo "Feed items unchanged and last feed commit was ${age_min}m ago; skipping heartbeat."
+              exit 0
+            fi
+            echo "Feed items unchanged; heartbeat commit (${age_min}m since last feed commit)."
+          else
+            echo "Feed items changed; committing."
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

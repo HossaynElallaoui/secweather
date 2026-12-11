@@ -8,11 +8,19 @@ export interface CachedFeed {
   generatedAt: string | null;
 }
 
+/** HTTP conditional-request validators for the GitHub feed URL. */
+export interface FeedValidators {
+  etag: string | null;
+  lastModified: string | null;
+}
+
 export interface Storage {
   getSettings(): Promise<AppSettings>;
   saveSettings(settings: AppSettings): Promise<void>;
   cacheFeed(feed: CachedFeed): Promise<void>;
   loadFeed(): Promise<CachedFeed | null>;
+  getFeedValidators(url: string): Promise<FeedValidators>;
+  saveFeedValidators(url: string, validators: FeedValidators): Promise<void>;
   addSeen(ids: string[]): Promise<void>;
   getSeen(): Promise<Set<string>>;
 }
@@ -144,6 +152,32 @@ class TauriStorage implements Storage {
     const rows = await db.select<Array<{ id: string }>>('SELECT id FROM seen LIMIT 20000');
     return new Set(rows.map((row) => row.id));
   }
+
+  async getFeedValidators(url: string): Promise<FeedValidators> {
+    const db = await this.db();
+    const rows = await db.select<Array<{ key: string; value: string }>>(
+      "SELECT key, value FROM settings WHERE key IN ($1, $2)",
+      [`feed-etag:${url}`, `feed-last-modified:${url}`],
+    );
+    const byKey = new Map(rows.map((row) => [row.key, row.value]));
+    return {
+      etag: byKey.get(`feed-etag:${url}`) || null,
+      lastModified: byKey.get(`feed-last-modified:${url}`) || null,
+    };
+  }
+
+  async saveFeedValidators(url: string, validators: FeedValidators): Promise<void> {
+    const db = await this.db();
+    for (const [key, value] of [
+      [`feed-etag:${url}`, validators.etag ?? ''],
+      [`feed-last-modified:${url}`, validators.lastModified ?? ''],
+    ] as const) {
+      await db.execute(
+        'INSERT INTO settings (key, value) VALUES ($1, $2) ON CONFLICT(key) DO UPDATE SET value = excluded.value',
+        [key, value],
+      );
+    }
+  }
 }
 
 class BrowserStorage implements Storage {
@@ -215,6 +249,35 @@ class BrowserStorage implements Storage {
       return new Set(Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === 'string') : []);
     } catch {
       return new Set();
+    }
+  }
+
+  async getFeedValidators(url: string): Promise<FeedValidators> {
+    try {
+      const raw = localStorage.getItem(this.key('feed-validators'));
+      const parsed: unknown = raw ? JSON.parse(raw) : null;
+      if (!parsed || typeof parsed !== 'object') return { etag: null, lastModified: null };
+      const record = (parsed as Record<string, unknown>)[url];
+      if (!record || typeof record !== 'object') return { etag: null, lastModified: null };
+      const value = record as { etag?: unknown; lastModified?: unknown };
+      return {
+        etag: typeof value.etag === 'string' && value.etag ? value.etag : null,
+        lastModified: typeof value.lastModified === 'string' && value.lastModified ? value.lastModified : null,
+      };
+    } catch {
+      return { etag: null, lastModified: null };
+    }
+  }
+
+  async saveFeedValidators(url: string, validators: FeedValidators): Promise<void> {
+    try {
+      const raw = localStorage.getItem(this.key('feed-validators'));
+      const parsed: unknown = raw ? JSON.parse(raw) : {};
+      const all = parsed && typeof parsed === 'object' ? (parsed as Record<string, unknown>) : {};
+      all[url] = validators;
+      localStorage.setItem(this.key('feed-validators'), JSON.stringify(all));
+    } catch {
+      // Ignore.
     }
   }
 }

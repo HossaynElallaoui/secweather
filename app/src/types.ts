@@ -89,6 +89,14 @@ export interface WidgetPosition {
 
 export type ThemePreference = 'system' | 'light' | 'dark';
 
+/**
+ * How the app refreshes:
+ * - standard: poll the GitHub feed.json every 5 minutes (ETag-conditional)
+ * - live: same, plus the Rust side fetches CISA KEV + RSS sources directly
+ * - manual: only when the user presses Refresh
+ */
+export type UpdateMode = 'standard' | 'live' | 'manual';
+
 export interface AppSettings {
   schemaVersion: 1;
   onboarded: boolean;
@@ -100,6 +108,8 @@ export interface AppSettings {
   startWithWindows: boolean;
   /** UI theme; 'system' follows the OS light/dark setting. */
   theme: ThemePreference;
+  /** Feed refresh mode (see UpdateMode). Defaults to 'standard'. */
+  updateMode: UpdateMode;
   /** Item ids the user marked "I've updated this"; hidden locally. */
   dismissedItems: string[];
   lastCheckedAt: string | null;

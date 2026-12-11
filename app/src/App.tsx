@@ -1,13 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { AppSettings, FeedItem, Technology } from './types';
 import { allTechnologies, SEED_FEED } from './lib/data';
-import { fetchFeed, parseFeed } from './lib/feed';
+import { fetchFeed, parseFeed, parseItem } from './lib/feed';
+import { dedupeItems } from './lib/dedupe';
+import { nextCheckDelayMs, shouldAutoRefresh } from './lib/updateMode';
 import { analyzeItems } from './lib/match';
 import {
   computeWeather,
   dailyAlertCounts,
   FEED_STALE_HOURS,
   filterByDay,
+  itemRecencyTime,
   sortByUrgency,
   WEATHER_WINDOW_DAYS,
 } from './lib/status';
@@ -16,14 +19,17 @@ import { getStorage, isTauri } from './lib/storage';
 import {
   emitWidgetState,
   ensureNotificationPermission,
+  fetchLiveNow,
   isOnline,
   notify,
   onFeedRefreshRequest,
+  onLiveItems,
   onTrayRefresh,
   onWidgetLock,
   onWidgetPlacement,
   onWidgetReady,
   openExternal,
+  setLiveMode,
   syncAutostart,
 } from './lib/platform';
 import { buildWidgetSummary, type WidgetSummary } from './lib/widget';
@@ -68,6 +74,11 @@ export default function App() {
   const settingsRef = useRef<AppSettings | null>(null);
   const booted = useRef(false);
   const refreshingRef = useRef(false);
+  // Last good GitHub-feed items and last good Live items are merged for
+  // display; either side can refresh without discarding the other.
+  const githubItemsRef = useRef<FeedItem[]>([]);
+  const liveItemsRef = useRef<FeedItem[]>([]);
+  const feedGeneratedAtRef = useRef<string | null>(null);
   const versionTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const widgetWantedRef = useRef(false);
   const widgetSummaryRef = useRef<WidgetSummary | null>(null);
@@ -95,54 +106,111 @@ export default function App() {
     return () => clearInterval(timer);
   }, []);
 
+  /** Notify once per new urgent item: unseen (seen-set) + exploited/critical + matched. */
+  const notifyForNewItems = useCallback(
+    async (candidates: FeedItem[], current: AppSettings) => {
+      if (!current.notifications) return;
+      const seen = await storage.getSeen();
+      const techs = allTechnologies(current.customTechnologies).filter((tech) =>
+        current.technologies.includes(tech.id),
+      );
+      const recent = candidates.filter((item) => {
+        if (seen.has(item.id)) return false;
+        const recency = itemRecencyTime(item);
+        return Number.isFinite(recency) && recency > Date.now() - 14 * 86_400_000;
+      });
+      const urgent = recent.filter(
+        (item) =>
+          (item.activelyExploited || item.severity === 'critical') &&
+          analyzeItems([item], techs)[0]?.matched === true,
+      );
+      if (urgent.length > 0 && (await ensureNotificationPermission())) {
+        const first = urgent[0];
+        await notify(
+          `SecWeather: ${urgent.length} new urgent ${urgent.length === 1 ? 'item' : 'items'}`,
+          first ? `${first.title}${first.cve ? ` (${first.cve})` : ''}` : 'Check your stack.',
+        );
+      }
+    },
+    [storage],
+  );
+
+  /** Merge GitHub + Live item sets, publish to state/cache, return merged. */
+  const publishMerged = useCallback(async (): Promise<FeedItem[]> => {
+    const merged = dedupeItems([...githubItemsRef.current, ...liveItemsRef.current]);
+    setItems(merged);
+    await storage.cacheFeed({ items: merged, generatedAt: feedGeneratedAtRef.current });
+    return merged;
+  }, [storage]);
+
+  /** Validate raw Live items (same parseItem gate as the GitHub feed) and merge them in. */
+  const applyLiveItems = useCallback(
+    async (rawItems: unknown[], current: AppSettings): Promise<boolean> => {
+      const parsed = rawItems
+        .map((raw) => parseItem(raw))
+        .filter((item): item is FeedItem => item !== null);
+      if (parsed.length === 0) return false;
+      liveItemsRef.current = parsed;
+      const merged = await publishMerged();
+      setOffline(false);
+      await notifyForNewItems(merged, current);
+      await storage.addSeen(merged.map((item) => item.id));
+      saveSettings({ lastCheckedAt: new Date().toISOString() });
+      return true;
+    },
+    [notifyForNewItems, publishMerged, saveSettings, storage],
+  );
+
   const refresh = useCallback(
     async (silent = false) => {
       const current = settingsRef.current;
       if (!current || refreshingRef.current) return;
       refreshingRef.current = true;
       setRefreshing(true);
+      let ghError: unknown = null;
+      let applied = false;
       try {
-        const parsed = await fetchFeed(current.feedUrl);
-        if (parsed.items.length === 0) throw new Error('The feed contains no valid items.');
-        setItems(parsed.items);
-        setFeedGeneratedAt(parsed.generatedAt);
-        setOffline(false);
-        await storage.cacheFeed({ items: parsed.items, generatedAt: parsed.generatedAt });
-
-        if (current.notifications) {
-          const seen = await storage.getSeen();
-          const techs = allTechnologies(current.customTechnologies).filter((tech) =>
-            current.technologies.includes(tech.id),
-          );
-          const recent = parsed.items.filter(
-            (item) => !seen.has(item.id) && Date.parse(item.published) > Date.now() - 14 * 86_400_000,
-          );
-          const urgent = recent.filter(
-            (item) =>
-              (item.activelyExploited || item.severity === 'critical') &&
-              analyzeItems([item], techs)[0]?.matched === true,
-          );
-          if (urgent.length > 0 && (await ensureNotificationPermission())) {
-            const first = urgent[0];
-            await notify(
-              `SecWeather: ${urgent.length} new urgent ${urgent.length === 1 ? 'item' : 'items'}`,
-              first ? `${first.title}${first.cve ? ` (${first.cve})` : ''}` : 'Check your stack.',
-            );
-          }
+        const validators = await storage.getFeedValidators(current.feedUrl);
+        const fetched = await fetchFeed(current.feedUrl, 25_000, validators);
+        await storage.saveFeedValidators(current.feedUrl, {
+          etag: fetched.etag,
+          lastModified: fetched.lastModified,
+        });
+        if (fetched.notModified) {
+          setOffline(false);
+          applied = true;
+          saveSettings({ lastCheckedAt: new Date().toISOString() });
+        } else {
+          if (fetched.items.length === 0) throw new Error('The feed contains no valid items.');
+          githubItemsRef.current = fetched.items;
+          feedGeneratedAtRef.current = fetched.generatedAt;
+          setFeedGeneratedAt(fetched.generatedAt);
+          setOffline(false);
+          const merged = await publishMerged();
+          await notifyForNewItems(merged, current);
+          await storage.addSeen(merged.map((item) => item.id));
+          saveSettings({ lastCheckedAt: new Date().toISOString() });
+          applied = true;
         }
-
-        await storage.addSeen(parsed.items.map((item) => item.id));
-        saveSettings({ lastCheckedAt: new Date().toISOString() });
       } catch (error) {
-        if (!silent) {
-          setToast(error instanceof Error ? error.message : 'Refresh failed.');
-        }
-      } finally {
-        refreshingRef.current = false;
-        setRefreshing(false);
+        ghError = error;
+        console.error('github feed refresh failed', error);
       }
+      if (current.updateMode === 'live' && isTauri()) {
+        try {
+          const liveRaw = await fetchLiveNow();
+          if (liveRaw.length > 0 && (await applyLiveItems(liveRaw, current))) applied = true;
+        } catch (error) {
+          console.error('live refresh failed', error);
+        }
+      }
+      if (!applied && !silent) {
+        setToast(ghError instanceof Error ? ghError.message : 'Refresh failed.');
+      }
+      refreshingRef.current = false;
+      setRefreshing(false);
     },
-    [saveSettings, storage],
+    [applyLiveItems, notifyForNewItems, publishMerged, saveSettings, storage],
   );
 
   useEffect(() => {
@@ -156,6 +224,8 @@ export default function App() {
 
       const cached = await storage.loadFeed();
       const initial = cached ?? SEED_FEED;
+      githubItemsRef.current = initial.items;
+      feedGeneratedAtRef.current = initial.generatedAt;
       setItems(initial.items);
       setFeedGeneratedAt(initial.generatedAt);
       setOffline(!cached);
@@ -170,8 +240,7 @@ export default function App() {
       if (isTauri() && loaded.startWithWindows) void syncAutostart(true);
       if (loaded.notifications) void ensureNotificationPermission();
 
-      const stale = !loaded.lastCheckedAt || Date.now() - Date.parse(loaded.lastCheckedAt) > 30 * 60_000;
-      if (stale && isOnline()) void refresh(true);
+      if (shouldAutoRefresh(loaded.updateMode) && isOnline()) void refresh(true);
     })();
   }, [refresh, saveSettings, storage]);
 
@@ -209,17 +278,44 @@ export default function App() {
     };
   }, [refresh, saveSettings]);
 
-  // While the app is open, quietly re-check every 15 minutes when online. The
-  // collector publishes every 2 hours; this keeps an always-on tray install
-  // reasonably fresh without hammering GitHub.
+  // Poll every 5 minutes (± jitter) in Standard/Live modes; Manual never
+  // schedules. Live-mode direct fetching runs on the Rust side (its own
+  // jittered 5-minute loop) and arrives via the live-items event below.
   useEffect(() => {
-    const timer = setInterval(() => {
-      if (!isOnline()) return;
-      const last = settingsRef.current?.lastCheckedAt;
-      if (!last || Date.now() - Date.parse(last) > 60 * 60_000) void refresh(true);
-    }, 15 * 60_000);
-    return () => clearInterval(timer);
-  }, [refresh]);
+    const mode = settings?.updateMode;
+    if (!mode || mode === 'manual') return;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const schedule = () => {
+      const delay = nextCheckDelayMs(mode);
+      if (delay === null) return;
+      timer = setTimeout(() => {
+        if (isOnline()) void refresh(true);
+        schedule();
+      }, delay);
+    };
+    schedule();
+    return () => {
+      if (timer) clearTimeout(timer);
+    };
+  }, [refresh, settings?.updateMode]);
+
+  // Keep the Rust direct fetcher in sync with the chosen mode.
+  useEffect(() => {
+    if (!settings) return;
+    void setLiveMode(settings.updateMode === 'live');
+  }, [settings?.updateMode, settings]);
+
+  // Rust Live-mode pushes: validate, merge with the GitHub feed, notify once.
+  useEffect(() => {
+    let dispose: (() => void) | undefined;
+    void onLiveItems((raw) => {
+      const current = settingsRef.current;
+      if (current?.updateMode === 'live') void applyLiveItems(raw, current);
+    }).then((cleanup) => {
+      dispose = cleanup;
+    });
+    return () => dispose?.();
+  }, [applyLiveItems]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {

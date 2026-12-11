@@ -49,8 +49,20 @@ not against an aspiration.
 - Close button hides to tray; Quit is in the tray menu.
 - Optional start with Windows through the autostart plugin, launching hidden.
 - Notifications for new, relevant, actively exploited or critical items.
+- Update modes (Settings → Feed, default Standard): the GitHub feed is polled
+  on startup and every 5 minutes (±30s jitter) with ETag/If-Modified-Since
+  conditional requests (validators persisted per feed URL; 304 = no-op other
+  than Last checked). **Live** mode additionally runs a Rust fetcher
+  (`app/src-tauri/src/live.rs`) that pulls CISA KEV + the five RSS sources
+  directly every ~5 minutes from the fixed https allowlist bundled in
+  `data/sources.json` (no redirects, 10s timeouts, 8MB/1MB size caps,
+  per-source exponential backoff). Live items re-enter through the same
+  `parseItem` gate, then merge with the GitHub feed via an app-side dedupe
+  port that is byte-for-byte compatible with the collector (synchronous
+  SHA-256 item ids verified against collector vectors). **Manual** mode
+  never polls. Each new relevant urgent item notifies only once (seen-set).
 - Offline cache and stale-feed indicators.
-- 112 unit tests pass; `tsc --noEmit` and `vite build` pass.
+- 121 unit tests pass; `tsc --noEmit` and `vite build` pass.
 - `cargo check` passes with the MSVC toolchain and Windows 11 SDK.
 - Manually exercised in a browser against the bundled feed: onboarding,
   matching, weather, filters, item list, and detail drawer rendered without
@@ -125,11 +137,16 @@ not against an aspiration.
 
 ### Automation
 
-- `.github/workflows/collect.yml` runs every two hours, on manual dispatch, and
-  when collector/data sources change.
+- `.github/workflows/collect.yml` runs every 5 minutes (`3-58/5 * * * *`),
+  on manual dispatch, and when collector/data sources change. Runs are
+  serialized by the `collect-feed` concurrency group and the collector's
+  per-source rate limiters apply.
 - Runs typecheck and tests before collecting.
 - Passes optional `NVD_API_KEY` and the automatic `GITHUB_TOKEN`.
-- Commits `data/feed.json` only when it changed and uploads it as an artifact.
+- Commits `data/feed.json` only when the `items` array actually changed;
+  otherwise it commits at most once an hour as a heartbeat so `generatedAt`
+  stays fresh and installed apps don't show "stale" from feed age alone.
+  Also uploads the feed as an artifact.
 - `.github/workflows/release.yml` runs on `v*` tags on a Windows runner:
   ensures NSIS (Chocolatey fallback), runs app tests/typecheck, builds with
   `npm run bundle`, computes the installer's SHA256, and attaches the installer
@@ -224,6 +241,15 @@ not against an aspiration.
     but there is no repeatable automated check for pointer interaction on an
     always-on-bottom window.
 
+18. **Live mode was unit-tested but not smoke-tested against the real
+    sources in this pass (skipped at the maintainer's request).** The Rust
+    parsers/fetcher have unit tests (`cargo test`, 5 tests) and the merged
+    desktop build compiles, but a live end-to-end fetch of CISA KEV + RSS
+    through the running app was not exercised. The RSS parser is a
+    hand-rolled subset (item/entry blocks, common date formats); exotic
+    feeds may yield fewer items, in which case the GitHub feed remains the
+    fallback by design.
+
 ## Open issues
 
 - Create the GitHub repository, point `DEFAULT_FEED_URL` and the NSIS
@@ -255,7 +281,7 @@ npm run typecheck        # passed
 npm run collect -- --data-dir ../data
 
 cd ../app
-npm test                 # 112 passed
+npm test                 # 121 passed
 npm run typecheck        # passed
 npm run build            # passed
 npm run build:desktop    # Tauri release exe
@@ -264,7 +290,7 @@ npm run installer        # NSIS installer
 
 Installer:
 
-`app/src-tauri/target/release/bundle/nsis/SecWeather_0.1.0_x64-setup.exe`
+`app/src-tauri/target/release/bundle/nsis/SecWeather_0.2.0_x64-setup.exe`
 
 Installer verification: silent install into
 `%TEMP%\opencode\SecWeatherTest5` created the application, uninstaller, desktop
