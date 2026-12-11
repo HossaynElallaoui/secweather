@@ -1,8 +1,140 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T13:35:13.625Z",
+  "generatedAt": "2026-12-11T15:30:27.242Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_ded841d67195046db0c6c6c3",
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack,…",
+      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "source": "securityweek",
+      "sourceName": "SecurityWeek",
+      "sources": [
+        "securityweek"
+      ],
+      "kind": "news",
+      "published": "2026-12-11T15:25:18.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6d48a49f81b40282ba2a199a",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure…",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sources": [
+        "bleepingcomputer"
+      ],
+      "kind": "news",
+      "published": "2026-12-11T15:01:11.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b9596702162340b4213083af",
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the…",
+      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "source": "securityweek",
+      "sourceName": "SecurityWeek",
+      "sources": [
+        "securityweek"
+      ],
+      "kind": "news",
+      "published": "2026-12-11T14:15:00.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e69b47cc1efd5afc021f56dc",
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure…",
+      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "source": "securityweek",
+      "sourceName": "SecurityWeek",
+      "sources": [
+        "securityweek"
+      ],
+      "kind": "news",
+      "published": "2026-12-11T14:00:00.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_aeea8ff51472f80b0f911fa2",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5)…",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-11T13:37:18.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-145705",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7a50c3d98425e14ef34a34c2",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "source": "securityweek",
+      "sourceName": "SecurityWeek",
+      "sources": [
+        "securityweek"
+      ],
+      "kind": "news",
+      "published": "2026-12-11T13:32:50.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_0f032c192a3963180b65a2e5",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -3136,28 +3268,6 @@
       "dueDate": null
     },
     {
-      "id": "sw_f4eef8b18bc496b9786d1c09",
-      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-      "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek.",
-      "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-      "source": "securityweek",
-      "sourceName": "SecurityWeek",
-      "sources": [
-        "securityweek"
-      ],
-      "kind": "news",
-      "published": "2026-12-10T15:31:31.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_0ebac8c453cf28efd45af0c5",
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
@@ -3169,50 +3279,6 @@
       ],
       "kind": "news",
       "published": "2026-12-10T14:04:41.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f0dbae45099727ae4e0900f5",
-      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-      "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek.",
-      "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-      "source": "securityweek",
-      "sourceName": "SecurityWeek",
-      "sources": [
-        "securityweek"
-      ],
-      "kind": "news",
-      "published": "2026-12-10T13:25:16.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f44cd7c2ed4a444bbdf42a36",
-      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-      "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals…",
-      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-      "source": "securityweek",
-      "sourceName": "SecurityWeek",
-      "sources": [
-        "securityweek"
-      ],
-      "kind": "news",
-      "published": "2026-12-10T12:29:25.000Z",
       "dateAdded": null,
       "severity": "unknown",
       "cvss": null,
@@ -3330,28 +3396,6 @@
       "cwes": [],
       "affected": [],
       "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1d218c85a25152c75b31ec75",
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "source": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sources": [
-        "bleepingcomputer"
-      ],
-      "kind": "news",
-      "published": "2026-12-10T09:44:22.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": true,
       "action": null,
       "dueDate": null
     },
@@ -8482,28 +8526,6 @@
       "dueDate": null
     },
     {
-      "id": "sw_e1d33f8910b81fcb943185ed",
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have…",
-      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-09T06:22:36.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_a56c6d6f39aed0e63040643e",
       "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
       "summary": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
@@ -8880,8 +8902,7 @@
       "source": "cisa-kev",
       "sourceName": "CISA Known Exploited Vulnerabilities",
       "sources": [
-        "cisa-kev",
-        "securityweek"
+        "cisa-kev"
       ],
       "kind": "vulnerability",
       "published": "2026-12-09T00:00:00.000Z",
@@ -8903,8 +8924,7 @@
       ],
       "activelyExploited": true,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-12-12T00:00:00.000Z",
-      "stale": false
+      "dueDate": "2026-12-12T00:00:00.000Z"
     },
     {
       "id": "sw_19420f8d6504a30d1026e4a9",
@@ -9970,6 +9990,824 @@
           "ecosystem": "npm"
         }
       ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a4207c346d4142a488deec0a",
+      "title": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03.",
+      "summary": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:43.113Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.6,
+      "cve": "CVE-2026-146730",
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c82c2b7715a970ab283a3577",
+      "title": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02.",
+      "summary": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:42.660Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.6,
+      "cve": "CVE-2026-146729",
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_610394f9b0b2ef22a65dca11",
+      "title": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability.",
+      "summary": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:42.050Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-146462",
+      "cwes": [
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bfc7c277ed4bbede54c94746",
+      "title": "**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_auth” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an…",
+      "summary": "**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_auth” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an authenticated adjacent attacker on the WLAN to execute operating system (OS) commands by intercepting a valid session token and impersonating an administrator.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146444",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:41.623Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.4,
+      "cve": "CVE-2026-146444",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5181c17c63d0ca0ccdfcd696",
+      "title": "SAP Cloud Connector does not perform sufficient authorization checks for certain functions.",
+      "summary": "SAP Cloud Connector does not perform sufficient authorization checks for certain functions. A privileged user with support-level access could invoke operations that would otherwise be restricted. The affected management interface is only accessible from within an adjacent network. Successful exploitation could allow the attacker to execute unauthorized actions, resulting in a high impact on confidentiality, integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144757",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:41.467Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.8,
+      "cve": "CVE-2026-144757",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6074553e4f382c6ae2d24c70",
+      "title": "SAP Cloud Connector allows a privileged user with support-level access to invoke certain administrative functions without proper authorization checks.",
+      "summary": "SAP Cloud Connector allows a privileged user with support-level access to invoke certain administrative functions without proper authorization checks. The affected functionality is typically only reachable from within the internal network. Successful exploitation could allow the attacker to obtain sensitive credentials belonging to another trust boundary, resulting in a high impact on confidentiality. There is no impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144756",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:41.313Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.2,
+      "cve": "CVE-2026-144756",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_db7164592b06472216b9c1f1",
+      "title": "SAP NetWeaver (Internet Graphics Service) expose residual information from a previous client's request to an unauthenticated user via ordinary HTTP requests.",
+      "summary": "SAP NetWeaver (Internet Graphics Service) expose residual information from a previous client's request to an unauthenticated user via ordinary HTTP requests. This results in a low impact on confidentiality with no impact on integrity or availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144755",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:41.157Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-144755",
+      "cwes": [
+        "CWE-226"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f1eb05adc4ecbdde2b4942e7",
+      "title": "SAP NetWeaver (Internet Graphics Service) allows an unauthenticated user to send a specially crafted request, causing the service process to crash repeatedly and resulting in a denial-of-service…",
+      "summary": "SAP NetWeaver (Internet Graphics Service) allows an unauthenticated user to send a specially crafted request, causing the service process to crash repeatedly and resulting in a denial-of-service condition. This results in a high impact on availability with no impact on confidentiality or integrity.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144754",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:41.000Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.9,
+      "cve": "CVE-2026-144754",
+      "cwes": [
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0bff9eee8ce0ea3f581aa6ae",
+      "title": "SAP ICM HTTP service of SAP HCM does not properly enforce server-side size limits on certain upload functionality.",
+      "summary": "SAP ICM HTTP service of SAP HCM does not properly enforce server-side size limits on certain upload functionality. A low-privileged authenticated attacker could send specially crafted requests to exhaust a shared internal storage resource. Successful exploitation could degrade the availability of multiple dependent application components, resulting in a low impact on availability. There is no impact on confidentiality and integrity.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144753",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:40.843Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-144753",
+      "cwes": [
+        "CWE-434"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_64125b06b0a683634071699d",
+      "title": "SAP HCM (HR Leave Request) does not perform sufficient authorization checks within certain affected functionality.",
+      "summary": "SAP HCM (HR Leave Request) does not perform sufficient authorization checks within certain affected functionality. A low-privileged attacker could exploit this to upload arbitrary file content associated with other users' records. Successful exploitation could allow the attacker to stage unauthorized file content in the system, resulting in a low impact on integrity. There is no impact on confidentiality and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135836",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:40.677Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-135836",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_95a888e147b05788033268df",
+      "title": "SAP ICM HTTP service of SAP HCM does not perform sufficient validation of uploaded file content in certain attachment functionality.",
+      "summary": "SAP ICM HTTP service of SAP HCM does not perform sufficient validation of uploaded file content in certain attachment functionality. An attacker with low privileges could use a specially crafted request to bypass file type validation. Successful exploitation could allow the attacker to persist mislabeled content, resulting in a high impact on integrity. There is no impact on confidentiality and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135835",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:40.483Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-135835",
+      "cwes": [
+        "CWE-434"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2c76e3965f5f4686751033c8",
+      "title": "SAP Cloud Connector allows a delegated administrative user to invoke certain high-availability functionality that is not adequately restricted by the authorization model.",
+      "summary": "SAP Cloud Connector allows a delegated administrative user to invoke certain high-availability functionality that is not adequately restricted by the authorization model. Exploitation is only possible under certain conditions, including a specific operational mode and configuration state of the instance. Successful exploitation could allow the attacker to escalate privileges to a full administrative role on the affected instance, impacting additional components beyond the vulnerable service. This results in a high impact on confidentiality, a low impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135834",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:40.323Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.8,
+      "cve": "CVE-2026-135834",
+      "cwes": [
+        "CWE-642"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_260dc4d0532cceff2a60c79a",
+      "title": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted…",
+      "summary": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted requests that could invoke restricted functionality. Successful exploitation could result in a low impact on the confidentiality, integrity, and availability of the application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135833",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:40.170Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.4,
+      "cve": "CVE-2026-135833",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1130df8897696660a118a164",
+      "title": "SAP HCM Employee Profile UI5 application does not enforce sufficient restrictions on file uploads in certain functionality.",
+      "summary": "SAP HCM Employee Profile UI5 application does not enforce sufficient restrictions on file uploads in certain functionality. An attacker authenticated as a non-administrative user could repeatedly send specially crafted requests to exhaust shared system resources. Successful exploitation could degrade service for other components relying on the same resources, resulting in a low impact on availability. There is no impact on confidentiality and integrity.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135832",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:40.010Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-135832",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_136eb5161ec67d293349e717",
+      "title": "SAP HCM Employee Profile UI5 application does not perform sufficient authorization checks on certain requests.",
+      "summary": "SAP HCM Employee Profile UI5 application does not perform sufficient authorization checks on certain requests. An attacker with low privileges could send a specially crafted request to upload arbitrary file content against records belonging to other users. Successful exploitation could allow the attacker to stage unauthorized content that persists in the system, resulting in a low impact on integrity. There is no impact on confidentiality and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135831",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:39.847Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-135831",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_73242defb519d72a6db46fdb",
+      "title": "SAP HCM Employee Profile UI5 application does not sufficiently validate uploaded file content against the declared file type.",
+      "summary": "SAP HCM Employee Profile UI5 application does not sufficiently validate uploaded file content against the declared file type. An attacker with low privileges could send a specially crafted request to store arbitrary file content under a misleading file type label. Downstream components that trust the stored metadata could then process this content incorrectly. This results in a low impact on integrity. There is no impact on confidentiality and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135830",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:39.667Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-135830",
+      "cwes": [
+        "CWE-646"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_90afb295285fe6cc7107a7d6",
+      "title": "SAP Cloud Connector does not sufficiently validate the integrity of certain inputs, leading to a Code Injection vulnerability.",
+      "summary": "SAP Cloud Connector does not sufficiently validate the integrity of certain inputs, leading to a Code Injection vulnerability. An administrator could be tricked into importing specially crafted content from an adjacent network. This could allow attacker-controlled code to be executed by the application, enabling the attacker to control the behavior of the application. Successful exploitation results in a high impact on integrity and a low impact on availability. There is no impact on confidentiality.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135829",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:39.513Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.2,
+      "cve": "CVE-2026-135829",
+      "cwes": [
+        "CWE-22"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f76065d8864867c31c01e301",
+      "title": "SAP NetWeaver (Message Server) does not perform authentication checks for certain functionality.",
+      "summary": "SAP NetWeaver (Message Server) does not perform authentication checks for certain functionality. An unauthenticated attacker could invoke the affected functionality to retrieve sensitive information. This results in a high impact on confidentiality. There is no impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120179",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:39.350Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-120179",
+      "cwes": [
+        "CWE-497"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_90553a82256ae00c9f96a782",
+      "title": "SAP's public Cloud SK documentation instructs developers to run commands referencing pm package names that are not registered under SAP's organization.",
+      "summary": "SAP's public Cloud SK documentation instructs developers to run commands referencing pm package names that are not registered under SAP's organization. Any third party who claims those names can have their code automatically downloaded and executed on a developer's machine. Since these names are not registered under the SAP organization on pm, bare-name invocations resolve from the public pm registry. An actor controlling such a package could serve and silently execute arbitrary code on any developer or Al coding agent that follows the documented steps verbatim, resulting in a high impact on…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120177",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:39.190Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.4,
+      "cve": "CVE-2026-120177",
+      "cwes": [
+        "CWE-829"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c4f9902651d7ea3debdc50e3",
+      "title": "SAP Manufacturing Integration and Intelligence (MII) does not sufficiently validate certain input parameters in affected functionality, allowing an authenticated attacker with elevated privileges to…",
+      "summary": "SAP Manufacturing Integration and Intelligence (MII) does not sufficiently validate certain input parameters in affected functionality, allowing an authenticated attacker with elevated privileges to send a specially crafted request that forces the application to connect to an attacker-controlled destination using configured credentials. Successful exploitation could result in a low impact on the confidentiality, integrity, and availability of the affected application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120176",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:39.037Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.6,
+      "cve": "CVE-2026-120176",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5acf1bb976a681d57015781c",
+      "title": "SAP Overall Equipment Effectiveness (OEE) does not sufficiently validate certain user-supplied input, allowing an unauthenticated attacker to craft a malicious link which, when clicked by a victim,…",
+      "summary": "SAP Overall Equipment Effectiveness (OEE) does not sufficiently validate certain user-supplied input, allowing an unauthenticated attacker to craft a malicious link which, when clicked by a victim, redirects the victim's browser to an attacker-controlled destination. Successful exploitation could result in a low impact on the confidentiality and integrity of the application, with no impact on its availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120175",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:38.877Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-120175",
+      "cwes": [
+        "CWE-601"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d944dd6454ae4ee0ea1b6049",
+      "title": "The SAP Extended Passport library did not properly validate certain incoming requests.",
+      "summary": "The SAP Extended Passport library did not properly validate certain incoming requests. An unauthenticated attacker could send specially crafted requests to crash the affected process. Repeated exploitation could sustain a denial-of-service condition, resulting in a high impact on availability. There was no impact on confidentiality and integrity.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120174",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:38.713Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-120174",
+      "cwes": [
+        "CWE-125"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d9766744496c9733e1bc1fe2",
+      "title": "SAP NetWeaver Application Server Java (UDDI) returns distinguishable responses for certain requests.",
+      "summary": "SAP NetWeaver Application Server Java (UDDI) returns distinguishable responses for certain requests. An attacker with low privileges could use these distinguishable responses to determine whether a given username exists in the system. Successful exploitation could enable username enumeration, resulting in a low impact on confidentiality. There is no impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120173",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:38.547Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-120173",
+      "cwes": [
+        "CWE-204"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1a5456aea53df2f01d352996",
+      "title": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption.",
+      "summary": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the network receive buffer causing high impact on confidentiality and availability. Integrity is not impacted.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:38.383Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-120172",
+      "cwes": [
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e28b87612dffb20a734bbc13",
+      "title": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment.",
+      "summary": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:38.223Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 10,
+      "cve": "CVE-2026-120171",
+      "cwes": [
+        "CWE-494"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4dca361c38984037eb930070",
+      "title": "SAP NetWeaver Enterprise Portal does not sufficiently sanitize user-supplied input before including it in generated web content.",
+      "summary": "SAP NetWeaver Enterprise Portal does not sufficiently sanitize user-supplied input before including it in generated web content. An unauthenticated attacker could craft a malicious link and distribute it publicly. When a victim clicks the link, the injected script executes in the victim's browser, allowing the attacker to access and modify information related to the webclient. This results in a low impact on confidentiality and integrity. There is no impact on availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120170",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:38.063Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-120170",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b9638498027b486851d4fa0e",
+      "title": "SAP NetWeaver Process Orchestration (JWS adapter) does not perform sufficient authentication checks on certain internal services.",
+      "summary": "SAP NetWeaver Process Orchestration (JWS adapter) does not perform sufficient authentication checks on certain internal services. An unauthenticated attacker could send specially crafted requests to invoke affected functionality without authorization. Successful exploitation could allow the attacker to retrieve information about the server, resulting in a low impact on confidentiality. There is no impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120169",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:37.897Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-120169",
+      "cwes": [
+        "CWE-306"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a28ce3589c4787ae67af860b",
+      "title": "SAP Business One (client application) does not enforce loading of certain libraries from a trusted path during startup.",
+      "summary": "SAP Business One (client application) does not enforce loading of certain libraries from a trusted path during startup. A low-privileged attacker with local write access could place a malicious library in a directory within the search path. Exploitation is only possible under certain conditions and requires a victim to launch the client application. Successful exploitation could allow arbitrary code execution in the user's context, resulting in a high impact on confidentiality, integrity, and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120168",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:37.733Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.7,
+      "cve": "CVE-2026-120168",
+      "cwes": [
+        "CWE-427"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_60161e70b00473c3fb140764",
+      "title": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications.",
+      "summary": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript injection. This vulnerability can lead to OS command execution, access to environment variables and credentials, and modification of accessible files.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:37.567Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-120166",
+      "cwes": [
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e0a8e8a5856459c5edf2d81c",
+      "title": "SAP NetWeaver Process Integration (ABAP XI Integration Engine) does not perform sufficient authorization checks in certain remote-enabled functions.",
+      "summary": "SAP NetWeaver Process Integration (ABAP XI Integration Engine) does not perform sufficient authorization checks in certain remote-enabled functions. An attacker with low privileges could invoke the affected functionality to disclose application-specific configuration information. This results in a low impact on confidentiality. There is no impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120165",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:37.407Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-120165",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e4562a94744aee7ffa9f5c90",
+      "title": "SAP NetWeaver Enterprise Portal does not sufficiently encode user-supplied input reflected in server responses within certain affected functionality.",
+      "summary": "SAP NetWeaver Enterprise Portal does not sufficiently encode user-supplied input reflected in server responses within certain affected functionality. A low-privileged attacker could craft a malicious link containing specially crafted input. If a victim is tricked into clicking the link, the injected script executes in the victim's browser in the context of another trusted component. Successful exploitation could allow the attacker to access sensitive session information and modify limited browser content, resulting in a low impact on confidentiality and integrity. There is no impact on…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120163",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:37.240Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.4,
+      "cve": "CVE-2026-120163",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7f5f1d258db7a29979cf5f9f",
+      "title": "SAP Gateway does not properly initialize memory before including it in certain responses.",
+      "summary": "SAP Gateway does not properly initialize memory before including it in certain responses. An unauthenticated attacker could send a specially crafted request to receive a response containing sensitive memory contents. This results in a high impact on confidentiality. There is no impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120162",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:37.070Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-120162",
+      "cwes": [
+        "CWE-125"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4b01358784aed519df7d7de3",
+      "title": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher.",
+      "summary": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated attacker could exploit a crafted network request containing a malformed EPP header, potentially resulting in undefined behavior and abnormal program termination. Successful exploitation may have a high impact on the confidentiality, integrity, and availability of the application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:36.890Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9,
+      "cve": "CVE-2026-120161",
+      "cwes": [
+        "CWE-120"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c47254cad2403012adf293a0",
+      "title": "SAP NetWeaver Application Server Java (Web Container) does not properly normalize request paths before applying URL authorization checks.",
+      "summary": "SAP NetWeaver Application Server Java (Web Container) does not properly normalize request paths before applying URL authorization checks. An authenticated attacker with low privileges could send specially crafted requests to bypass these checks and read restricted internal resources. Successful exploitation could disclose sensitive internal configuration and session information, resulting in a low impact on the confidentiality of data. There is no impact on integrity and availability.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120011",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-08T02:18:36.710Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-120011",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -28776,776 +29614,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_f1f918ec9e80de14efb7c974",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: net: openvswitch: use skb_set_transport_header_careful() in parse_ipv6hdr() skb->transport_header is a 16-bit offset from…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: openvswitch: use skb_set_transport_header_careful() in parse_ipv6hdr() skb->transport_header is a 16-bit offset from skb->head, and U16_MAX is reserved as the \"not set\" value. skb_set_transport_header() silently truncates an offset that does not fit. parse_ipv6hdr() stores the payload offset found by ipv6_find_hdr(), which depends on the extension headers found in the packet. Should the value be truncated, key_extract_l3l4() would parse the L4 header at the wrong place. Since commit 3744b0964d52 (\"ipv6: Implement limits…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143523",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:21.843Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143523",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b385b5fb3ad5602972ce878f",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeated decapsulation can leave skb->data far from skb->head…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeated decapsulation can leave skb->data far from skb->head while the remaining packet data is still valid. Since the skb header positions are 16-bit offsets, a later header update can truncate and make header access use unrelated bytes and eventually crash. Limit receive headroom to 32 KiB. This is well beyond the headroom of normal packets while allowing the networking stack to pull enough headers in a single pass without overflowing 16-bit header offsets.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143522",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:21.727Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-143522",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1755173c1b6ecf3890419455",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: net: stmmac: drop the rest of the frame when napi_build_skb() fails If napi_build_skb() fails on the first buffer of a frame that…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: stmmac: drop the rest of the frame when napi_build_skb() fails If napi_build_skb() fails on the first buffer of a frame that spans several descriptors, stmmac_rx() drops that buffer but goes on with the next descriptor of the same frame as if a new frame started there. The rest of the frame is then passed up the stack as a frame of its own. A frame spans several descriptors when it does not fit in the RX buffers of one descriptor. Mark the frame as errored instead, so that its remaining descriptors are discarded like…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143521",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:21.623Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143521",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f4b20dc9bd74561a96250f31",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: net: stmmac: honour Rx checksum errors in the AF_XDP zero-copy path Commit ee0aace5f844 (\"net: stmmac: Correctly handle Rx checksum…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: stmmac: honour Rx checksum errors in the AF_XDP zero-copy path Commit ee0aace5f844 (\"net: stmmac: Correctly handle Rx checksum offload errors\") taught stmmac_rx() to honour the csum_none status, but stmmac_dispatch_skb_zc() still ignores it and sets CHECKSUM_UNNECESSARY for every IP frame whenever the checksum offload engine (CoE) is enabled. Since commit fe4042797651 (\"net: stmmac: dwmac4: stop hardware from dropping checksum-error packets\") dwmac4 delivers such frames instead of dropping them, so this path receives…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143520",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:21.510Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143520",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4c05ce7292c150ac3ac87fef",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: net: usb: smsc75xx: reject frames without a full header and FCS smsc75xx_rx_fixup() takes the frame length from the RX command word…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: usb: smsc75xx: reject frames without a full header and FCS smsc75xx_rx_fixup() takes the frame length from the RX command word supplied by the device and strips the FCS by using \"size - 4\" for the allocation, skb_put() and memcpy() of each frame that is not the last one in the URB. The length is only checked against an upper bound and against skb->len, so a device can report a length field of 2..5, which gives a size of 0..3 after RXW_PADDING is subtracted. size is a u32, so \"size - 4\" then wraps to…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143519",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:21.383Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143519",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d9d9bc7f487992b1f4413575",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvme-loop: release the target request when SG setup fails nvme_loop_queue_rq() calls nvmet_req_init(), which takes a reference on…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvme-loop: release the target request when SG setup fails nvme_loop_queue_rq() calls nvmet_req_init(), which takes a reference on the submission queue percpu ref, pins the namespace and, for a reservation-enabled namespace, takes a per-controller PR reference. If sg_alloc_table_chained() then fails under memory pressure, the function returns BLK_STS_RESOURCE without calling nvmet_req_uninit(). blk-mq retries the same request and nvmet_req_init() overwrites req->ns and req->pc_ref, leaking the queue, namespace and PR…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143518",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:21.250Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143518",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_258d823a0844ed3cc27c64df",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvme: stop asynchronous event work before ANA teardown NVMe ANA work has several producers, including ANA AER completion, namespace…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvme: stop asynchronous event work before ANA teardown NVMe ANA work has several producers, including ANA AER completion, namespace scanning and failover processing. An AER completion can queue ana_work for an ANA notice and can separately queue async_event_work, which sends the AEN uevent and submits the next asynchronous event request. These work items access controller-owned state during asynchronous processing. This issue was investigated and the fix was developed with AI assistance (ZCode/GLM-4).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143517",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:20.320Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-143517",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_51c09711aa117400e348d33a",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fc: reject duplicate queue IDs on Create Connection nvmet_fc_alloc_target_queue() stores the new queue with…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fc: reject duplicate queue IDs on Create Connection nvmet_fc_alloc_target_queue() stores the new queue with WARN_ON(assoc->queues[qid]); assoc->queues[qid] = queue; The queue ID comes straight from the Create Connection LS and is only checked against NVMET_NR_QUEUES. A remote initiator can send a second Create Connection for a queue ID that already exists, or send queue ID 0 which was already created as the admin queue by Create Association. The WARN fires and the old pointer is overwritten: the old queue's base…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143516",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:20.200Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143516",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_21d3763bcdc655df7f66e006",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fcloop: free the LS request when delivery fails fcloop_h2t_ls_req() allocates a fcloop_lsreq from lsreq_cache and hands it to…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fcloop: free the LS request when delivery fails fcloop_h2t_ls_req() allocates a fcloop_lsreq from lsreq_cache and hands it to nvmet_fc_rcv_ls_req(). That function only takes ownership on success and returns an error without invoking any completion callback when the target port is shutting down, the LS payload is too large, or the target has no free LS request slot. The error is returned as-is, so the fcloop_lsreq is leaked; every failed LS during a target port teardown or an LS slot exhaustion loses one slab object. The…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143515",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:20.097Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143515",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cd96a09f6272e1fc6a000b38",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvmet-tcp: only wait for in-capsule data for inline SGLs nvmet-tcp decides whether to wait for in-capsule data using only the write…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-tcp: only wait for in-capsule data for inline SGLs nvmet-tcp decides whether to wait for in-capsule data using only the write direction and SGL length. A write using a transport SGL can fit within inline_data_size without carrying any in-capsule data. The response path then withholds its R2T, leaving the command stuck. If request initialization fails, the same length-only test both withholds the error response and attempts to drain inline data that will never arrive. This can also consume the following PDU as data or a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143514",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.983Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143514",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ed097c0bb26c31360c6dfce2",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvmet: handle short reads and writes in the file backend When the file backend falls back to its bvec mempool, large requests are…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet: handle short reads and writes in the file backend When the file backend falls back to its bvec mempool, large requests are submitted in synchronous chunks. A short completion advances the file position by the full chunk length and is eventually overwritten with the total request length. The target reports success for an incomplete write or returns unread buffer contents as valid data. The common completion path has another short-I/O case: a zero-byte return, such as a read at EOF after the backing file is truncated, is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143513",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.867Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143513",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5fbbbb3ff99e07d5d8de526d",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvmet: roll back queue bindings on connection failure nvmet_install_queue() publishes the SQ controller pointer before claiming the…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet: roll back queue bindings on connection failure nvmet_install_queue() publishes the SQ controller pointer before claiming the CQ. If the CQ is already connected, it leaves the SQ pointer and the controller reference taken for it behind on failure. An install_queue() callback failure also leaves the CQ bound after clearing the SQ pointer. The reference taken in nvmet_install_queue() is in addition to the one the caller already holds: the caller's put releases the reference acquired before the call, while this one belongs…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143512",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.763Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143512",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_45a03d6f96f02a07cfcaa7d5",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvmet: use overflow-safe range checks in the file backend The file backend shifts a host-supplied SLBA to form a byte offset before…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet: use overflow-safe range checks in the file backend The file backend shifts a host-supplied SLBA to form a byte offset before checking it against the namespace size. The shift can discard high bits: with a 4 KiB block size, SLBA 2^52 + 1 becomes offset 4096. The range check then accepts a command aimed outside the namespace and the backend accesses data at the wrapped offset. Reject overflowing LBA-to-byte conversions and check the transfer length against the remaining namespace size without adding it to the offset.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143511",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.650Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143511",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_89bf775771d114d51407056e",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: nvmet: zero the entire Get Log Page transfer buffer Several fixed-size Get Log Page handlers copy only the log structure and leave…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet: zero the entire Get Log Page transfer buffer Several fixed-size Get Log Page handlers copy only the log structure and leave the rest of the host buffer untouched. The transport buffers are not zeroed, so a host requesting more bytes than the structure receives stale kernel memory. Zero the entire transfer length before filling the buffer in the Supported Log Pages, Commands Supported and Effects, Supported Features, Endurance Group, Rotational Media Information and Reservation handlers. For the Error log, also clamp…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143510",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.543Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-143510",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0e2da2e3fbe94fbb690b996d",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in core_alua_do_port_transition() core_alua_do_port_transition() assumes that the device…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in core_alua_do_port_transition() core_alua_do_port_transition() assumes that the device has an ALUA LU group member and that the member is associated with an LU group. Neither is guaranteed: internal-use HBAs never allocate dev_alua_lu_gp_mem, and the association with an LU group is dropped when \"NULL\" is written to the device's alua_lu_gp attribute. The configfs path can reach the second case. After clearing the LU group association, writing the implicit ALUA access state of a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143509",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.413Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143509",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8a13b99d0d7f83dd5573381d",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in target_dev_alua_lu_gp_store() Writing \"NULL\" to the alua_lu_gp attribute clears the…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in target_dev_alua_lu_gp_store() Writing \"NULL\" to the alua_lu_gp attribute clears the ALUA LU group association of a device. The attribute can be written again after the association has already been cleared. In that case lu_gp_mem->lu_gp and lu_gp_new are both NULL, but the code still calls __core_alua_attach_lu_gp_mem(), which dereferences the NULL lu_gp pointer: BUG: kernel NULL pointer dereference, address: 0000000000000000 ... __core_alua_attach_lu_gp_mem…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143508",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.290Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143508",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_167f5598e6a8cadeca08c194",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: iscsi: Check for existing sessions only after authentication In the operational-negotiation path (CSG=1),…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: iscsi: Check for existing sessions only after authentication In the operational-negotiation path (CSG=1), iscsi_target_handle_csg_one() calls iscsi_target_check_for_existing_instances() before iscsi_conn_authenticated(). An initiator can therefore send a first Login PDU with CSG=1, TSIH=0 and no CHAP exchange, carrying the InitiatorName and ISID of an existing session. The target reinstates that session, which tears down the legitimate initiator's connection. Only afterwards does it reject the login with…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143507",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.140Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-143507",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_42ef1949a1003423a48f2be3",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: client: do not let the server grow a write subrequest smb2_writev_callback() takes the byte count from the SMB2 WRITE…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: do not let the server grow a write subrequest smb2_writev_callback() takes the byte count from the SMB2 WRITE response, masks it with 0xFFFF if it is larger than the request (for old OS/2 servers), and then copies it into wdata->subreq.len. A server can return a count that is still larger than the request after the mask, for example 0x8002 for a 5-byte write or 0xFFFF for a 4 KiB write, and the subrequest then covers data that was never sent. netfs uses the subrequest length to decide how far the write collector…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:19.010Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-143506",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_185fd9a96d5aec381439520c",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use read data that failed signature verification When smb2_readv_callback() finds a bad signature, it sets the…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use read data that failed signature verification When smb2_readv_callback() finds a bad signature, it sets the error in rdata->result but leaves rdata->got_bytes alone. Further down, a short read that reaches the remote EOF clears the error again: size_t trans = rdata->subreq.transferred + rdata->got_bytes; if (trans subreq.len && rdata->subreq.start + trans >= netfs_read_remote_i_size(inode)) { rdata->result = 0; and got_bytes is then added to subreq.transferred. So the last part of a file, or all of a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143505",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:18.903Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143505",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a9d78b8c0076a2afe70a5165",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fail SMB2 responses with a bad signature smb2_check_receive() checks the response signature when signing is on, but a…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fail SMB2 responses with a bad signature smb2_check_receive() checks the response signature when signing is on, but a failed check is only logged: rc = smb2_verify_signature(&rqst, server); if (rc) cifs_server_dbg(VFS, \"SMB signature verification returned ...\", rc); ... return map_smb2_to_linux_error(mid->resp_buf, log_error); The status from the response is returned as usual, and the caller goes on to use a response whose signature is wrong. This is the path for synchronous and compound requests and for…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143504",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:18.787Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143504",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_71f8c3163ec828c8d655e05d",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix busy dentry and inode on unmount from late oplock break During unmount, cifs_kill_sb() flushes cifsoplockd_wq and…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix busy dentry and inode on unmount from late oplock break During unmount, cifs_kill_sb() flushes cifsoplockd_wq and deferredclose_wq before waiting on cifs_sb->outstanding_rreq for in-flight netfs I/O requests to finish their cleanup_work in cifs_free_request(). While cifs_kill_sb() is waiting on outstanding_rreq, any cifsFileInfo referenced by an in-flight request (req->cfile) still has cfile->count >= 1 and remains on tcon->openFileList. If the SMB server sends a lease or oplock break for that file during…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143503",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:18.643Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143503",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_eca54b2bc927da551ff69d4d",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix busy dentry on unmount from persistent handle reopen During unmount, cifs_kill_sb() waits on…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix busy dentry on unmount from persistent handle reopen During unmount, cifs_kill_sb() waits on cifs_sb->outstanding_rreq for in-flight netfs I/O requests and oplock breaks to complete before flushing serverclose_wq and fileinfo_put_wq. While cifs_kill_sb() is waiting on outstanding_rreq, any cifsFileInfo referenced by an in-flight request (req->cfile) remains on tcon->openFileList. On a mount using persistent handles, if a reconnect runs on cifsiod_wq during this window, smb2_reconnect_server() calls…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143502",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:18.370Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143502",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_43bfc994a579f750c9ac2623",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix times assignments in cifs_posix_to_fattr() Currently cifs_posix_to_fattr() wrongly sets SMB's CreationTime to…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix times assignments in cifs_posix_to_fattr() Currently cifs_posix_to_fattr() wrongly sets SMB's CreationTime to fattr->cf_ctime. Fix this by setting fattr->cf_createtime to SMB's CreationTime and fattr->cf_ctime to SMB's ChangeTime, matching the behaviour of __dir_info_to_fattr(). This patch also fixes a few related issues reported by sashiko on another patch (see Sashiko Link tag). Reproducers for these bugs, with /tmp as the local filesystem folder exported as [test] in ksmbd.conf and /mnt as the smb folder…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143501",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:18.260Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143501",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fa85cb13583d850601002ab3",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing/osnoise: Don't start a kthread in timerlat user-space mode In timerlat user-space mode (NO_OSNOISE_WORKLOAD) the workload…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing/osnoise: Don't start a kthread in timerlat user-space mode In timerlat user-space mode (NO_OSNOISE_WORKLOAD) the workload is a user task reading timerlat_fd, so there is no per-CPU kernel thread to run. start_kthread() only checks for that in the osnoise branch: if (timerlat_enabled()) { snprintf(comm, 24, \"timerlat/%d\", cpu); main = timerlat_main; } else { /* if no workload, just return */ if (!test_bit(OSN_WORKLOAD, &osnoise_options)) { ... return 0; } ... } start_per_cpu_kthreads() guards against this mode itself,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143500",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:18.140Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143500",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_6157e91bb313f082f5dbca73",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing/user_events: Don't free an event that a dynamic event still references An eprobe takes a reference on the call of the event…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing/user_events: Don't free an event that a dynamic event still references An eprobe takes a reference on the call of the event it attaches to, and kprobe, uprobe, fprobe and synth events all refuse to go away while trace_event_dyn_busy() says such a reference exists. user_events never checks it, so a user event can be freed under an eprobe: echo 'u:test u32 a' >> dynamic_events echo 'e:ep user_events/test a=$a' >> dynamic_events echo '-:user_events/test u32 a' >> dynamic_events echo '-:eprobes/ep' >> dynamic_events The…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143499",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:18.030Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.8,
-      "cve": "CVE-2026-143499",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2ca3237596e15ff4226c5f3c",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing/filters: Check for missing operand after operator in parse_pred() In parse_pred(), after matching the operator and skipping…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing/filters: Check for missing operand after operator in parse_pred() In parse_pred(), after matching the operator and skipping whitespace, the filter string may terminate (str[i] == '\\0') if the operand is missing (e.g. \"ip ==\" or \"common_pid ==\"). For function events, the loop 'for (i++; str[i]; i++)' unconditionally increments 'i' past the NUL terminator, causing an out-of-bounds read. For other event types, allocating a predicate only to fail later during value parsing is wasteful. Check if 'str[i]' is NUL immediately…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143498",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.920Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143498",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_422915f6877b79c685102527",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing/filters: Treat zero-length dynamic strings as empty The regex callbacks use a length of zero for NUL-terminated strings of…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing/filters: Treat zero-length dynamic strings as empty The regex callbacks use a length of zero for NUL-terminated strings of unknown size, such as the trailing buffer in a trace_marker record. However, filter_pred_strloc() and filter_pred_strrelloc() pass the length from a data locator directly to those callbacks. A zero-length locator has no data and need not point at a NUL byte. In particular, syscall entry events can contain an empty captured array or a failed user-string copy. Matching such a field with an equality,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143497",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.810Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143497",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_87fc6ac57f49a2d824c75045",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing: Drop the synthetic event ref when clearing hist triggers clear_event_triggers() frees a hist trigger on a synthetic event…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing: Drop the synthetic event ref when clearing hist triggers clear_event_triggers() frees a hist trigger on a synthetic event without dropping the se->ref taken by event_hist_trigger_parse(). Removing an instance with such a trigger leaves the synthetic event busy forever.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143496",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.710Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143496",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_72d046222bc0669a380691d4",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing: Free tracer resources on instance creation failure Creating a tracefs instance can allocate private tracer nodes, copied…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing: Free tracer resources on instance creation failure Creating a tracefs instance can allocate private tracer nodes, copied flags and option arrays before trace_array_create_dir() returns. If a later allocation fails, trace_array_create_systems() frees the trace_array without releasing those private allocations. The failed instance is never registered, so normal removal cannot reclaim them. Free the tracer nodes and option arrays when trace_array_create_dir() fails, then continue through the existing trace_array…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143495",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.610Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143495",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d434e442492599da79fdf40f",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing: Ignore .function on the function trace event For the function event, parse_pred() handles the .function suffix before the…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing: Ignore .function on the function trace event For the function event, parse_pred() handles the .function suffix before the ftrace_event_is_function() case, so \"ip.function == schedule\" builds a predicate with no regex. Setting it through perf then dereferences the NULL pred->regex in ftrace_function_set_filter_pred(). The \"ip\" field of that event already takes a function name, so ignore the suffix there and let the function event case handle it.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143494",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.507Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143494",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4387ba12aa08d135adcd5e60",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing: Take trace_access_lock() in tracing_buffers_ioctl() tracing_buffers_ioctl() calls ring_buffer_map_get_reader() without…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing: Take trace_access_lock() in tracing_buffers_ioctl() tracing_buffers_ioctl() calls ring_buffer_map_get_reader() without trace_access_lock, breaking concurrent readers. Take trace_access_lock() around ring_buffer_map_get_reader(), matching the other consuming readers.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143493",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.393Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-143493",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0b0fabd8a8e8955ed0b2efb6",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Flush exception route while replacing nexthop.",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Flush exception route while replacing nexthop. The following creates a cyclic reference between IPv6 route and nexthop: 1. create a nexthop A 2. create a nexthop group w/ A 3. create an IPv6 route with the nexthop group 4. create an exception route w/ A 5. replace A with a new nexthop B in the nexthop group 6. remove the IPv6 route 7. replace B with A in the nexthop group 8. remove the nexthop group Then, removing a device tied to the route gets stuck and triggers the splat below. [0] At 5., fib6_nh_release_dsts() is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143492",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.263Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143492",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_69c9ef6f68984dc0fe15d6df",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: vhost: Run TIF_NOTIFY_RESUME work in the vhost_task loop Since commit e1fad12dcb66 (\"sched/fair: Switch to task based throttle…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: vhost: Run TIF_NOTIFY_RESUME work in the vhost_task loop Since commit e1fad12dcb66 (\"sched/fair: Switch to task based throttle model\"), a throttled task is only dequeued when TWA_RESUME task_work runs on its way back to user mode. vhost workers never return to user mode, and vhost_task_fn() only runs task_work via get_signal() when a signal is pending. A busy vhost worker therefore ignores its cgroup's cpu.max, while its runtime is still charged to the group, throttling the group's other tasks (typically the VM's vCPUs)…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143491",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.163Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143491",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_26a356a983a485e32e9ae2f3",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: vhost: reject used ring batches larger than the ring A compliant driver never has more than vq->num buffers in flight at once, so a…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: vhost: reject used ring batches larger than the ring A compliant driver never has more than vq->num buffers in flight at once, so a batch accumulated before used->idx advances never exceeds vq->num. Reject used count > vq->num in vhost_add_used_n()/vhost_add_used_n_in_order().",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143490",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:17.057Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-143490",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9c2412b5a2695f841895ca54",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: i915/vma: use kfree_rcu to make sure vma are freed after a rcu grace period There is a race in the vma lookup and the vma freeing…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: i915/vma: use kfree_rcu to make sure vma are freed after a rcu grace period There is a race in the vma lookup and the vma freeing that can race object close against object execbuffer vma lookups. execbuffer2 and close on two threads can be raced, so the radix tree lookup and tryget in eb_lookup_vma can be raced against a freed vma. The rcu protection in the eb lookup doesn't help because we don't use rcu around the free path. This patch adds rcu protection around the vma destruction path. We could also probably use…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143489",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-07T02:18:16.877Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.8,
-      "cve": "CVE-2026-143489",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -29583,6 +29651,6 @@
         "items": 10
       }
     },
-    "durationMs": 10968
+    "durationMs": 11548
   }
 }
