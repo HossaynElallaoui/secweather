@@ -1,8 +1,760 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T23:56:01.987Z",
+  "generatedAt": "2026-12-11T00:19:07.353Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_92f975863f51a1e6a9a020e6",
+      "title": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+      "summary": "## Executive summary Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Unbounded caching of JSON property names in System.Text.Json can exhaust memory and cause a denial of service. ## Announcement Announcement for this issue can be found at https://github.com/dotnet/announcements/issues/537 ## CVSS Details - **Version:** 3.1 - **Severity:** High - **Score:** 7.5 (base score) - **Vector:** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C` -…",
+      "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-11T00:19:08.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 0,
+      "cve": "CVE-2026-136570",
+      "cwes": [],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.win-x64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.win-x86",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.osx-arm64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.osx-x64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.win-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.win-x86",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.osx-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.osx-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "System.Text.Json",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "System.Text.Json",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_68e150f211c03e742c81c487",
+      "title": "Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
+      "summary": "## Executive summary Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Incorrect TLS channel-binding calculation on Linux can weaken authentication protections. ## Announcement Announcement for this issue can be found at https://github.com/dotnet/announcements/issues/534 ## CVSS Details - **Version:** 3.1 - **Severity:** Medium - **Score:** 5.9 (base score) - **Vector:** `CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:H/A:N/E:U/RL:O/RC:C` - **Weakness:** CWE-693…",
+      "url": "https://github.com/advisories/GHSA-jwwr-vjj5-fwh3",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-11T00:17:32.000Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 0,
+      "cve": "CVE-2026-133301",
+      "cwes": [],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            ">= 10.0.0, < 10.0.16"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3915a9fd9bff33d065fe1617",
+      "title": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+      "summary": "## Executive summary Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Improper OCSP response validation on Linux can allow TLS certificate authentication to be bypassed. ## Announcement Announcement for this issue can be found at https://github.com/dotnet/announcements/issues/528 ## CVSS Details - **Version:** 3.1 - **Severity:** High - **Score:** 7.4 (base score) - **Vector:** `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C` - **Weakness:** CWE-299…",
+      "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-11T00:16:22.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 0,
+      "cve": "CVE-2026-133284",
+      "cwes": [],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d49077a023be337138230ce5",
+      "title": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+      "summary": "## Executive summary Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. On Linux, Negotiate authentication can fail to bind LDAP security identifiers to the authenticated Kerberos principal, allowing an authenticated attacker to elevate privileges. ## Announcement Announcement for this issue can be found at https://github.com/dotnet/announcements/issues/532 ## CVSS Details - **Version:** 3.1 - **Severity:** High - **Score:** 7.5 (base score) - **Vector:**…",
+      "url": "https://github.com/advisories/GHSA-h75v-rcgg-854x",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-11T00:06:57.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 0,
+      "cve": "CVE-2026-133290",
+      "cwes": [],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            ">= 10.0.0, <= 10.0.15"
+          ],
+          "fixedIn": [
+            "10.0.16"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        },
+        {
+          "vendor": null,
+          "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+          "versions": [
+            "= 11.0.0"
+          ],
+          "fixedIn": [
+            "11.0.1"
+          ],
+          "ecosystem": "nuget"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_cef71ceef53a1d6da0230edd",
       "title": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
@@ -28613,105 +29365,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_228c04b7ed07e18bd42892ad",
-      "title": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326.",
-      "summary": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-05T17:17:25.487Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-144991",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_209856b166b5ae0b7df9b0be",
-      "title": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326.",
-      "summary": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-05T16:18:28.053Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-144990",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ecd74e982d7ab7c8e078ba52",
-      "title": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326.",
-      "summary": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-05T16:18:27.787Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-144988",
-      "cwes": [
-        "CWE-287"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_abaefab7181383495980db22",
-      "title": "A vulnerability was identified in Tenda AC5 03.03.14.11.",
-      "summary": "A vulnerability was identified in Tenda AC5 03.03.14.11. This affects an unknown part of the component Web Management Interface. The manipulation of the argument http_passwd leads to cleartext storage of sensitive information. It is possible to initiate the attack remotely.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144941",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-05T16:18:27.517Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-144941",
-      "cwes": [
-        "CWE-310",
-        "CWE-312"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -28726,7 +29379,7 @@
       },
       "github-advisories": {
         "ok": true,
-        "items": 182
+        "items": 178
       },
       "bleepingcomputer": {
         "ok": true,
@@ -28749,6 +29402,6 @@
         "items": 10
       }
     },
-    "durationMs": 10826
+    "durationMs": 12752
   }
 }
