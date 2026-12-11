@@ -26,8 +26,10 @@ import {
   onLiveItems,
   onTrayRefresh,
   onWidgetLock,
+  onWidgetOpacity,
   onWidgetPlacement,
   onWidgetReady,
+  onWidgetSize,
   openExternal,
   setLiveMode,
   syncAutostart,
@@ -264,6 +266,8 @@ export default function App() {
           if (widgetSummaryRef.current) void emitWidgetState(widgetSummaryRef.current);
         }),
         onFeedRefreshRequest(() => void refresh()),
+        onWidgetOpacity((percent) => saveSettings({ widgetOpacity: percent })),
+        onWidgetSize((size) => saveSettings({ widgetSize: size })),
         onWidgetLock((locked) => saveSettings({ widgetLocked: locked })),
         onWidgetPlacement((placement) =>
           saveSettings({ widgetPosition: placement.position, widgetMonitor: placement.monitor }),

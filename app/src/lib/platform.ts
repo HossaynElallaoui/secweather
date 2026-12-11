@@ -144,6 +144,26 @@ export function onWidgetPlacement(
   return listenEvent('secweather://widget-position', handler);
 }
 
+/** Widget -> main window: persist a new widget size after a resize drag. */
+export function emitWidgetSize(size: import('../types').WidgetSize): Promise<void> {
+  return emitEvent('secweather://widget-size', size);
+}
+
+export function onWidgetSize(
+  handler: (size: import('../types').WidgetSize) => void,
+): Promise<() => void> {
+  return listenEvent('secweather://widget-size', handler);
+}
+
+/** Widget -> main window: persist widget opacity percent chosen in its menu. */
+export function emitWidgetOpacity(percent: number): Promise<void> {
+  return emitEvent('secweather://widget-opacity', percent);
+}
+
+export function onWidgetOpacity(handler: (percent: number) => void): Promise<() => void> {
+  return listenEvent<number>('secweather://widget-opacity', handler);
+}
+
 /** Rust -> main window: items fetched directly in Live mode (unvalidated). */
 export function onLiveItems(handler: (items: unknown[]) => void): Promise<() => void> {
   return listenEvent<unknown[]>('secweather://live-items', handler);

@@ -201,6 +201,25 @@ export function SettingsPanel(props: SettingsPanelProps) {
             <small>Stops accidental drags. You can also toggle this from the widget&apos;s right-click menu.</small>
           </span>
         </label>
+        <label className="field widget-opacity-field">
+          <span>
+            Widget opacity <strong>{props.settings.widgetOpacity}%</strong>
+          </span>
+          <input
+            type="range"
+            min={0}
+            max={100}
+            step={1}
+            value={props.settings.widgetOpacity}
+            disabled={!props.settings.widgetEnabled}
+            onChange={(event) => props.onChange({ widgetOpacity: Number(event.target.value) })}
+            aria-label="Widget opacity"
+          />
+        </label>
+        <p className="hint">
+          Background only — text, icons, and buttons stay fully opaque. At lower values a subtle text
+          shadow keeps the widget readable on light and dark wallpapers.
+        </p>
         <div className="inline-actions">
           <button type="button" className="btn" onClick={props.onShowWidget} disabled={!isTauri()}>
             Show now

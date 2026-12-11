@@ -102,4 +102,33 @@ describe('normalizeSettings', () => {
     expect(normalizeSettings({ updateMode: 'aggressive' }).updateMode).toBe('standard');
     expect(normalizeSettings(null).updateMode).toBe('standard');
   });
+
+  it('normalizes widgetOpacity clamped 0-100 with 60 default', () => {
+    expect(normalizeSettings({}).widgetOpacity).toBe(60);
+    expect(normalizeSettings(null).widgetOpacity).toBe(60);
+    expect(normalizeSettings({ widgetOpacity: 0 }).widgetOpacity).toBe(0);
+    expect(normalizeSettings({ widgetOpacity: 100 }).widgetOpacity).toBe(100);
+    expect(normalizeSettings({ widgetOpacity: 42.6 }).widgetOpacity).toBe(43);
+    expect(normalizeSettings({ widgetOpacity: -5 }).widgetOpacity).toBe(0);
+    expect(normalizeSettings({ widgetOpacity: 250 }).widgetOpacity).toBe(100);
+    expect(normalizeSettings({ widgetOpacity: 'high' }).widgetOpacity).toBe(60);
+  });
+
+  it('normalizes widgetSize clamped to widget bounds', () => {
+    expect(normalizeSettings({}).widgetSize).toBeNull();
+    expect(normalizeSettings({ widgetSize: { width: 520, height: 260 } }).widgetSize).toEqual({
+      width: 520,
+      height: 260,
+    });
+    expect(normalizeSettings({ widgetSize: { width: 100, height: 50 } }).widgetSize).toEqual({
+      width: 280,
+      height: 140,
+    });
+    expect(normalizeSettings({ widgetSize: { width: 5000, height: 5000 } }).widgetSize).toEqual({
+      width: 900,
+      height: 500,
+    });
+    expect(normalizeSettings({ widgetSize: { width: 'big', height: 200 } }).widgetSize).toBeNull();
+    expect(normalizeSettings({ widgetSize: 'large' }).widgetSize).toBeNull();
+  });
 });

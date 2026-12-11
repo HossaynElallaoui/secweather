@@ -4,6 +4,7 @@ import type {
   Severity,
   WeatherReport,
   WeatherStatus,
+  WidgetSize,
 } from '../types';
 import { SEVERITY_ORDER } from '../types';
 import { actionLine } from './action';
@@ -31,6 +32,8 @@ export interface WidgetSummary {
   feedGeneratedAt: string | null;
   locked: boolean;
   enabled: boolean;
+  /** Widget background opacity as a 0–1 fraction (settings percent / 100). */
+  widgetOpacity: number;
 }
 
 export interface WidgetPoint {
@@ -38,10 +41,7 @@ export interface WidgetPoint {
   y: number;
 }
 
-export interface WidgetSize {
-  width: number;
-  height: number;
-}
+export type { WidgetSize };
 
 export interface WidgetRect {
   x: number;
@@ -115,6 +115,7 @@ export function buildWidgetSummary(
     feedGeneratedAt,
     locked: settings.widgetLocked,
     enabled: settings.widgetEnabled,
+    widgetOpacity: Math.min(1, Math.max(0, (settings.widgetOpacity ?? 60) / 100)),
   };
 }
 

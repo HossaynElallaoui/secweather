@@ -1,4 +1,16 @@
-import type { AppSettings, Technology, ThemePreference, UpdateMode } from '../types';
+import type {
+  AppSettings,
+  Technology,
+  ThemePreference,
+  UpdateMode,
+  WidgetSize,
+} from '../types';
+import {
+  WIDGET_MAX_HEIGHT,
+  WIDGET_MAX_WIDTH,
+  WIDGET_MIN_HEIGHT,
+  WIDGET_MIN_WIDTH,
+} from '../types';
 import { DEFAULT_FEED_URL, assertSafeFeedUrl } from './feed';
 import { normalizeTechnology } from './data';
 import { isRecord, plainText, stringArray } from './text';
@@ -19,6 +31,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   seenInitialized: false,
   widgetEnabled: true,
   widgetLocked: false,
+  widgetOpacity: 60,
+  widgetSize: null,
   widgetPosition: null,
   widgetMonitor: null,
 };
@@ -62,6 +76,23 @@ export function normalizeSettings(raw: unknown): AppSettings {
   }
   const widgetMonitor = typeof raw.widgetMonitor === 'string' ? plainText(raw.widgetMonitor, 120) || null : null;
 
+  const opacityRaw = Number(raw.widgetOpacity);
+  const widgetOpacity = Number.isFinite(opacityRaw)
+    ? Math.min(100, Math.max(0, Math.round(opacityRaw)))
+    : 60;
+
+  let widgetSize: WidgetSize | null = null;
+  if (isRecord(raw.widgetSize)) {
+    const w = Number(raw.widgetSize.width);
+    const h = Number(raw.widgetSize.height);
+    if (Number.isFinite(w) && Number.isFinite(h)) {
+      widgetSize = {
+        width: Math.min(WIDGET_MAX_WIDTH, Math.max(WIDGET_MIN_WIDTH, Math.round(w))),
+        height: Math.min(WIDGET_MAX_HEIGHT, Math.max(WIDGET_MIN_HEIGHT, Math.round(h))),
+      };
+    }
+  }
+
   const theme: ThemePreference =
     raw.theme === 'light' || raw.theme === 'dark' || raw.theme === 'system' ? raw.theme : 'system';
 
@@ -97,6 +128,8 @@ export function normalizeSettings(raw: unknown): AppSettings {
     seenInitialized: raw.seenInitialized === true,
     widgetEnabled: raw.widgetEnabled !== false,
     widgetLocked: raw.widgetLocked === true,
+    widgetOpacity,
+    widgetSize,
     widgetPosition,
     widgetMonitor,
   };

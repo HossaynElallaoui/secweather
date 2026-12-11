@@ -27,8 +27,12 @@
   --code-bg: #06101f;
   --input-bg: rgba(2, 8, 20, 0.5);
   --track: rgba(255, 255, 255, 0.13);
-  --widget-bg-1: rgba(16, 25, 42, 0.96);
-  --widget-bg-2: rgba(8, 13, 24, 0.97);
+  --widget-bg-rgb: 16 25 42;
+  --widget-bg-rgb-2: 8 13 24;
+  --widget-inner-rgb: 255 255 255;
+  --widget-critical-rgb: 248 113 113;
+  --accent-rgb: 94 234 212;
+  --widget-shadow-rgb: 0 0 0;
   --sunny-bg: linear-gradient(160deg, rgba(16, 185, 129, 0.22), rgba(14, 116, 144, 0.12) 55%, rgba(15, 23, 42, 0.5));
   --cloudy-bg: linear-gradient(160deg, rgba(251, 191, 36, 0.18), rgba(148, 163, 184, 0.14) 55%, rgba(15, 23, 42, 0.5));
   --storm-bg: linear-gradient(160deg, rgba(239, 68, 68, 0.22), rgba(99, 102, 241, 0.16) 55%, rgba(15, 23, 42, 0.55));
@@ -69,8 +73,12 @@
   --code-bg: #eef1f6;
   --input-bg: #ffffff;
   --track: rgba(20, 32, 46, 0.18);
-  --widget-bg-1: rgba(255, 255, 255, 0.97);
-  --widget-bg-2: rgba(241, 245, 249, 0.97);
+  --widget-bg-rgb: 255 255 255;
+  --widget-bg-rgb-2: 241 245 249;
+  --widget-inner-rgb: 20 32 46;
+  --widget-critical-rgb: 217 45 32;
+  --accent-rgb: 11 110 99;
+  --widget-shadow-rgb: 255 255 255;
   --sunny-bg: linear-gradient(160deg, rgba(21, 128, 61, 0.14), rgba(14, 116, 144, 0.08) 55%, rgba(255, 255, 255, 0.72));
   --cloudy-bg: linear-gradient(160deg, rgba(217, 119, 6, 0.16), rgba(148, 163, 184, 0.1) 55%, rgba(255, 255, 255, 0.72));
   --storm-bg: linear-gradient(160deg, rgba(217, 45, 32, 0.14), rgba(99, 102, 241, 0.08) 55%, rgba(255, 255, 255, 0.72));
@@ -1906,7 +1914,14 @@ body.widget-mode #root {
   background: transparent;
 }
 
+/* The main-window gradient backdrop must not paint the widget window. */
+body.widget-mode::before {
+  display: none;
+}
+
 .widget {
+  /* Set inline from settings (summary.widgetOpacity); 0.6 = 60% default. */
+  --widget-opacity: 0.6;
   position: relative;
   width: 100vw;
   height: 100vh;
@@ -1930,9 +1945,22 @@ body.widget-mode #root {
   gap: 8px;
   padding: 12px;
   border-radius: 16px;
-  border: 1px solid var(--border);
-  background: linear-gradient(160deg, var(--widget-bg-1), var(--widget-bg-2));
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.045);
+  border: 1px solid rgb(var(--widget-inner-rgb) / calc(var(--widget-opacity) * 0.3));
+  /* Background only scales with the opacity setting; text/icons/buttons
+     stay fully opaque. No outer shadow: the window itself is transparent,
+     so only the rounded card paints. */
+  background: linear-gradient(
+    160deg,
+    rgb(var(--widget-bg-rgb) / calc(var(--widget-opacity) * 0.98)),
+    rgb(var(--widget-bg-rgb-2) / calc(var(--widget-opacity) * 0.94))
+  );
+  backdrop-filter: blur(calc(var(--widget-opacity) * 14px)) saturate(1.3);
+  -webkit-backdrop-filter: blur(calc(var(--widget-opacity) * 14px)) saturate(1.3);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / calc(var(--widget-opacity) * 0.06));
+  /* Grows as opacity drops so text stays readable on any wallpaper. */
+  text-shadow:
+    0 1px 3px rgb(var(--widget-shadow-rgb) / calc((1 - var(--widget-opacity)) * 0.6)),
+    0 0 8px rgb(var(--widget-shadow-rgb) / calc((1 - var(--widget-opacity)) * 0.45));
   overflow: hidden;
 }
 
@@ -1942,11 +1970,11 @@ body.widget-mode #root {
   inset: 0 auto 0 0;
   width: 3px;
   background: var(--accent);
-  opacity: 0.8;
+  opacity: calc(var(--widget-opacity) * 0.85);
 }
 
 .widget-cloudy .widget-card {
-  border-color: rgba(251, 191, 36, 0.3);
+  border-color: rgb(251 191 36 / calc(var(--widget-opacity) * 0.55));
 }
 
 .widget-cloudy .widget-card::before,
@@ -1959,7 +1987,7 @@ body.widget-mode #root {
 }
 
 .widget-storm .widget-card {
-  border-color: var(--red-border);
+  border-color: rgb(var(--widget-critical-rgb) / calc(var(--widget-opacity) * 0.65));
 }
 
 .widget-storm .widget-card::before,
@@ -1972,7 +2000,7 @@ body.widget-mode #root {
 }
 
 .widget-unknown .widget-card {
-  border-color: rgba(148, 163, 184, 0.35);
+  border-color: rgb(148 163 184 / calc(var(--widget-opacity) * 0.6));
 }
 
 .widget-unknown .widget-card::before,
@@ -1999,7 +2027,7 @@ body.widget-mode #root {
   flex-shrink: 0;
   border-radius: 11px;
   color: var(--accent-text);
-  background: var(--accent-soft);
+  background: rgb(var(--accent-rgb) / calc(var(--widget-opacity) * 0.18));
 }
 
 .widget-heading {
@@ -2034,8 +2062,8 @@ body.widget-mode #root {
   flex-shrink: 0;
   padding: 3px 7px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.045);
-  border: 1px solid var(--border-soft);
+  background: rgb(var(--widget-inner-rgb) / calc(var(--widget-opacity) * 0.1));
+  border: 1px solid rgb(var(--widget-inner-rgb) / calc(var(--widget-opacity) * 0.22));
 }
 
 .widget-critical strong {
@@ -2053,8 +2081,8 @@ body.widget-mode #root {
 }
 
 .widget-storm .widget-critical {
-  background: var(--red-soft);
-  border-color: rgba(248, 113, 113, 0.26);
+  background: rgb(var(--widget-critical-rgb) / calc(var(--widget-opacity) * 0.3));
+  border-color: rgb(var(--widget-critical-rgb) / calc(var(--widget-opacity) * 0.45));
 }
 
 .widget-storm .widget-critical strong {
@@ -2068,8 +2096,8 @@ body.widget-mode #root {
   min-width: 0;
   padding: 6px 8px;
   border-radius: 8px;
-  background: var(--card);
-  border: 1px solid var(--border-soft);
+  background: rgb(var(--widget-inner-rgb) / calc(var(--widget-opacity) * 0.1));
+  border: 1px solid rgb(var(--widget-inner-rgb) / calc(var(--widget-opacity) * 0.22));
 }
 
 .widget-action-label {
@@ -2102,6 +2130,7 @@ body.widget-mode #root {
   font-size: 11px;
   font-weight: 650;
   cursor: pointer;
+  text-shadow: none;
 }
 
 .widget-view:hover {
@@ -2125,6 +2154,17 @@ body.widget-mode #root {
   display: inline-flex;
   align-items: center;
   gap: 3px;
+}
+
+.widget-opacity-field input[type='range'] {
+  width: 100%;
+  accent-color: var(--accent-text);
+}
+
+.widget-opacity-field span strong {
+  margin-left: 8px;
+  color: var(--accent-text);
+  font-variant-numeric: tabular-nums;
 }
 
 .widget-menu {
@@ -2162,6 +2202,73 @@ body.widget-mode #root {
 
 .widget-menu button.danger {
   color: var(--red);
+}
+
+.widget-menu-opacity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.widget-menu-opacity span {
+  flex: 1;
+}
+
+.widget-menu-opacity strong {
+  min-width: 36px;
+  text-align: center;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.widget-menu-opacity button {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.widget-resize-e,
+.widget-resize-s,
+.widget-resize-se {
+  position: absolute;
+  z-index: 15;
+  touch-action: none;
+}
+
+.widget-resize-e {
+  top: 12px;
+  bottom: 24px;
+  right: 0;
+  width: 8px;
+  cursor: ew-resize;
+}
+
+.widget-resize-s {
+  left: 12px;
+  right: 24px;
+  bottom: 0;
+  height: 8px;
+  cursor: ns-resize;
+}
+
+.widget-resize-se {
+  right: 0;
+  bottom: 0;
+  width: 18px;
+  height: 18px;
+  cursor: nwse-resize;
+}
+
+.widget-locked .widget-resize-e,
+.widget-locked .widget-resize-s,
+.widget-locked .widget-resize-se {
+  display: none;
 }
 
 /* ---------- Misc ---------- */

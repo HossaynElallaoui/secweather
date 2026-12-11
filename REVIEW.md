@@ -99,6 +99,25 @@ not against an aspiration.
   physical pixels and restored/clamped into that monitor's work area; negative
   coordinates (secondary monitors left/above the primary) are handled and unit
   tested. Dragging is disabled while position locking is on.
+- Resize by dragging the widget's right/bottom edges or corner
+  (`startResizeDragging`, East/South/SouthEast), clamped to 280×140–900×500
+  logical pixels; the logical size is persisted (debounced `onResized`) and
+  re-applied before position restore on every launch. Handles are hidden
+  while position is locked.
+- Background opacity (Settings slider, 0–100%, default 60%, also adjustable
+  ±10% from the widget's right-click menu) scales only backgrounds: the card
+  gradient, inner boxes (Top action, Critical, icon chip), status borders,
+  and the accent bar — via a `--widget-opacity` CSS variable and per-theme
+  RGB triples. Text, icons, and the View button stay fully opaque; a
+  theme-aware text shadow grows as opacity drops (`(1 - opacity)` alpha) for
+  readability on any wallpaper. The window/html/body/root are fully
+  transparent (including hiding the main-window `body::before` gradient in
+  widget mode) and the card has no outer shadow, so only the rounded card
+  paints — verified in the built exe at 100/60/30/0% with a restored
+  520×260 size as well. Native Acrylic was deliberately not used: a DWM
+  backdrop would paint a square region over the transparent corners; a CSS
+  `backdrop-filter: blur()` scaled by opacity is included instead (best
+  effort through a transparent webview).
 - Left-click opens/restores/focuses the main window. Right-click opens an
   in-widget menu with Refresh, Lock/Unlock position, Hide widget, and Quit
   SecWeather. Hide is session-only.
@@ -290,7 +309,7 @@ npm run installer        # NSIS installer
 
 Installer:
 
-`app/src-tauri/target/release/bundle/nsis/SecWeather_0.2.0_x64-setup.exe`
+`app/src-tauri/target/release/bundle/nsis/SecWeather_0.2.1_x64-setup.exe`
 
 Installer verification: silent install into
 `%TEMP%\opencode\SecWeatherTest5` created the application, uninstaller, desktop

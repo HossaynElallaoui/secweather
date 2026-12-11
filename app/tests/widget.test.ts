@@ -115,12 +115,28 @@ describe('buildWidgetSummary', () => {
     expect(summary.exploited).toBe(1);
     expect(summary.latest?.title).toBe('nginx issue');
     expect(summary.latest?.activelyExploited).toBe(true);
+    expect(summary.widgetOpacity).toBe(0.6);
     // Top-action line derives from the same real item data (no template or
     // vendor action in this fixture, so the exploited prompt applies).
     expect(summary.latest?.action).toBe('Patch now.');
     expect(summary.locked).toBe(true);
     expect(summary.enabled).toBe(true);
     expect(summary.lastCheckedAt).toBe('2026-12-09T23:00:00.000Z');
+  });
+
+  it('reports widget opacity as a clamped 0-1 fraction', () => {
+    const at = (widgetOpacity: number) =>
+      buildWidgetSummary(
+        [],
+        computeWeather([], now),
+        { ...DEFAULT_SETTINGS, onboarded: true, technologies: ['nginx'], widgetOpacity },
+        '2026-12-09T22:00:00.000Z',
+        now,
+      ).widgetOpacity;
+    expect(at(25)).toBe(0.25);
+    expect(at(0)).toBe(0);
+    expect(at(100)).toBe(1);
+    expect(at(140)).toBe(1);
   });
 
   it('is unknown (not sunny) with no technologies selected and no feed loaded', () => {

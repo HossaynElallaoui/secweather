@@ -18,10 +18,13 @@ export async function restoreWidgetPosition(settings: AppSettings): Promise<void
   const win = await getWidgetWindow();
   if (!win) return;
 
-  const [{ availableMonitors, primaryMonitor }, { PhysicalPosition }] = await Promise.all([
+  const [{ availableMonitors, primaryMonitor }, { LogicalSize, PhysicalPosition }] = await Promise.all([
     import('@tauri-apps/api/window'),
     import('@tauri-apps/api/dpi'),
   ]);
+  if (settings.widgetSize) {
+    await win.setSize(new LogicalSize(settings.widgetSize.width, settings.widgetSize.height));
+  }
   const [monitors, primary, size] = await Promise.all([
     availableMonitors(),
     primaryMonitor(),
@@ -70,6 +73,25 @@ export async function startWidgetDrag(): Promise<void> {
   if (!isTauri()) return;
   const { getCurrentWindow } = await import('@tauri-apps/api/window');
   await getCurrentWindow().startDragging();
+}
+
+/** Begin a native resize drag from a widget edge/corner handle. */
+export async function startWidgetResize(direction: 'East' | 'South' | 'SouthEast'): Promise<void> {
+  if (!isTauri()) return;
+  const { getCurrentWindow } = await import('@tauri-apps/api/window');
+  await getCurrentWindow().startResizeDragging(direction);
+}
+
+/** Current widget size in logical pixels (for persistence after a resize). */
+export async function getWidgetLogicalSize(): Promise<{ width: number; height: number } | null> {
+  const win = await getWidgetWindow();
+  if (!win) return null;
+  const [inner, scale] = await Promise.all([win.innerSize(), win.scaleFactor()]);
+  if (!Number.isFinite(scale) || scale <= 0) return null;
+  return {
+    width: Math.round(inner.width / scale),
+    height: Math.round(inner.height / scale),
+  };
 }
 
 export interface WidgetPlacement {

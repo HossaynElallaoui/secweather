@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent } from 'react';
 import type { AppSettings, FeedItem, ItemAnalysis, ThemePreference } from '../types';
 import { allTechnologies, SEED_FEED } from '../lib/data';
@@ -10,12 +10,15 @@ import { buildWidgetSummary, type WidgetSummary } from '../lib/widget';
 import { getStorage, isTauri } from '../lib/storage';
 import {
   emitWidgetLock,
+  emitWidgetOpacity,
   emitWidgetPlacement,
   emitWidgetReady,
+  emitWidgetSize,
   onWidgetState,
   requestFeedRefresh,
 } from '../lib/platform';
 import {
+  getWidgetLogicalSize,
   getWidgetPlacement,
   hideWidgetWindow,
   quitApp,
@@ -23,6 +26,7 @@ import {
   showMainWindow,
   showWidgetWindow,
   startWidgetDrag,
+  startWidgetResize,
 } from '../lib/widgetWindow';
 import { timeAgo } from '../lib/text';
 import {
@@ -171,6 +175,29 @@ export function Widget() {
     };
   }, []);
 
+  // Persist the logical size after a resize drag (debounced like position).
+  useEffect(() => {
+    if (!isTauri()) return;
+    let dispose: (() => void) | undefined;
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    void (async () => {
+      const { getCurrentWindow } = await import('@tauri-apps/api/window');
+      dispose = await getCurrentWindow().onResized(() => {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(() => {
+          void getWidgetLogicalSize().then((size) => {
+            if (!size || size.width < 10 || size.height < 10) return;
+            void emitWidgetSize(size);
+          });
+        }, 450);
+      });
+    })();
+    return () => {
+      if (timer) clearTimeout(timer);
+      dispose?.();
+    };
+  }, []);
+
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setMenu(null);
@@ -185,6 +212,22 @@ export function Widget() {
     setMenu(null);
     void emitWidgetLock(nextLocked);
   };
+
+  const adjustOpacity = (deltaPercent: number) => {
+    const current = Math.round((summary?.widgetOpacity ?? 0.6) * 100);
+    const next = Math.min(100, Math.max(0, current + deltaPercent));
+    if (next === current) return;
+    setSummary((prev) => (prev ? { ...prev, widgetOpacity: next / 100 } : prev));
+    void emitWidgetOpacity(next);
+  };
+
+  const onResizeDown =
+    (direction: 'East' | 'South' | 'SouthEast') => (event: ReactPointerEvent<HTMLDivElement>) => {
+      event.stopPropagation();
+      event.preventDefault();
+      if (summary?.locked) return;
+      void startWidgetResize(direction).catch((error) => console.error('widget resize failed', error));
+    };
 
   const refresh = () => {
     setMenu(null);
@@ -242,7 +285,7 @@ export function Widget() {
     event.preventDefault();
     event.stopPropagation();
     const width = 172;
-    const height = 154;
+    const height = 190;
     setMenu({
       x: Math.max(6, Math.min(event.clientX, window.innerWidth - width - 6)),
       y: Math.max(6, Math.min(event.clientY, window.innerHeight - height - 6)),
@@ -261,6 +304,7 @@ export function Widget() {
   return (
     <div
       className={`widget${summary ? ` widget-${summary.status}` : ''}${summary?.locked ? ' widget-locked' : ''}`}
+      style={{ '--widget-opacity': summary?.widgetOpacity ?? 0.6 } as CSSProperties}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
@@ -321,6 +365,10 @@ export function Widget() {
         </div>
       </section>
 
+      <div className="widget-resize-e" onPointerDown={onResizeDown('East')} aria-hidden="true" />
+      <div className="widget-resize-s" onPointerDown={onResizeDown('South')} aria-hidden="true" />
+      <div className="widget-resize-se" onPointerDown={onResizeDown('SouthEast')} aria-hidden="true" />
+
       {menu && (
         <div
           className="widget-menu"
@@ -336,6 +384,24 @@ export function Widget() {
             {summary?.locked ? <UnlockIcon size={14} /> : <LockIcon size={14} />}
             {summary?.locked ? 'Unlock position' : 'Lock position'}
           </button>
+          <div className="widget-menu-opacity" role="group" aria-label="Widget transparency">
+            <span>Opacity</span>
+            <button
+              type="button"
+              aria-label="Decrease opacity"
+              onClick={() => adjustOpacity(-10)}
+            >
+              −
+            </button>
+            <strong>{Math.round((summary?.widgetOpacity ?? 0.6) * 100)}%</strong>
+            <button
+              type="button"
+              aria-label="Increase opacity"
+              onClick={() => adjustOpacity(10)}
+            >
+              +
+            </button>
+          </div>
           <button type="button" role="menuitem" onClick={hide}>
             Hide widget
           </button>

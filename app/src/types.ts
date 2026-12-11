@@ -87,6 +87,16 @@ export interface WidgetPosition {
   y: number;
 }
 
+export interface WidgetSize {
+  width: number;
+  height: number;
+}
+
+export const WIDGET_MIN_WIDTH = 280;
+export const WIDGET_MAX_WIDTH = 900;
+export const WIDGET_MIN_HEIGHT = 140;
+export const WIDGET_MAX_HEIGHT = 500;
+
 export type ThemePreference = 'system' | 'light' | 'dark';
 
 /**
@@ -116,6 +126,10 @@ export interface AppSettings {
   seenInitialized: boolean;
   widgetEnabled: boolean;
   widgetLocked: boolean;
+  /** Desktop-widget background opacity, percent 0–100 (default 60). */
+  widgetOpacity: number;
+  /** Saved desktop-widget size in logical pixels, or null for the default. */
+  widgetSize: WidgetSize | null;
   widgetPosition: WidgetPosition | null;
   widgetMonitor: string | null;
 }

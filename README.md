@@ -34,6 +34,12 @@ updated.
   minimizing it.
 - Drag it to move it; the position and monitor are remembered. Right-click >
   **Lock position** stops accidental moves.
+- Drag the bottom/right edges or corner to resize it (280×140 to 900×500);
+  the size is remembered too.
+- **Widget opacity** (Settings slider or the widget's right-click menu,
+  default 60%) fades only the background — text, icons, and buttons stay
+  fully opaque, and a subtle text shadow grows as opacity drops so it stays
+  readable on light and dark wallpapers.
 - Left-click opens the main window. Right-click opens **Refresh**,
   **Lock/Unlock position**, **Hide widget**, and **Quit SecWeather**.
 - **Hide** is session-only. Use **Settings → Desktop widget** for the persistent
