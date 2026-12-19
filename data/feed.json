@@ -1,8 +1,74 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:36:01.635Z",
+  "generatedAt": "2026-12-19T10:59:56.383Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_85e0f681056a5b08b1b51de2",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the…",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-19T07:23:54.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ea327012c8329ab19aea68d8",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your…",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-19T06:57:04.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6bf7bf685b47560b92182c50",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited…",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-19T06:49:06.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_1dbdc1667f71eb9033a27ff8",
       "title": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
@@ -3089,28 +3155,6 @@
       "dueDate": "2026-12-20T00:00:00.000Z"
     },
     {
-      "id": "sw_d2321db186ee61468bc814bb",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain…",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-16T19:26:51.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_fcdaf69748a98104e540f724",
       "title": "vllm: Oversized images can exhaust server memory and disrupt service",
       "summary": "## Summary The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected. ## Details The loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a vLLM pixel limit. Decoding can allocate substantially more memory than the encoded file occupies. ## Impact Exhausting host memory can terminate the API worker and interrupt service for other requests. ## Affected versions This affects `vllm` versions `< 0.25.0`. The first fixed release is `0.25.0`.…",
@@ -3257,28 +3301,6 @@
       "dueDate": null
     },
     {
-      "id": "sw_3727ca26c79568be0192ed8b",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost…",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-16T17:00:55.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_dc224f0680077a0948e1a6ce",
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
       "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished…",
@@ -3345,6 +3367,1084 @@
       "dueDate": null
     },
     {
+      "id": "sw_255172ccf7bc904bf847c5bc",
+      "title": "Integer overflow in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Integer overflow in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153133",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:36.727Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153133",
+      "cwes": [
+        "CWE-190"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7c0e6aef4eb8697192b4c505",
+      "title": "Use after free in MediaStream in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in MediaStream in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153132",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:36.553Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153132",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f9e0a67ff4b82016eb7305b9",
+      "title": "Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code…",
+      "summary": "Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153131",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:36.430Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.1,
+      "cve": "CVE-2026-153131",
+      "cwes": [
+        "CWE-362"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c3359d8eeb8f6fc3e0c5780b",
+      "title": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153130",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:36.293Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153130",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dd48066a405d5648c87add71",
+      "title": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153129",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:36.180Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153129",
+      "cwes": [
+        "CWE-843"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_263a2fd6075a94794cdcf8c9",
+      "title": "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153128",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:36.073Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153128",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_59c0f2ecc9c19e5e71a8e243",
+      "title": "Incorrect reference resolution in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to obtain sensitive information via a crafted HTML page.",
+      "summary": "Incorrect reference resolution in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to obtain sensitive information via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153127",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.957Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153127",
+      "cwes": [
+        "CWE-706"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_827ad473b30ae095de83bed5",
+      "title": "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted…",
+      "summary": "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153126",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.840Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153126",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8643a3399a158986d3ca21f1",
+      "title": "Use after free in Serial in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary…",
+      "summary": "Use after free in Serial in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153125",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.727Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153125",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0f93242237bb4a695805a1df",
+      "title": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153124",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.620Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153124",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ad2816943514491e4d7a277a",
+      "title": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute…",
+      "summary": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153123",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.503Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153123",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_28d6c78efcf8c6ed9e796d9d",
+      "title": "Use after free in Scroll in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Scroll in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153122",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.390Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153122",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0a716d8819f8d80b208bd434",
+      "title": "Improper input validation in WebView in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass site isolation via a crafted HTML page.",
+      "summary": "Improper input validation in WebView in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153121",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.277Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-153121",
+      "cwes": [
+        "CWE-20"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_91ec8b1989c06c35e7964953",
+      "title": "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153120",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.160Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153120",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6a0e284cfeee86246957e3b6",
+      "title": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153119",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:35.043Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153119",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_66fd4a9d45dd2acc82da469e",
+      "title": "Concurrent execution using shared resource with improper synchronization in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the…",
+      "summary": "Concurrent execution using shared resource with improper synchronization in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153118",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.930Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153118",
+      "cwes": [
+        "CWE-362"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_05adf39aee4cb2be819a6206",
+      "title": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153117",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.817Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153117",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            "< 159.0.8154.107"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c35de68eb6658d319fa3f45d",
+      "title": "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary…",
+      "summary": "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153116",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.710Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153116",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fe924deb081553fd222d322c",
+      "title": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153115",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.593Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153115",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            "< 159.0.8154.107"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5a1e898832c08f51a09ff35e",
+      "title": "Integer overflow in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Integer overflow in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153114",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.480Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153114",
+      "cwes": [
+        "CWE-190"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c21371e9a632908b1a706f63",
+      "title": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153113",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.363Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153113",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a43bb31169cd390635cf9461",
+      "title": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153112",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.247Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153112",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e2ea69c8ab6163eb82dca407",
+      "title": "Concurrent execution using shared resource with improper synchronization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to…",
+      "summary": "Concurrent execution using shared resource with improper synchronization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153111",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.130Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153111",
+      "cwes": [
+        "CWE-362"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_acc0ca52b0c786b353c3f257",
+      "title": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML…",
+      "summary": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153110",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:34.017Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153110",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d86db2b4d3887d5891599a19",
+      "title": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153109",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.887Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153109",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3f1b344b32969778bff889c0",
+      "title": "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153108",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.763Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-153108",
+      "cwes": [
+        "CWE-367"
+      ],
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            "< 159.0.8154.107"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6cc8ad4eba1643aafc38d373",
+      "title": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome…",
+      "summary": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153107",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.627Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153107",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_50e0fa06598ac9090aa1937b",
+      "title": "Confused deputy in Mobile in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker to obtain sensitive information via a co-installed app.",
+      "summary": "Confused deputy in Mobile in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker to obtain sensitive information via a co-installed app. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153106",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.497Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153106",
+      "cwes": [
+        "CWE-441"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a53464d11c022d1a963b60c1",
+      "title": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML…",
+      "summary": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153105",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.377Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153105",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            "< 159.0.8154.107"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_186190b9c53c2d9a2c685399",
+      "title": "Use after free in Parser in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Parser in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153104",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.260Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153104",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_405b897ec80c7be76cb29177",
+      "title": "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153103",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.143Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153103",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b43f0f819bc4638182576a81",
+      "title": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153102",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:33.023Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153102",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            "< 159.0.8154.107"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_66c8ff8bd60bd2899f008c8b",
+      "title": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153101",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:32.893Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153101",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f504549cb16a299f9673bb8b",
+      "title": "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153100",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:32.767Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153100",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            "< 159.0.8154.107"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ebd339da6fa8cf6678fd66b0",
+      "title": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153099",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:32.657Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153099",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_97464ce4cecc613bc2590056",
+      "title": "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted…",
+      "summary": "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153098",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:32.547Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153098",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f047aca6cfd3baaa653029d6",
+      "title": "Use after free in UI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in UI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153097",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:32.433Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153097",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            "< 159.0.8154.107"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6fe8726c99648275b1d17ec6",
+      "title": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:32.267Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153096",
+      "cwes": [
+        "CWE-843"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ca62830f15292a7fe23a7560",
+      "title": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in the GnuTLS backend that accepts any server certificate because ssl_data_new() performs gnutls_handshake() without…",
+      "summary": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in the GnuTLS backend that accepts any server certificate because ssl_data_new() performs gnutls_handshake() without verifying the peer. On-path attackers can present a self-signed certificate for an unrelated host to intercept IMAP, POP3 and SMTP sessions, capturing passwords, OAuth2 tokens and messages.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152982",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:32.097Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-152982",
+      "cwes": [
+        "CWE-295"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e152b72c43b0c182752c28cb",
+      "title": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that fails to verify server hostnames and skips certificate verification unless…",
+      "summary": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that fails to verify server hostnames and skips certificate verification unless mailstream_ssl_set_server_certicate() is called. On-path attackers can present any certificate to intercept IMAP, POP3 and SMTP sessions and capture passwords, OAuth2 tokens and message contents.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152981",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:31.920Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-152981",
+      "cwes": [
+        "CWE-295"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5da3e8eda704bc5d0f1d4224",
+      "title": "Internxt drive-server-wip before commit cdc7271 contains an improper authentication vulnerability in UserController.createUser that allows unauthenticated attackers to claim pre-created users without…",
+      "summary": "Internxt drive-server-wip before commit cdc7271 contains an improper authentication vulnerability in UserController.createUser that allows unauthenticated attackers to claim pre-created users without email verification. Attackers can sign up with an unregistered invitee's email to receive their pending sharing and workspace invitations, with encryption keys re-encrypted to the attacker's public key.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152980",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:31.223Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-152980",
+      "cwes": [
+        "CWE-287"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f8a49300f0eb4b9683e33e84",
+      "title": "Afterlogic WebMail Lite before 9.7.7.build12 contains a stored cross-site scripting vulnerability in MailSo HtmlUtils::ClearHtml() because its event-handler denylist omits ontoggle.",
+      "summary": "Afterlogic WebMail Lite before 9.7.7.build12 contains a stored cross-site scripting vulnerability in MailSo HtmlUtils::ClearHtml() because its event-handler denylist omits ontoggle. Unauthenticated attackers can send an HTML e-mail with a details open ontoggle payload that executes JavaScript when opened, stealing authentication tokens and acting as the victim.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58411",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:18:59.267Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2024-58411",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
       "id": "sw_3e904bb51053d8b4ffd77eb8",
       "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
       "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
@@ -3390,40 +4490,6 @@
         {
           "vendor": "Fortinet",
           "product": "FortiWeb",
-          "versions": [],
-          "fixedIn": [],
-          "ecosystem": null
-        }
-      ],
-      "activelyExploited": true,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-12-19T00:00:00.000Z",
-      "stale": false
-    },
-    {
-      "id": "sw_ba0754616740cbc1e169545a",
-      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "source": "cisa-kev",
-      "sourceName": "CISA Known Exploited Vulnerabilities",
-      "sources": [
-        "cisa-kev",
-        "thehackernews"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-16T00:00:00.000Z",
-      "dateAdded": "2026-12-16T00:00:00.000Z",
-      "severity": "critical",
-      "cvss": null,
-      "cve": "CVE-2026-131524",
-      "cwes": [
-        "CWE-122"
-      ],
-      "affected": [
-        {
-          "vendor": "Cisco",
-          "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
           "versions": [],
           "fixedIn": [],
           "ecosystem": null
@@ -4045,6 +5111,38 @@
       "dueDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "id": "sw_ba0754616740cbc1e169545a",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "source": "cisa-kev",
+      "sourceName": "CISA Known Exploited Vulnerabilities",
+      "sources": [
+        "cisa-kev"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:00:00.000Z",
+      "dateAdded": "2026-12-16T00:00:00.000Z",
+      "severity": "high",
+      "cvss": null,
+      "cve": "CVE-2026-131524",
+      "cwes": [
+        "CWE-122"
+      ],
+      "affected": [
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+          "versions": [],
+          "fixedIn": [],
+          "ecosystem": null
+        }
+      ],
+      "activelyExploited": true,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "id": "sw_aeea8ff51472f80b0f911fa2",
       "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
       "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
@@ -4075,6 +5173,246 @@
       "activelyExploited": true,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "dueDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "id": "sw_2a2803aa765d4bddd5d19034",
+      "title": "Insufficiently protected credentials in the edit form of stored credentials of Cyberwatch Vulnerability Manager and Compliance Manager 15.8.0 before 16.3.0 allow a remote authenticated user who can…",
+      "summary": "Insufficiently protected credentials in the edit form of stored credentials of Cyberwatch Vulnerability Manager and Compliance Manager 15.8.0 before 16.3.0 allow a remote authenticated user who can edit a Kubeconfig file credential, such as a System Administrator restricted to the project of the credential, to read the decrypted content of the stored kubeconfig file, which can contain credentials of Kubernetes clusters, via the edit page of the credential.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153086",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:41.810Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-153086",
+      "cwes": [
+        "CWE-522"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2cd769493e52ff01a7e9b70c",
+      "title": "Incorrect authorization in the JSON export of vulnerabilities of Cyberwatch Vulnerability Manager and Compliance Manager 12.0.0 before 16.3.0 allows a remote authenticated user whose access is…",
+      "summary": "Incorrect authorization in the JSON export of vulnerabilities of Cyberwatch Vulnerability Manager and Compliance Manager 12.0.0 before 16.3.0 allows a remote authenticated user whose access is restricted to part of the assets, including an Auditor with access to no asset, or the holder of a full-access API key restricted to a project, to obtain the list of the CVEs detected on all the assets of the instance, with the number of affected assets and the date of first detection of each CVE, via the cve_announcements JSON export.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153085",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:41.613Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-153085",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bd62db1a6093641ac2873a7b",
+      "title": "Incorrect authorization in API v3 of Cyberwatch Vulnerability Manager and Compliance Manager 14.6.0 before 16.3.0 allows the remote holder of a full-access API key restricted to a project, when the…",
+      "summary": "Incorrect authorization in API v3 of Cyberwatch Vulnerability Manager and Compliance Manager 14.6.0 before 16.3.0 allows the remote holder of a full-access API key restricted to a project, when the key belongs to an Administrator or to a System Administrator with access to all assets, to modify or delete objects shared by every project of the instance, such as CVE score customizations, custom security issues, groups without a project, nodes and, when custom analyses are enabled, the check scripts of custom compliance rules that run on the assets of other projects, via the corresponding API v3…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153084",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:41.400Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-153084",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_723dbe90ccd0b12ff4a1b75e",
+      "title": "Improper privilege management in the role mapping of SAML and OpenID Connect identity providers of Cyberwatch Vulnerability Manager and Compliance Manager 10.6.0 before 16.3.0 (OpenID Connect from…",
+      "summary": "Improper privilege management in the role mapping of SAML and OpenID Connect identity providers of Cyberwatch Vulnerability Manager and Compliance Manager 10.6.0 before 16.3.0 (OpenID Connect from 12.2.0) allows a remote user who no longer belongs to any group mapped to a Cyberwatch role, but who can still authenticate to the identity provider, to keep their previous role, including Administrator, at each sign-in, via an assertion or ID token from which the identity provider omits the configured roles attribute.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153083",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:41.233Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.4,
+      "cve": "CVE-2026-153083",
+      "cwes": [
+        "CWE-269"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_783452f7e1e0ee59956b6a44",
+      "title": "Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager 11.0.2 before 16.3.0 allows a local…",
+      "summary": "Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager 11.0.2 before 16.3.0 allows a local unprivileged user of a monitored Linux asset to execute arbitrary code as root, when one of these scans runs through the Cyberwatch agent in its default configuration or through an SSH agentless connection whose account can use sudo, via a Python module placed in the shared /tmp directory, from which the scan started its Python program.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153082",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:41.060Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.5,
+      "cve": "CVE-2026-153082",
+      "cwes": [
+        "CWE-427"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3dec000e1225c1d93d8c4bf8",
+      "title": "Uncontrolled search path element in the optional Linux applicative packages scan of Cyberwatch Vulnerability Manager and Compliance Manager 13.0.0 before 16.3.0 allows a local unprivileged user of a…",
+      "summary": "Uncontrolled search path element in the optional Linux applicative packages scan of Cyberwatch Vulnerability Manager and Compliance Manager 13.0.0 before 16.3.0 allows a local unprivileged user of a monitored Linux asset to execute arbitrary code with the privileges of the scan, which are root when the scan runs through the Cyberwatch agent in its default configuration, via an executable file named after one of the product programs that the scan looks for, placed in a directory walked by the scan, such as the home directory of the user, which the scan executes to read the version of that…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153081",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:40.897Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.5,
+      "cve": "CVE-2026-153081",
+      "cwes": [
+        "CWE-427"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dab2274ed5229c29c37ea5a1",
+      "title": "Uncontrolled search path element in the fr.cyberwatch.agent.pkg LaunchDaemon of the Cyberwatch agent for macOS 3.0 before 4.22 allows a local user with write access to the /usr/local/bin directory,…",
+      "summary": "Uncontrolled search path element in the fr.cyberwatch.agent.pkg LaunchDaemon of the Cyberwatch agent for macOS 3.0 before 4.22 allows a local user with write access to the /usr/local/bin directory, such as the account that installed Homebrew on an Intel Mac, to execute arbitrary code as root by replacing the /usr/local/bin/cyberwatch-agent link that the LaunchDaemon runs every five minutes.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153080",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:40.700Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.3,
+      "cve": "CVE-2026-153080",
+      "cwes": [
+        "CWE-427"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_788859798959adb9ed527825",
+      "title": "Stored cross-site scripting in the Markdown rendering of asset comments of Cyberwatch Vulnerability Manager and Compliance Manager 13.0.0 before 16.2.0 allows a remote authenticated user who can…",
+      "summary": "Stored cross-site scripting in the Markdown rendering of asset comments of Cyberwatch Vulnerability Manager and Compliance Manager 13.0.0 before 16.2.0 allows a remote authenticated user who can comment on an asset, including a user with the Auditor role restricted to a project, to execute arbitrary JavaScript in the browser of another user who views the comment on the asset page or in the Activities page and clicks a link in it, via a Markdown link with a javascript: URL, when the Content-Security-Policy header of the bundled web server does not reach the browser.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153079",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:40.493Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2,
+      "cve": "CVE-2026-153079",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1cd1053ddfb24deb8dae68b3",
+      "title": "Incorrect authorization in the exports endpoints of the REST API of Cyberwatch Vulnerability Manager and Compliance Manager 14.6.0 before 16.2.0 allows a remote attacker holding an API key restricted…",
+      "summary": "Incorrect authorization in the exports endpoints of the REST API of Cyberwatch Vulnerability Manager and Compliance Manager 14.6.0 before 16.2.0 allows a remote attacker holding an API key restricted to a project to read the inventory, vulnerability and compliance data of every project that the owner of the key can access, including all the assets of the instance when the owner has access to all assets, via POST /api/v3/exports, which generated exports without the project of the key, and GET /api/v3/exports, which listed all the exports of the owner with their download links.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153078",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:40.330Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-153078",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_14022185131b88571e82a831",
+      "title": "Missing authentication for a critical function in the Cyberwatch WAPT integration proxy (cyberwatch_wapt_proxy) before commit 8bdb451 allows an unauthenticated remote attacker who can reach the proxy…",
+      "summary": "Missing authentication for a critical function in the Cyberwatch WAPT integration proxy (cyberwatch_wapt_proxy) before commit 8bdb451 allows an unauthenticated remote attacker who can reach the proxy port to make the proxy install any package of the WAPT repository on any WAPT-managed host, using the WAPT credentials and signing key of the proxy, via a crafted POST request to the /install_package endpoint.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153077",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:40.150Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-153077",
+      "cwes": [
+        "CWE-306"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
     },
     {
       "id": "sw_08dab374e8e4a11f04b7d2a9",
@@ -24306,1305 +25644,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_cda0b6695c22eb33dd1fc72b",
-      "title": "A vulnerability was determined in BlueBubblesApp bluebubbles-server up to 1.9.9.",
-      "summary": "A vulnerability was determined in BlueBubblesApp bluebubbles-server up to 1.9.9. The affected element is the function getMessages of the file packages/server/src/server/api/http/api/v1/validators/messageValidator.ts of the component Message Query Endpoint. Executing a manipulation of the argument statement can lead to sql injection. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.9.10 is sufficient to fix this issue. Upgrading the affected component is advised.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151437",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T02:19:48.230Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151437",
-      "cwes": [
-        "CWE-74",
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3d090c64156faaed5d26e7f8",
-      "title": "A vulnerability was found in BlueBubblesApp bluebubbles-server up to 1.9.9.",
-      "summary": "A vulnerability was found in BlueBubblesApp bluebubbles-server up to 1.9.9. Impacted is the function saveAttachment/copyAttachment of the file packages/server/src/server/fileSystem/index.ts of the component Filesystem Attachment Handler. Performing a manipulation of the argument name/attachmentName results in path traversal. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 1.9.10 is recommended to address this issue. The patch is named 8449c25d75e7f5bd5567e5a68b22bfc83e137f7e. It is recommended to upgrade the affected…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151435",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T02:19:47.917Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151435",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c078f67e332243eec8910134",
-      "title": "A vulnerability has been found in BlueBubblesApp bluebubbles-server up to 1.9.9.",
-      "summary": "A vulnerability has been found in BlueBubblesApp bluebubbles-server up to 1.9.9. This issue affects the function sendMessage of the file packages/server/src/server/api/apple/scripts.ts of the component REST API. Such manipulation of the argument chatGuid leads to os command injection. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.9.10 is capable of addressing this issue. The name of the patch is 8449c25d75e7f5bd5567e5a68b22bfc83e137f7e. Upgrading the affected component is recommended.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151434",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T02:19:47.607Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151434",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_56e2f7ab90a757db41c45189",
-      "title": "A flaw has been found in modified eCommerce Shopsoftware up to 3.3.0.",
-      "summary": "A flaw has been found in modified eCommerce Shopsoftware up to 3.3.0. This vulnerability affects unknown code of the file admin/content_manager.php of the component Content Manager. This manipulation of the argument content_id causes sql injection. Remote exploitation of the attack is possible. The exploit has been published and may be used. Upgrading to version 3.3.1 is able to resolve this issue. It is suggested to upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151428",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T02:19:47.290Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2,
-      "cve": "CVE-2026-151428",
-      "cwes": [
-        "CWE-74",
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e1cf7ec938e78afaa729c63a",
-      "title": "A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0.",
-      "summary": "A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. This affects an unknown part of the file admin/shop_offline.php of the component Shop Offline. The manipulation of the argument customers_groups results in sql injection. The attack may be launched remotely. The exploit is now public and may be used. The patch is identified as c3a2fec4cf7f275dc2d7332bc8d7392c1ddc072c. It is advisable to implement a patch to correct this issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151427",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T02:19:46.970Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2,
-      "cve": "CVE-2026-151427",
-      "cwes": [
-        "CWE-74",
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4836638a7992af36a4a66a97",
-      "title": "A security vulnerability has been detected in modified eCommerce Shopsoftware 3.3.0.",
-      "summary": "A security vulnerability has been detected in modified eCommerce Shopsoftware 3.3.0. Affected by this issue is the function ProductsErase of the file export/cao_xtc_functions.php of the component CAO Faktura. The manipulation of the argument prodid leads to sql injection. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. The identifier of the patch is 2a4681752148117d31c99b2daf02c88f0c819620. To fix this issue, it is recommended to deploy a patch.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151426",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T02:19:46.630Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151426",
-      "cwes": [
-        "CWE-74",
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_30cbcfd850e1417ea0d3efcb",
-      "title": "Out-of-bounds read in Apple iOS MakerNote support in unreleased ffmpeg commits after release 9.0.3 and before release 9.1 allows attackers to test two bytes of adjacent heap memory for equality via…",
-      "summary": "Out-of-bounds read in Apple iOS MakerNote support in unreleased ffmpeg commits after release 9.0.3 and before release 9.1 allows attackers to test two bytes of adjacent heap memory for equality via overreading buffers",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141533",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T02:19:45.467Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-141533",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cf6c120526402a1622f1d315",
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "summary": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "source": "sans-isc",
-      "sourceName": "SANS Internet Storm Center",
-      "sources": [
-        "sans-isc"
-      ],
-      "kind": "news",
-      "published": "2026-12-15T02:00:03.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e19c021ab4f74d0276efc267",
-      "title": "FreshRSS is a free, self-hostable RSS aggregator.",
-      "summary": "FreshRSS is a free, self-hostable RSS aggregator. Its feed-fetch IP guard did not block RFC 8215 local-use NAT64 addresses. A user allowed to add a feed could cause the server to send requests to private IPv4 services if a reachable NAT64 translator routed that prefix. Version 1.30.1 adds the missing check.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151807",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T00:18:16.313Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-151807",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_da1f1d8ecc65a1c845edbba8",
-      "title": "A weakness has been identified in weison-tech yii2-cms up to 1.0.2.",
-      "summary": "A weakness has been identified in weison-tech yii2-cms up to 1.0.2. Affected by this vulnerability is the function checkRule of the file protected/core/modules/admin/modules/rbac/models/AuthItemModel.php of the component RBAC Admin Module. Executing a manipulation of the argument ruleName can lead to use of externally-controlled input to select classes or code. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. A patch should be applied to remediate this issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151413",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T00:18:16.060Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151413",
-      "cwes": [
-        "CWE-470"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_28c37ee83fb7ecf79f81153d",
-      "title": "A security flaw has been discovered in weison-tech yii2-cms up to 1.0.2.",
-      "summary": "A security flaw has been discovered in weison-tech yii2-cms up to 1.0.2. Affected is the function behaviors of the file protected/core/modules/admin/controllers/IndexController.php of the component Admin Module. Performing a manipulation results in incorrect authorization. The attack can be initiated remotely. The exploit has been released to the public and may be used for attacks.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151412",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T00:18:15.813Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151412",
-      "cwes": [
-        "CWE-285",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7fc691b5a3966c5fc8148415",
-      "title": "A vulnerability was identified in yii2mod yii2-editable up to 1.5.",
-      "summary": "A vulnerability was identified in yii2mod yii2-editable up to 1.5. This impacts the function findModelOrCreate of the file EditableAction.php. Such manipulation of the argument pk leads to deserialization. It is possible to launch the attack remotely. The exploit is publicly available and might be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151411",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T00:18:15.563Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151411",
-      "cwes": [
-        "CWE-20",
-        "CWE-502"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0012a592a3284b22ba41cec1",
-      "title": "Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality, which allows an attacker who can send crafted packets to the server…",
-      "summary": "Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality, which allows an attacker who can send crafted packets to the server running the affected product to cause a denial-of-service (DoS) condition.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138572",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T00:18:11.407Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-138572",
-      "cwes": [
-        "CWE-306"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3b489d4023801d8525543cfc",
-      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "source": "cisa-kev",
-      "sourceName": "CISA Known Exploited Vulnerabilities",
-      "sources": [
-        "cisa-kev"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T00:00:00.000Z",
-      "dateAdded": "2026-12-15T00:00:00.000Z",
-      "severity": "high",
-      "cvss": null,
-      "cve": "CVE-2026-142119",
-      "cwes": [
-        "CWE-345",
-        "CWE-502"
-      ],
-      "affected": [
-        {
-          "vendor": "ONLYOFFICE",
-          "product": "Workspace",
-          "versions": [],
-          "fixedIn": [],
-          "ecosystem": null
-        }
-      ],
-      "activelyExploited": true,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "sw_2b1cf5eae6f07013ec0010eb",
-      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "source": "cisa-kev",
-      "sourceName": "CISA Known Exploited Vulnerabilities",
-      "sources": [
-        "cisa-kev"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T00:00:00.000Z",
-      "dateAdded": "2026-12-15T00:00:00.000Z",
-      "severity": "high",
-      "cvss": null,
-      "cve": "CVE-2026-123903",
-      "cwes": [
-        "CWE-287"
-      ],
-      "affected": [
-        {
-          "vendor": "Broadcom",
-          "product": "VMware vCenter Server",
-          "versions": [],
-          "fixedIn": [],
-          "ecosystem": null
-        }
-      ],
-      "activelyExploited": true,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "sw_7ee0f1ff9c62e6534e1b2b9c",
-      "title": "The GOEP (OBEX) L2CAP transport in subsys/bluetooth/host/classic/goep.c supplies l2cap_alloc_buf() as the .alloc_buf receive-buffer operation for every GOEP v2 channel, and it allocates from the…",
-      "summary": "The GOEP (OBEX) L2CAP transport in subsys/bluetooth/host/classic/goep.c supplies l2cap_alloc_buf() as the .alloc_buf receive-buffer operation for every GOEP v2 channel, and it allocates from the shared, statically sized goep_rx_pool with K_FOREVER. That callback runs on the Bluetooth RX work queue (bt_workq, thread BT RX WQ), which is also the only context that ever releases those buffers — bt_l2cap_br_recv_seg() calls goep_l2cap_recv() and then net_buf_unref() on the same stack, and bt_obex_recv() never defers ownership. A wait there can therefore never be satisfied. The sibling AVRCP…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92242",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:10.537Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-92242",
-      "cwes": [
-        "CWE-833"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_36f2530953269a176f16d5c5",
-      "title": "Readeck through 0.23.6 contains a server-side request forgery vulnerability in the Wallabag importer that allows authenticated users to reach internal hosts by supplying a crafted url form field.",
-      "summary": "Readeck through 0.23.6 contains a server-side request forgery vulnerability in the Wallabag importer that allows authenticated users to reach internal hosts by supplying a crafted url form field. Attackers can submit requests to the wallabag import endpoints so wallabag.go uses http.DefaultClient against loopback, RFC1918 and link-local addresses, mapping internal HTTP services via error messages.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151977",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:09.260Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-151977",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7daf1699c4f9796f76a03610",
-      "title": "GPAC MP4Box through 26.07.0 contains a NULL pointer dereference vulnerability in gf_filter_pid_send_event_downstream() in src/filter_core/filter_pid.c that dereferences detached PID filter pointers.",
-      "summary": "GPAC MP4Box through 26.07.0 contains a NULL pointer dereference vulnerability in gf_filter_pid_send_event_downstream() in src/filter_core/filter_pid.c that dereferences detached PID filter pointers. Attackers can supply a crafted scene imported with MP4Box -add whose STOP event reset leaves a detached destination, crashing MP4Box and causing denial of service.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151976",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:09.053Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.8,
-      "cve": "CVE-2026-151976",
-      "cwes": [
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a7817651158279f6e0b5bce1",
-      "title": "GPAC MP4Box through 26.07.0 contains a use-after-free vulnerability in gf_filter_packet_destroy() that allows attackers to crash the application through failed filter setup.",
-      "summary": "GPAC MP4Box through 26.07.0 contains a use-after-free vulnerability in gf_filter_packet_destroy() that allows attackers to crash the application through failed filter setup. Attackers can supply a crafted scene imported with MP4Box -add referencing a fragment-only or CGI-parameter source URL, causing freed PID structures to be read and MP4Box to crash.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151975",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:08.850Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-151975",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_afc212ee1bc38df281ad2e2e",
-      "title": "Net-SNMP snmpd 5.10.pre1 before 5.10.rc2 contains an improper privilege management vulnerability that allows SNMP write users to modify nsExtendConfigTable without the ENABLE_EXTEND_WRITE_ACCESS…",
-      "summary": "Net-SNMP snmpd 5.10.pre1 before 5.10.rc2 contains an improper privilege management vulnerability that allows SNMP write users to modify nsExtendConfigTable without the ENABLE_EXTEND_WRITE_ACCESS guard. Attackers with a writable community or SNMPv3 user can create an nsExtendConfigTable row with arbitrary commands, run it, and execute commands as the snmpd process, typically root.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151974",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:08.667Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151974",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b1a4017daf3daaadcc29e8ef",
-      "title": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where Linux builds lacking netlink/route/addr.h silently drop the mibII VACM access control modules.",
-      "summary": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where Linux builds lacking netlink/route/addr.h silently drop the mibII VACM access control modules. Unauthenticated remote attackers can send SNMPv1 or SNMPv2c GET and SET requests with any community string to modify NET-SNMP-EXTEND-MIB nsExtendConfigTable and execute commands as the snmpd user.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151973",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:08.467Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-151973",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2f2098b6d8d34029af6fcb16",
-      "title": "ION-DTN through 4.2.1-a.2 contains a memory leak in ltpei_parse_extension() that allows unauthenticated remote attackers to exhaust ION working memory via malformed LTP header extensions.",
-      "summary": "ION-DTN through 4.2.1-a.2 contains a memory leak in ltpei_parse_extension() that allows unauthenticated remote attackers to exhaust ION working memory via malformed LTP header extensions. Attackers can send six-byte UDP datagrams with zero, truncated, or oversized extension lengths to leak memory blocks until allocation fails and udplsi terminates.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151972",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:08.263Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151972",
-      "cwes": [
-        "CWE-401"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b72d865073335c2bdbda6054",
-      "title": "ION-DTN through 4.2.1-a.2 contains an integer overflow vulnerability in insertDataSegment() that allows unauthenticated remote attackers to terminate the LTP input daemon.",
-      "summary": "ION-DTN through 4.2.1-a.2 contains an integer overflow vulnerability in insertDataSegment() that allows unauthenticated remote attackers to terminate the LTP input daemon. Attackers can send a red checkpoint segment with offset 0x7fffffff and length 1, causing constructReceptionClaim() to fail a CHKERR check and abort udplsi.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151971",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:08.067Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151971",
-      "cwes": [
-        "CWE-190"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c47b959c9243250619983b27",
-      "title": "ION-DTN through 4.2.1-a.2 contains an integer overflow vulnerability in handleFileDataPdu() in cfdp/library/libcfdpP.c that allows unauthenticated remote CFDP peers to terminate the receiving CFDP…",
-      "summary": "ION-DTN through 4.2.1-a.2 contains an integer overflow vulnerability in handleFileDataPdu() in cfdp/library/libcfdpP.c that allows unauthenticated remote CFDP peers to terminate the receiving CFDP process. Attackers can send a single File Data PDU with a large-file offset of 0x8000000000000000, producing a negative ilseek() offset that triggers an unrecoverable SDR error and crashes processes such as bputa.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151970",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:07.867Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151970",
-      "cwes": [
-        "CWE-190"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c8e12dbd725ddfae81180c95",
-      "title": "ION-DTN through 4.2.1-a.2 contains an improper validation of specified quantity vulnerability in the BPv7 IMC destinations extension block parser that allows unauthenticated remote attackers to crash…",
-      "summary": "ION-DTN through 4.2.1-a.2 contains an improper validation of specified quantity vulnerability in the BPv7 IMC destinations extension block parser that allows unauthenticated remote attackers to crash the convergence-layer input daemon. Attackers can send a single bundle with an IMC block declaring zero destinations, causing imc_parse() to call MTAKE() with size zero and trigger an unrecoverable SDR error that terminates daemons like udpcli.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151969",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:07.667Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151969",
-      "cwes": [
-        "CWE-1284"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a112f04f5ceef9a784922758",
-      "title": "ION-DTN through 4.2.1-a.2 contains a reachable assertion vulnerability in BPv7 bundle acquisition that allows unauthenticated remote attackers to terminate convergence-layer input daemons such as…",
-      "summary": "ION-DTN through 4.2.1-a.2 contains a reachable assertion vulnerability in BPv7 bundle acquisition that allows unauthenticated remote attackers to terminate convergence-layer input daemons such as udpcli. Attackers can send a single bundle with an out-of-range QoS class-of-service value that triggers sm_Abort() in bpRecvTally(), stopping bundle reception on that induct.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151968",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:07.457Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151968",
-      "cwes": [
-        "CWE-617"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7b856eee723590ef0acde476",
-      "title": "InvoicePlane through 1.7.2 contains a stored cross-site scripting vulnerability that allows administrators to inject JavaScript by saving an unvalidated system_theme setting value.",
-      "summary": "InvoicePlane through 1.7.2 contains a stored cross-site scripting vulnerability that allows administrators to inject JavaScript by saving an unvalidated system_theme setting value. Attackers can submit an attribute-breakout payload that bypasses xss_clean() and executes on the login page to capture credentials, including the primary administrator's.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151967",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:07.247Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.8,
-      "cve": "CVE-2026-151967",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8ca02c1ce593ea08727b79fb",
-      "title": "Parsimonious through 0.11.0 contains an uncontrolled recursion vulnerability in Expression.match_core() that allows remote attackers to crash parsing requests by supplying deeply nested input.",
-      "summary": "Parsimonious through 0.11.0 contains an uncontrolled recursion vulnerability in Expression.match_core() that allows remote attackers to crash parsing requests by supplying deeply nested input. Attackers can submit roughly 500 bytes of nested text to Grammar.parse() or Expression.match(), raising an unhandled RecursionError that escapes ParseError handling and aborts the request.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151966",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:07.057Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-151966",
-      "cwes": [
-        "CWE-674"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_35a77d6beb246b32919cd56d",
-      "title": "pm4py before 2.7.23.17 contains a code injection vulnerability in evaluate_guard() that allows attackers to execute Python code by supplying a crafted PNML model with malicious transition guards.",
-      "summary": "pm4py before 2.7.23.17 contains a code injection vulnerability in evaluate_guard() that allows attackers to execute Python code by supplying a crafted PNML model with malicious transition guards. Attackers can bypass the check_guard_safety() filter using guards built from getattr() and __import__() to run commands with the privileges of a user replaying the net.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151965",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:06.860Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-151965",
-      "cwes": [
-        "CWE-95"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3afc33b8651e423892b8fe4f",
-      "title": "NegMAS before 0.19.0 contains an unsafe deserialization vulnerability in negmas.serialization.deserialize() that allows attackers to execute code by supplying a crafted negotiation scenario.",
-      "summary": "NegMAS before 0.19.0 contains an unsafe deserialization vulnerability in negmas.serialization.deserialize() that allows attackers to execute code by supplying a crafted negotiation scenario. Attackers can set nested type keys in scenario YAML files to classes like subprocess.Popen, which Scenario.load() instantiates without an allowlist, running commands with the user's privileges.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151964",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:06.670Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-151964",
-      "cwes": [
-        "CWE-502"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0f1bf5cd235fe9ecfb69c93e",
-      "title": "pycel through 1.0b30 contains a code injection vulnerability in OperandNode.emit() in excelformula.py that allows attackers to execute Python code via backslash-terminated TEXT operands.",
-      "summary": "pycel through 1.0b30 contains a code injection vulnerability in OperandNode.emit() in excelformula.py that allows attackers to execute Python code via backslash-terminated TEXT operands. Attackers can supply a workbook whose trailing backslash escapes the emitted literal's closing quote, bypassing restricted builtins through __subclasses__() when ExcelCompiler.evaluate() runs.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151933",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:06.477Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-151933",
-      "cwes": [
-        "CWE-95"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ff2bac5f653ef901286b1f20",
-      "title": "LF Tools (QGIS plugin) before 2.18.7 contains an eval injection vulnerability in the Import photos with geotag algorithm in Reamb_ImportPhotos.py, which passes GPS metadata values to eval().",
-      "summary": "LF Tools (QGIS plugin) before 2.18.7 contains an eval injection vulnerability in the Import photos with geotag algorithm in Reamb_ImportPhotos.py, which passes GPS metadata values to eval(). Attackers can supply crafted TIFF or DNG files with Python code in GPSLatitude, GPSLongitude or GPSAltitude ASCII tags to execute code as the QGIS user during import.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151932",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:06.277Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-151932",
-      "cwes": [
-        "CWE-95"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d62ba7b032eeb6967c1a5163",
-      "title": "osxphotos through 0.78.3 contains an argument injection vulnerability in ExifTool.run_commands() that allows attackers to inject exiftool options by appending unescaped file paths to a stay_open…",
-      "summary": "osxphotos through 0.78.3 contains an argument injection vulnerability in ExifTool.run_commands() that allows attackers to inject exiftool options by appending unescaped file paths to a stay_open argument stream. Attackers can place files with names containing embedded newlines and options like -if with Perl expressions into a photo library to execute commands as the user.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151931",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:06.080Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-151931",
-      "cwes": [
-        "CWE-88"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d4d9f6133fcd539073f17266",
-      "title": "Phonopy through 4.14.0 contains an insecure deserialization vulnerability in load_yaml() and related YAML readers that use PyYAML's unsafe yaml.Loader or CLoader.",
-      "summary": "Phonopy through 4.14.0 contains an insecure deserialization vulnerability in load_yaml() and related YAML readers that use PyYAML's unsafe yaml.Loader or CLoader. Attackers can supply crafted phonopy.yaml, band.yaml, mesh.yaml or thermal_properties.yaml files with !!python/object tags to execute Python code when loaded via phonopy.load() or command-line tools.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151930",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:05.883Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-151930",
-      "cwes": [
-        "CWE-502"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_863a0e524bfd8f86d0a12ea2",
-      "title": "frago before 1.5.151 contains an authentication bypass vulnerability in AccessZoneMiddleware that admits loopback requests without proxy headers into the owner zone without validating Host or Origin…",
-      "summary": "frago before 1.5.151 contains an authentication bypass vulnerability in AccessZoneMiddleware that admits loopback requests without proxy headers into the owner zone without validating Host or Origin headers. Attackers can lure users to a DNS-rebound web page to call GET and POST /api/file, reading or writing arbitrary absolute paths and achieving code execution by overwriting shell startup files.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151905",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:05.683Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-151905",
-      "cwes": [
-        "CWE-346"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_42fa7a20a6188594f0fa0615",
-      "title": "CountBot through 1.1.0 contains an authentication bypass vulnerability in RemoteAuthMiddleware.dispatch() that allows remote attackers to act as local administrator by exploiting loopback trust…",
-      "summary": "CountBot through 1.1.0 contains an authentication bypass vulnerability in RemoteAuthMiddleware.dispatch() that allows remote attackers to act as local administrator by exploiting loopback trust without Host or Origin validation. Attackers can lure users to a DNS-rebound page and POST a stdio MCP server configuration to /api/mcp/test, bypassing the McpConfigValidator blocklist to execute commands as the user.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151902",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:05.487Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-151902",
-      "cwes": [
-        "CWE-346"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9542ff9839c005d0f148831a",
-      "title": "AllenInstitute bmtk through 1.2.0 contains an eval injection vulnerability in filter_table() in ecephys_module.py that allows attackers to execute Python code via crafted filter dictionaries.",
-      "summary": "AllenInstitute bmtk through 1.2.0 contains an eval injection vulnerability in filter_table() in ecephys_module.py that allows attackers to execute Python code via crafted filter dictionaries. Attackers can supply a simulation config or model with an ecephys_probe input whose column, operation, or value keys inject code executed by BioNet or PointNet users.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151897",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:05.130Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-151897",
-      "cwes": [
-        "CWE-95"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e34bcc4472c4d5b8a9df3220",
-      "title": "Hacdias WebDAV is a standalone WebDAV server.",
-      "summary": "Hacdias WebDAV is a standalone WebDAV server. From version 5.2.0 until 5.16.0, the server treats replacement of an existing destination collection by a `COPY` or `MOVE` as an update without enforcing the delete rules on the destination tree. An authenticated user with write permission at the destination can remove or replace content beneath it that the user's rules protect from deletion. This does not grant read access to protected content; mount roots themselves are not affected. Version 5.16.0 fixes the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151805",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:04.487Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-151805",
-      "cwes": [
-        "CWE-639",
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f535eca1a95596bbcb58d93f",
-      "title": "Kemal is a web framework for Crystal.",
-      "summary": "Kemal is a web framework for Crystal. From version 0.24.0 until 1.13.0, Kemal passes exception text to its development-mode `exception_page` renderer without consistently making it safe for HTML. If an application includes request-derived input in an exception message, a remote attacker can cause script to run in the application's origin when a victim loads the resulting error page. Production error pages are not affected. Version 1.13.0 fixes the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151761",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:04.353Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-151761",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_160c392c10efd21892e8424d",
-      "title": "Kemal is a web framework for Crystal.",
-      "summary": "Kemal is a web framework for Crystal. From version 1.7.0 until 1.13.0, `parse_ranges()` does not bound the number or aggregate size of byte ranges served for a static file. An unauthenticated remote client can cause disproportionate file reads, processing, and response traffic, degrading or denying availability of an application that serves static files. Version 1.13.0 fixes the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151760",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:04.200Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151760",
-      "cwes": [
-        "CWE-400",
-        "CWE-405"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_69d5828b5343a372b30d44ea",
-      "title": "A vulnerability was found in Webkul UnoPim up to 2.0.3.",
-      "summary": "A vulnerability was found in Webkul UnoPim up to 2.0.3. Affected by this vulnerability is the function store of the file packages/Webkul/Admin/src/Http/Controllers/User/ForgetPasswordController.php of the component Admin Forgot-Password Endpoint. The manipulation of the argument email results in observable response discrepancy. It is possible to launch the attack remotely. The exploit has been made public and could be used. Upgrading to version 2.0.4 addresses this issue. The patch is identified as db260573890d3d6ff463c2f98d28462b6daaf00e. Upgrading the affected component is advised.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151346",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:03.927Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-151346",
-      "cwes": [
-        "CWE-203",
-        "CWE-204"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9cb4c2c3cf9824b476030b05",
-      "title": "A vulnerability has been found in Webkul UnoPim up to 2.0.3.",
-      "summary": "A vulnerability has been found in Webkul UnoPim up to 2.0.3. Affected is the function update of the file packages/Webkul/Admin/src/Config/acl.php of the component Admin Settings User Edit Endpoint. The manipulation of the argument role_id leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 2.0.4 is able to address this issue. The identifier of the patch is db260573890d3d6ff463c2f98d28462b6daaf00e. It is recommended to upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151345",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:03.623Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2,
-      "cve": "CVE-2026-151345",
-      "cwes": [
-        "CWE-862",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8a27f7c20cd621e7f477c8d1",
-      "title": "A flaw has been found in Webkul UnoPim up to 2.0.4.",
-      "summary": "A flaw has been found in Webkul UnoPim up to 2.0.4. This impacts the function store of the file packages/Webkul/Admin/src/Http/Controllers/User/SessionController.php of the component Admin Login Endpoint. Executing a manipulation can lead to open redirect. The attack may be performed from remote. The exploit has been published and may be used. Upgrading to version 2.1.0 will fix this issue. This patch is called db260573890d3d6ff463c2f98d28462b6daaf00e. Upgrading the affected component is recommended.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151344",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:03.307Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151344",
-      "cwes": [
-        "CWE-601"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c12e1515499d426941969e94",
-      "title": "A vulnerability was detected in D-Link DIR-600L 2.17b02.",
-      "summary": "A vulnerability was detected in D-Link DIR-600L 2.17b02. This affects an unknown function of the file /etc/services/INET/inet_ipv4.php of the component WAN DHCP Client. Performing a manipulation results in os command injection. The attacker must have access to the local network to execute the attack. The exploit is now public and may be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151342",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:18:03.040Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-151342",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4293dd6b756234a52c062adb",
-      "title": "In the Zephyr IPv6 stack, net_ipv6_input() passes every unicast packet not addressed to the receiving interface to ipv6_route_packet() in subsys/net/ip/ipv6.c.",
-      "summary": "In the Zephyr IPv6 stack, net_ipv6_input() passes every unicast packet not addressed to the receiving interface to ipv6_route_packet() in subsys/net/ip/ipv6.c. That function was built whenever CONFIG_NET_ROUTE / CONFIG_NET_IPV6_ROUTE was set, and that symbol is enabled by default with the IPv6 neighbor cache. So a plain host with forwarding disabled (CONFIG_NET_ROUTING / CONFIG_NET_IPV6_FORWARDING off) re-sent foreign packets. When the destination was in an on-link prefix, the packet went through net_route_packet_if() without decrementing the hop limit, and it kept the link-layer destination…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112931",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:17:48.160Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
-      "cve": "CVE-2026-112931",
-      "cwes": [
-        "CWE-406"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5b7ff3e308d0f25b4d4c7512",
-      "title": "websocket_recv_msg() in subsys/net/lib/websocket/websocket.c called websocket_internal_disconnect() whenever the parsed message_type was exactly WEBSOCKET_FLAG_CLOSE.",
-      "summary": "websocket_recv_msg() in subsys/net/lib/websocket/websocket.c called websocket_internal_disconnect() whenever the parsed message_type was exactly WEBSOCKET_FLAG_CLOSE. That only happens for a CLOSE frame with the FIN bit clear. The disconnect sent a CLOSE reply and dropped the context reference owned by the still-open websocket fd. The slot then looked free while the fd still pointed at it. Any remote websocket peer can send such a frame (a single header byte with opcode CLOSE and FIN=0), with no authentication. Exposed users include unauthenticated clients of the HTTP server websocket upgrade…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112930",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:17:47.963Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-112930",
-      "cwes": [
-        "CWE-911"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c5555285af57d9babef57476",
-      "title": "The PTP stack in subsys/net/lib/ptp allocates one TLV container from the fixed-size tlv_slab (default 2 * CONFIG_PTP_MSG_POLL_SIZE = 20 blocks) for every TLV of a received message.",
-      "summary": "The PTP stack in subsys/net/lib/ptp allocates one TLV container from the fixed-size tlv_slab (default 2 * CONFIG_PTP_MSG_POLL_SIZE = 20 blocks) for every TLV of a received message. ptp_tlv_alloc() called k_mem_slab_alloc() with K_FOREVER, so when the slab ran out the caller blocked rather than receiving NULL. The caller is the PTP thread, which is the only thread that returns containers to the slab, so it deadlocks on itself. msg_tlv_post_recv() allocates the containers while it walks the TLV suffix, before the message's overall length or contents are validated. An unauthenticated remote…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112929",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:17:47.777Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-112929",
-      "cwes": [
-        "CWE-833"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_18c5c6b9af1880808e7c940c",
-      "title": "ptp_msg_alloc() in subsys/net/lib/ptp/msg.c allocates every PTP message from a fixed k_mem_slab (CONFIG_PTP_MSG_POLL_SIZE, 10 by default) with K_FOREVER.",
-      "summary": "ptp_msg_alloc() in subsys/net/lib/ptp/msg.c allocates every PTP message from a fixed k_mem_slab (CONFIG_PTP_MSG_POLL_SIZE, 10 by default) with K_FOREVER. Allocations and the release of retained messages both happen on the single PTP thread. If the pool is empty, the thread blocks in the allocation and nothing else can free a block, so it deadlocks. The NULL/fault handling in every caller is dead code. Received Announce messages are retained in the foreign timeTransmitter records. ptp_port_add_foreign_tt() keeps up to three per sender, and CONFIG_PTP_FOREIGN_TIME_TRANSMITTER_RECORD_SIZE…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112928",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:17:47.587Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-112928",
-      "cwes": [
-        "CWE-400"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7d347db05e8a6be0aa658014",
-      "title": "The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next ancillary-data header by the cmsg_len value stored in the current header, and only checks that the resulting pointer…",
-      "summary": "The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next ancillary-data header by the cmsg_len value stored in the current header, and only checks that the resulting pointer plus a header size does not pass the end of the control buffer. It does not reject a length smaller than a header, or one larger than the space left. A zero length makes the next header equal to the current one. On 32-bit targets, a length near UINT32_MAX either makes the aligned length wrap to zero, or wraps the pointer addition so that it points before the buffer while still passing the end check.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112927",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:17:47.397Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-112927",
-      "cwes": [
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2bc04f73f15c4899289f5f83",
-      "title": "hci_cmd_done() in subsys/bluetooth/host/hci_core.c copies the return parameters of an HCI Command Complete event into the original command buffer with net_buf_add_mem() and does not check the length.",
-      "summary": "hci_cmd_done() in subsys/bluetooth/host/hci_core.c copies the return parameters of an HCI Command Complete event into the original command buffer with net_buf_add_mem() and does not check the length. Command buffers come from hci_cmd_pool and are sized MAX(BT_BUF_EVT_RX_SIZE, BT_BUF_CMD_TX_SIZE), which is 71 bytes with the default CONFIG_BT_BUF_EVT_RX_SIZE=68 / CONFIG_BT_BUF_CMD_TX_SIZE=65. Command Complete events, however, are received into the 255-byte sync_evt_pool and can carry up to 252 bytes of return parameters. The tailroom check in net_buf_add_mem() is only an assertion, so in…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112926",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:17:47.203Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.8,
-      "cve": "CVE-2026-112926",
-      "cwes": [
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_383cf0356db9af5999139121",
-      "title": "The udc_rpi_pico and udc_renesas_ra USB device controller drivers handle a failed transfer start incorrectly.",
-      "summary": "The udc_rpi_pico and udc_renesas_ra USB device controller drivers handle a failed transfer start incorrectly. rpi_pico_handle_xfer_next() and udc_event_xfer_next() take the next request with udc_buf_peek(), which leaves the net_buf in the endpoint FIFO. If arming the hardware fails (rpi_pico_prep_tx()/rpi_pico_prep_rx() returning -EBUSY, or R_USBD_XferStart() returning an error), the buffer is passed to udc_submit_ep_event() with -ECONNREFUSED while it is still linked into the FIFO. The device stack appends the buffer to its event list through the same node field the FIFO uses, then gives it…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111177",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T23:17:46.090Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.8,
-      "cve": "CVE-2026-111177",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_74cf5043aefee0198d57c2b8",
-      "title": "An out-of-bounds write issue was addressed with improved bounds checking.",
-      "summary": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2. Processing a maliciously crafted image may lead to a denial-of-service.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86982",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:32.220Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-86982",
-      "cwes": [
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ae4b9109da0a4998cd37555a",
-      "title": "The issue was addressed with improved memory handling.",
-      "summary": "The issue was addressed with improved memory handling. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. An attacker in physical proximity may be able to corrupt process memory.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86980",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:32.107Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.8,
-      "cve": "CVE-2026-86980",
-      "cwes": [
-        "CWE-119"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -25642,6 +25681,6 @@
         "items": 10
       }
     },
-    "durationMs": 10999
+    "durationMs": 15077
   }
 }
