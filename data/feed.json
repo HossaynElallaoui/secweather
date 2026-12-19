@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:23:14.333Z",
+  "generatedAt": "2026-12-19T05:36:01.635Z",
   "itemCount": 1000,
   "items": [
     {
@@ -4077,6 +4077,297 @@
       "dueDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "id": "sw_08dab374e8e4a11f04b7d2a9",
+      "title": "Improper verification of cryptographic signature in the /saml_logout endpoint of Cyberwatch Vulnerability Manager and Compliance Manager 10.5.0 before 16.1.0 allows an unauthenticated remote attacker…",
+      "summary": "Improper verification of cryptographic signature in the /saml_logout endpoint of Cyberwatch Vulnerability Manager and Compliance Manager 10.5.0 before 16.1.0 allows an unauthenticated remote attacker who knows the entity ID of the configured identity provider to terminate the sessions of any SAML user and to determine whether a login corresponds to a SAML account, via a forged unsigned LogoutRequest. This vulnerability exists because of an incomplete fix for CBW-SA-2023-0001, which only checked the issuer of the request.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153076",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:39.980Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-153076",
+      "cwes": [
+        "CWE-347"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d81c617a44196e46119921bd",
+      "title": "Authorization bypass through a user-controlled key in the product name filter of the Technologies tab of the asset page of Cyberwatch Vulnerability Manager and Compliance Manager 12.7.0 before 16.1.0…",
+      "summary": "Authorization bypass through a user-controlled key in the product name filter of the Technologies tab of the asset page of Cyberwatch Vulnerability Manager and Compliance Manager 12.7.0 before 16.1.0 allows a remote authenticated user restricted to a project, including a user with the Auditor role, to list the installed and uninstalled software of any asset of the instance, via the server_id parameter of the server filters endpoint.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153075",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:39.810Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-153075",
+      "cwes": [
+        "CWE-639"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9a1fa8812fc6a09b977fc9d2",
+      "title": "Improper neutralization of special elements in the LDAP authentication of Cyberwatch Vulnerability Manager and Compliance Manager 8.0 before 16.0.1 allows a remote directory user whose Cyberwatch…",
+      "summary": "Improper neutralization of special elements in the LDAP authentication of Cyberwatch Vulnerability Manager and Compliance Manager 8.0 before 16.0.1 allows a remote directory user whose Cyberwatch account has been deactivated, but who still belongs to a directory group that grants a Cyberwatch role, to sign in again with their own directory password through a newly created active account, via a login containing LDAP filter wildcards or escape sequences that matches their directory entry but not the login of the deactivated account.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153074",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:39.643Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.3,
+      "cve": "CVE-2026-153074",
+      "cwes": [
+        "CWE-90"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9b005ff91634c1b70ca8d1f7",
+      "title": "Improper neutralization of special elements in the Windows patch deployment script generator of Cyberwatch Vulnerability Manager and Compliance Manager 5.0 before 16.0.1 allows an authenticated user…",
+      "summary": "Improper neutralization of special elements in the Windows patch deployment script generator of Cyberwatch Vulnerability Manager and Compliance Manager 5.0 before 16.0.1 allows an authenticated user who can submit analysis data for a Windows asset and deploy patches on it, such as a System Administrator restricted to a project, to execute arbitrary PowerShell commands with SYSTEM privileges on that asset, via a crafted Windows update (KB) name that is inserted without escaping into the generated deployment script.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153073",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:39.463Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.6,
+      "cve": "CVE-2026-153073",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e6bdf1c04298f5e93cc5dcb5",
+      "title": "Missing verification of SSH host keys in the agentless connections of Cyberwatch Vulnerability Manager and Compliance Manager before 16.1.0, even when the \"Check the host SSH key\" setting is enabled…",
+      "summary": "Missing verification of SSH host keys in the agentless connections of Cyberwatch Vulnerability Manager and Compliance Manager before 16.1.0, even when the \"Check the host SSH key\" setting is enabled (from 13.0.0, where the setting has no effect), allows an attacker in a machine-in-the-middle position between Cyberwatch and a scanned asset to impersonate the asset, and thereby obtain the password of the SSH account used for the scan and falsify the analysis results of the asset.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153072",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:39.283Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.2,
+      "cve": "CVE-2026-153072",
+      "cwes": [
+        "CWE-322"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f72e5a1e8a1bae3fd4ae371e",
+      "title": "Insufficient session expiration in Cyberwatch Vulnerability Manager and Compliance Manager before 15.7.0 allows a remote attacker who has obtained a valid session of a user to keep using the account…",
+      "summary": "Insufficient session expiration in Cyberwatch Vulnerability Manager and Compliance Manager before 15.7.0 allows a remote attacker who has obtained a valid session of a user to keep using the account after that user changes or resets their password, because the other sessions of the account are not invalidated when the password is changed.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153071",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:39.113Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.3,
+      "cve": "CVE-2026-153071",
+      "cwes": [
+        "CWE-613"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_424b9955efd58dbabc43b98c",
+      "title": "Authentication bypass using an alternate path in the bundled nginx configuration of Cyberwatch Vulnerability Manager and Compliance Manager 12.4.0 before 15.7.0 allows an unauthenticated remote…",
+      "summary": "Authentication bypass using an alternate path in the bundled nginx configuration of Cyberwatch Vulnerability Manager and Compliance Manager 12.4.0 before 15.7.0 allows an unauthenticated remote attacker to view the dashboard of the embedded Sidekiq Web UI, including job counters, the processing history and Redis server statistics, by requesting /admin/sidekiq without a trailing slash, a path that the authentication rule protecting the interface did not cover.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153070",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:38.947Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-153070",
+      "cwes": [
+        "CWE-288"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cecc18f6c7f932cf780c1431",
+      "title": "Improper restriction of excessive authentication attempts in Cyberwatch Vulnerability Manager and Compliance Manager 15.3.0 before 15.9.0 allows a remote attacker to bypass the per-IP login…",
+      "summary": "Improper restriction of excessive authentication attempts in Cyberwatch Vulnerability Manager and Compliance Manager 15.3.0 before 15.9.0 allows a remote attacker to bypass the per-IP login brute-force protection, block arbitrary source addresses, and forge the client IP recorded in user sessions and audit logs, by spoofing the RFC 7239 Forwarded request header, which the framework reads in preference to X-Forwarded-For and which the bundled reverse proxy does not sanitize.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153069",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:38.787Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.3,
+      "cve": "CVE-2026-153069",
+      "cwes": [
+        "CWE-348"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1fb8547c2ed698c5c3c10c5d",
+      "title": "Missing integrity protection and use of a predictable initialization vector in the AES-256-CBC encryption of stored API key secrets in Cyberwatch Vulnerability Manager and Compliance Manager 5.0…",
+      "summary": "Missing integrity protection and use of a predictable initialization vector in the AES-256-CBC encryption of stored API key secrets in Cyberwatch Vulnerability Manager and Compliance Manager 5.0 before 15.8.0 allows an attacker with write access to the application database who knows the secret of one API key to obtain a valid secret for any other API key, including administrator keys, without knowing the server-side encryption key, by copying the known ciphertext into the record of the target key.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153068",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:38.620Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-153068",
+      "cwes": [
+        "CWE-329",
+        "CWE-353"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_da4469a69bf2037031fbb8c8",
+      "title": "Improper restriction of excessive authentication attempts in Cyberwatch Vulnerability Manager and Compliance Manager 14.6.0 before 15.8.0 allows a network attacker whose source address is in a…",
+      "summary": "Improper restriction of excessive authentication attempts in Cyberwatch Vulnerability Manager and Compliance Manager 14.6.0 before 15.8.0 allows a network attacker whose source address is in a trusted private range to bypass the per-IP login brute-force protection, block arbitrary source addresses, and forge the client IP recorded in user sessions and audit logs, by spoofing the X-Forwarded-For request header that the application trusts by default.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153067",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:38.417Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.3,
+      "cve": "CVE-2026-153067",
+      "cwes": [
+        "CWE-348"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2bf7280aa1d0eaa0eb50e85e",
+      "title": "PgCat releases through 1.2.1 allocate memory based on a client-declared PostgreSQL message length before the message body arrives.",
+      "summary": "PgCat releases through 1.2.1 allocate memory based on a client-declared PostgreSQL message length before the message body arrives. A remote authenticated client can exhaust the pooler's memory and terminate sessions across all pools. Version 1.2.1 limits the declared length, but accepted lengths can still cause memory exhaustion. In releases through 1.2.0, pre-authentication message reads may also cause PgCat to abort on hosts with memory overcommit disabled or with a tight address-space limit. The advisory reports this pre-authentication variant as untested. Version 1.2.2 fixes the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150269",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:35.750Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-150269",
+      "cwes": [
+        "CWE-770",
+        "CWE-789",
+        "CWE-1284"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8af3bb2399cb39b83d141274",
+      "title": "In PgCat releases through 1.2.0, certain PostgreSQL client messages can end an authenticated client's handling while it holds a backend connection.",
+      "summary": "In PgCat releases through 1.2.0, certain PostgreSQL client messages can end an authenticated client's handling while it holds a backend connection. PgCat may return that connection to the pool before completing cleanup. The next client in the same database and user pool can inherit an open transaction and session state, including role settings and prepared statements. An authenticated attacker can use this behavior to expose or alter data in applications that rely on session settings for tenant isolation. Both session and transaction pooling are affected. The issue was fixed in PgCat 1.2.1.…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122268",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T23:18:29.973Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-122268",
+      "cwes": [
+        "CWE-226"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
       "id": "sw_60f04ab92b09418f0ee1ee10",
       "title": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
       "summary": "### Summary go.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-2026-55828. While the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by utilizing an intermediate symlink path component during directory and file extraction. This allowed deterministic file creation and writing outside the intended extraction destination. **This issue has been fully resolved in version v1.26.27.** ### Technical Details The root cause stems from a…",
@@ -4106,6 +4397,390 @@
           "ecosystem": "go"
         }
       ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_96e962935fca20d67ba9190b",
+      "title": "Vulnerability in the Oracle Communications ASAP product of Oracle Communications (component: Security).",
+      "summary": "Vulnerability in the Oracle Communications ASAP product of Oracle Communications (component: Security). Supported versions that are affected are 7.4.0, 7.4.1 and 8.0.0. Easily exploitable vulnerability allows low privileged attacker with logon to the infrastructure where Oracle Communications ASAP executes to compromise Oracle Communications ASAP. Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle Communications ASAP accessible data. CVSS 3.1 Base Score 5.5 (Confidentiality impacts). CVSS Vector:…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87368",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:19.797Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-87368",
+      "cwes": [
+        "CWE-200"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0c51aa2c57127a8c798e7e31",
+      "title": "ChurchCRM is an open-source church management system.",
+      "summary": "ChurchCRM is an open-source church management system. In versions up to and including 7.4.0, ChurchCRM's Pledge Editor reflects two URL parameters into a form attribute without HTML attribute encoding. If a signed-in user with access to the finance workflow opens an attacker-supplied link and interacts with the form, script can run in that user's session and exercise their ChurchCRM permissions. The advisory lists version 7.4.1 as patched.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83812",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:19.633Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-83812",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5acacd1347081f49fa49d725",
+      "title": "FFmpeg before 8.1.3 contains an information disclosure vulnerability in the LCL/ZLIB video decoder that allows attackers to expose uninitialized heap memory by supplying a crafted video using the…",
+      "summary": "FFmpeg before 8.1.3 contains an information disclosure vulnerability in the LCL/ZLIB video decoder that allows attackers to expose uninitialized heap memory by supplying a crafted video using the ZLIB multithread mode. In the FLAG_MULTITHREAD branch of decode_frame() in libavcodec/lcldec.c, the two zlib chunks may decode to fewer bytes than the decompression buffer size, but the decoder still treats the full buffer as decoded output without clearing the remainder. Residual data from earlier frames or uninitialized heap contents is then copied into the attacker-observable output frame. This…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73681",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:19.013Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-73681",
+      "cwes": [
+        "CWE-908"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_99325a59f47eb7a6cfdef710",
+      "title": "Hi.Events before 1.11.1-beta contains a formula injection vulnerability in its organizer spreadsheet exports that allows unauthenticated attackers to inject spreadsheet formulas into exported files.",
+      "summary": "Hi.Events before 1.11.1-beta contains a formula injection vulnerability in its organizer spreadsheet exports that allows unauthenticated attackers to inject spreadsheet formulas into exported files. An attacker can complete a ticket order on any public event with an order first name, last name, or free-text question answer beginning with a formula character such as =, and these values are written unescaped into .xlsx cells by the order, attendee, and question answer export classes. When the event organizer exports and opens the file, the injected formula is evaluated, which can disclose other…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73525",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:18.827Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.1,
+      "cve": "CVE-2026-73525",
+      "cwes": [
+        "CWE-1236"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c733acdd47d0b2a2ba147740",
+      "title": "minizip-ng 4.2.2 contains a heap-based buffer overflow in mz_path_is_symlink_target_safe() in mz_os.c that allows an attacker who supplies a crafted ZIP archive to write attacker-controlled data past…",
+      "summary": "minizip-ng 4.2.2 contains a heap-based buffer overflow in mz_path_is_symlink_target_safe() in mz_os.c that allows an attacker who supplies a crafted ZIP archive to write attacker-controlled data past the end of a heap allocation during extraction. The function copies the parent directory portion of the symbolic link output path into a fixed 1024-byte buffer with strncpy() without checking its length, and the output path is derived from the archive entry name, so an entry marked as a symbolic link whose name is a directory path longer than 1024 bytes overflows the buffer with both length and…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71516",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:18.407Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.5,
+      "cve": "CVE-2026-71516",
+      "cwes": [
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c7537ace633697367ebffa72",
+      "title": "A flaw was found in realmd.",
+      "summary": "A flaw was found in realmd. A network attacker can exploit this vulnerability by impersonating an Active Directory (AD) Domain Controller during the realm discovery and domain join process of Linux machines to AD. This is possible because realmd hardcodes TLS (Transport Layer Security) certificate validation to disabled, allowing an attacker with a network position to use a rogue LDAPS (Lightweight Directory Access Protocol Secure) server with an invalid certificate. This impersonation can lead to unauthorized control over the domain join process of Linux machines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3127",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:17.727Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8,
+      "cve": "CVE-2026-3127",
+      "cwes": [
+        "CWE-295"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a78c4b556dacaee48d34a6a7",
+      "title": "Event Organiser WordPress plugin versions prior to 3.12.13 contain a missing authorization vulnerability that allows low-privileged authenticated users to expose non-public event content by passing…",
+      "summary": "Event Organiser WordPress plugin versions prior to 3.12.13 contain a missing authorization vulnerability that allows low-privileged authenticated users to expose non-public event content by passing an unfiltered post_status attribute into the [eo_events] shortcode's WP_Query call. A Contributor can craft a shortcode with post_status values such as private, draft, pending, or trash, which an editor unknowingly publishes, allowing any unauthenticated visitor to view the full content of private, draft, pending, and trashed events site-wide.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152997",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:17.383Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152997",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9f0cd746d41e251d01f33c28",
+      "title": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and…",
+      "summary": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tools like jira_search over SSE sessions to read, create, and delete Jira and Confluence content using the operator's credentials.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:17.220Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 10,
+      "cve": "CVE-2026-152979",
+      "cwes": [
+        "CWE-288"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b8a19a737c2095afdff3b3c7",
+      "title": "mcp-atlassian from 0.17.0 before 0.24.1 contains a server-side request forgery vulnerability that allows authenticated attackers to bypass the SSRF guard by supplying NAT64-encoded (64:ff9b::/96)…",
+      "summary": "mcp-atlassian from 0.17.0 before 0.24.1 contains a server-side request forgery vulnerability that allows authenticated attackers to bypass the SSRF guard by supplying NAT64-encoded (64:ff9b::/96) internal IPv4 addresses. Attackers can set the X-Atlassian-Jira-Url or X-Atlassian-Confluence-Url header to reach cloud metadata endpoints through NAT64 egress and steal IAM credentials.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152978",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:17.040Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.3,
+      "cve": "CVE-2026-152978",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f16973c6d55c486a082bbcc1",
+      "title": "mcp-atlassian before 0.24.1 contains a path traversal vulnerability in the jira_remove_issue_link MCP tool because the caller-supplied link_id is used as a URL path component without validating that…",
+      "summary": "mcp-atlassian before 0.24.1 contains a path traversal vulnerability in the jira_remove_issue_link MCP tool because the caller-supplied link_id is used as a URL path component without validating that it is numeric. Callers with write mode access can supply a value such as ../issue/PROJ-1 so the DELETE request is normalized to the Jira issue endpoint, deleting issues the backing Jira credential is authorized to delete without access to the dedicated issue-deletion tool.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152977",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:16.870Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-152977",
+      "cwes": [
+        "CWE-22"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_482bfd9850c695130b9b1c6e",
+      "title": "mcp-atlassian from 0.22.0 before 0.24.1 contains a JQL/CQL injection vulnerability that allows MCP server users to bypass the JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER allowlists by injecting…",
+      "summary": "mcp-atlassian from 0.22.0 before 0.24.1 contains a JQL/CQL injection vulnerability that allows MCP server users to bypass the JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER allowlists by injecting unbalanced parentheses. Attackers can supply jql, cql, or project_key values containing ') OR (' to escape the allowlist wrapper and read Jira issues or Confluence pages from restricted projects and spaces.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152976",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:16.703Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-152976",
+      "cwes": [
+        "CWE-943"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5b68a3f7a686e6355b311378",
+      "title": "mcp-atlassian before 0.24.1 contains an authorization bypass vulnerability that allows restricted users to escape JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER because only search and Jira…",
+      "summary": "mcp-atlassian before 0.24.1 contains an authorization bypass vulnerability that allows restricted users to escape JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER because only search and Jira get_issue enforce them. Attackers can call tools like download_attachments, get_page_content, delete_issue, or move_issue with arbitrary keys to read, modify, delete, or exfiltrate data in off-limits projects and spaces.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152975",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:16.530Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.6,
+      "cve": "CVE-2026-152975",
+      "cwes": [
+        "CWE-639"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7096202c1c3b1cd9f059da2c",
+      "title": "mcp-atlassian before 0.24.1 binds its OAuth setup callback server to all network interfaces even when the redirect URI is a loopback address.",
+      "summary": "mcp-atlassian before 0.24.1 binds its OAuth setup callback server to all network interfaces even when the redirect URI is a loopback address. Its CallbackHandler accepts code and state values from any client without origin or state checks. A network-adjacent attacker can send a forged callback request to abort OAuth setup. If the state value is known, the attacker can inject their own authorization code, which the victim exchanges and stores, causing OAuth session fixation.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152969",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:16.360Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7,
+      "cve": "CVE-2026-152969",
+      "cwes": [
+        "CWE-1327"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_efacc667ee7161c0129e95b0",
+      "title": "mcp-atlassian from 0.22.0 before 0.24.1 contains a missing path restriction in the ConfluenceFetcher download_attachment() and download_content_attachments() methods, which rely only on…",
+      "summary": "mcp-atlassian from 0.22.0 before 0.24.1 contains a missing path restriction in the ConfluenceFetcher download_attachment() and download_content_attachments() methods, which rely only on validate_safe_path() and therefore permit writing files into the current working-directory root, unlike the equivalent Jira guard. Attackers who can influence a download path passed to the fetcher API can overwrite an importable Python module in the working directory, achieving code execution when that module is imported.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152968",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:16.197Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-152968",
+      "cwes": [
+        "CWE-22"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_205ab41612b156445aa8f3a4",
+      "title": "mcp-atlassian from 0.22.0 before 0.24.0 contains an information disclosure vulnerability in jira_add_comment that silently posts Jira Service Management internal notes as customer-visible comments.",
+      "summary": "mcp-atlassian from 0.22.0 before 0.24.0 contains an information disclosure vulnerability in jira_add_comment that silently posts Jira Service Management internal notes as customer-visible comments. Comments requested with public=false are rewritten and sent through the regular Jira comment API, disclosing agent-only content to customers via portal and email notifications.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152967",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:15.783Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-152967",
+      "cwes": [
+        "CWE-200"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_59040c91b1fb819e75b34544",
+      "title": "mcp-atlassian from 0.22.0 before 0.24.1, when run with the streamable-http or sse transport, contains a server-side request forgery and authentication bypass because UserTokenMiddleware treats any…",
+      "summary": "mcp-atlassian from 0.22.0 before 0.24.1, when run with the streamable-http or sse transport, contains a server-side request forgery and authentication bypass because UserTokenMiddleware treats any non-empty X-Atlassian-Jira-Url/X-Atlassian-Confluence-Url and personal token headers as authentication, and _get_fetcher uses the URL header unvalidated as the base URL. Unauthenticated remote attackers can make the server send credential-bearing requests to attacker-chosen hosts, exfiltrating configured passthrough headers such as session cookies or reaching internal allowlisted hosts.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152966",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-15T22:20:15.380Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-152966",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -24930,678 +25605,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_752855e1e0227eebb091e8ea",
-      "title": "An out-of-bounds read issue existed that led to the disclosure of kernel memory.",
-      "summary": "An out-of-bounds read issue existed that led to the disclosure of kernel memory. This was addressed with improved input validation. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to disclose kernel memory.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65387",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:29.973Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-65387",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1b347ada892d1c7509a5ee70",
-      "title": "A permissions issue was addressed with additional restrictions.",
-      "summary": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.2. An app may be able to access sensitive user data.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65386",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:29.863Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-65386",
-      "cwes": [
-        "CWE-284"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3a41c53ec94f9e245eed3f1f",
-      "title": "StorageGRID (formerly StorageGRID Webscale) versions 11.9 and higher are susceptible to a Cross-Site Scripting (XSS) vulnerability.",
-      "summary": "StorageGRID (formerly StorageGRID Webscale) versions 11.9 and higher are susceptible to a Cross-Site Scripting (XSS) vulnerability. Successful exploit requires the attacker to have low privileged S3 access and to identify and then trick a tenant user into clicking a specially crafted link.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22057",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:29.110Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.3,
-      "cve": "CVE-2026-22057",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_aff6eac01c5a2190e80b2122",
-      "title": "BaaRai ARTEX before 0.7.1 contains an incomplete denylist in alwaysAllowDenylist that omits git and cmake, allowing argv allow rules to skip approval for code-executing commands.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an incomplete denylist in alwaysAllowDenylist that omits git and cmake, allowing argv allow rules to skip approval for code-executing commands. Attackers can leverage an always-allow rule for cmake or git to run cmake -P scripts or git -c alias commands without human approval.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151929",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:28.327Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-151929",
-      "cwes": [
-        "CWE-184"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_78537625a5b78cda05083dd0",
-      "title": "BaaRai ARTEX from 0.7.0 before 0.7.1 contains a security policy bypass vulnerability that allows attackers to evade operator-configured argv deny or ask rules by wrapping or chaining Bash commands.",
-      "summary": "BaaRai ARTEX from 0.7.0 before 0.7.1 contains a security policy bypass vulnerability that allows attackers to evade operator-configured argv deny or ask rules by wrapping or chaining Bash commands. Attackers can prefix programs with wrappers like command, env, or exec, or append lists such as '; true', causing argvRuleMatches to fail and guard to allow the blocked command.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151928",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:28.153Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-151928",
-      "cwes": [
-        "CWE-693"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7cd6d2fb14e36ac03622599f",
-      "title": "BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server's container and PID namespace, allowing agent shell code to read server secrets and signing keys.",
-      "summary": "BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server's container and PID namespace, allowing agent shell code to read server secrets and signing keys. Attackers achieving shell execution through prompt injection can read /proc//environ and /app/keys to recover database credentials, LLM API keys, and JWT signing keys for console session forgery.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:27.947Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151927",
-      "cwes": [
-        "CWE-250"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_287f880d1ac2a1ad74e43d2f",
-      "title": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability because ExecuteExtraTool and Monitor tools are omitted from defaultEnabledTools and rule loading fails open.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability because ExecuteExtraTool and Monitor tools are omitted from defaultEnabledTools and rule loading fails open. Prompt-injected agents can run MCP, deferred and Monitor tool calls, or any tool during rule or settings load failures, bypassing operator deny and approval rules.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151926",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:27.763Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-151926",
-      "cwes": [
-        "CWE-184"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_482f7987d4d14d3a893c1e9d",
-      "title": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner agent to widen its own task scope by inserting company rows through add_task_scope.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner agent to widen its own task scope by inserting company rows through add_task_scope. Attackers can use prompt injection to induce the planner into adding another company, exposing that company's assets in list_assets and, when lesson injection is enabled, its lessons across engagements.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151925",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:27.600Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-151925",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_86acb99463a8289303fc8ca0",
-      "title": "BaaRai ARTEX before 0.7.1 contains a provenance check bypass that allows an agent to record unverified facts by declaring the operator_input source in record_fact.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a provenance check bypass that allows an agent to record unverified facts by declaring the operator_input source in record_fact. Attackers who induce a worker to label a claim operator_input with observed confidence can have prove_goal mark goals met without recorded evidence, falsely completing tasks.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151924",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:27.420Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-151924",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8bb9009c915688e7900d0e56",
-      "title": "BaaRai ARTEX before 0.7.1 contains local secret exposure and target-gate bypass vulnerabilities that allow agent subprocesses and local users to access server secrets in non-root installations.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains local secret exposure and target-gate bypass vulnerabilities that allow agent subprocesses and local users to access server secrets in non-root installations. Attackers can induce agent commands to read jwt.key, secret.key, and the world-readable config.json database password, or use custom Python tools to reach unapproved targets.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151923",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:27.250Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-151923",
-      "cwes": [
-        "CWE-732"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c053459391e6fa2fb9491f11",
-      "title": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows intercept rules on deferred custom or MCP tools to be skipped because guard.applyIntercept matches only the…",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows intercept rules on deferred custom or MCP tools to be skipped because guard.applyIntercept matches only the ExecuteExtraTool wrapper name. Attackers, including via prompt injection, can invoke a restricted deferred tool through ExecuteExtraTool to run it without the operator's configured deny or approval rules.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151922",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:27.060Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-151922",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7bd8c39ebec6e7af2a0ae133",
-      "title": "BaaRai ARTEX before 0.7.1 contains a validation bypass vulnerability in matchOne that causes asset interception block rules to fail open when written with non-canonical IP or domain spellings.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a validation bypass vulnerability in matchOne that causes asset interception block rules to fail open when written with non-canonical IP or domain spellings. Rules such as IPv4-mapped IPv6, upper-case or expanded IPv6, trailing-dot or Unicode IDN domains never match, letting the agent reach excluded hosts via the tool-call gate, pinned dialer, and DialSOCKS5.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151921",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:26.900Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-151921",
-      "cwes": [
-        "CWE-180"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_329ee43ff5fcf071a1a26c0c",
-      "title": "BaaRai ARTEX before 0.7.1 contains a path traversal vulnerability that allows workspace API callers to write files as root by planting a crafted archive staging journal.json.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a path traversal vulnerability that allows workspace API callers to write files as root by planting a crafted archive staging journal.json. Attackers can supply absolute move source paths and force archive failure so rollbackFiles renames attacker-controlled payloads to root-owned filesystem locations.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151920",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:26.733Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151920",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e1396bc7d678d5395980f211",
-      "title": "BaaRai ARTEX before 0.7.1 contains a shell injection vulnerability in the renderTemplate function of server/customtool.go that allows authenticated attackers to execute shell commands.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a shell injection vulnerability in the renderTemplate function of server/customtool.go that allows authenticated attackers to execute shell commands. Attackers can submit parameters whose values contain other parameter placeholders to the custom tool test endpoint, breaking single-quote escaping during multi-pass substitution to run commands as the ARTEX process user.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151919",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:26.560Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151919",
-      "cwes": [
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1747e19d7f6f1e4968cc141f",
-      "title": "BaaRai ARTEX before 0.7.1 contains a guard bypass vulnerability that allows authenticated attackers to execute shell commands and Python scripts without intercept rules by calling the…",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a guard bypass vulnerability that allows authenticated attackers to execute shell commands and Python scripts without intercept rules by calling the /api/tools/custom/test endpoint. Attackers with any valid JWT can invoke runCommandTool or runScriptTool with a nil ToolContext, skipping human approval and audit logging entirely.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151918",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:26.390Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151918",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5c01cfbeb3fe05a31b5e6eaf",
-      "title": "BaaRai ARTEX before 0.7.1 contains an incomplete denylist in its seeded rm -rf intercept rule that allows attackers to bypass recursive deletion blocking with alternate command forms.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an incomplete denylist in its seeded rm -rf intercept rule that allows attackers to bypass recursive deletion blocking with alternate command forms. Attackers who influence agent prompts or tool params can use split flags, uppercase -R, find -delete, or shutil.rmtree to recursively delete files.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151917",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:26.207Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-151917",
-      "cwes": [
-        "CWE-185"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4ae009307ebfb84cbaaed112",
-      "title": "BaaRai ARTEX before 0.7.1 contains an insecure direct object reference vulnerability in the update_finding_report agent tool that allows workers to modify other tasks' findings by supplying global…",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an insecure direct object reference vulnerability in the update_finding_report agent tool that allows workers to modify other tasks' findings by supplying global node IDs without task scope checks. Attackers on one task who learn or guess another task's finding_id can overwrite its Markdown report and verification state, compromising cross-engagement integrity.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151916",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:26.033Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-151916",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_03140600758dd53add7d06cf",
-      "title": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir, and wsUpload in server/workspace.go that allows agents to write files outside the workspace.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir, and wsUpload in server/workspace.go that allows agents to write files outside the workspace. Attackers can plant a symlink in the task directory after the containment check to overwrite keys, other tasks, or host files as the ARTEX server user.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151915",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:25.870Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-151915",
-      "cwes": [
-        "CWE-59"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_871d90c7470fb32acb85ee7f",
-      "title": "BaaRai ARTEX before 0.7.1 contains a server-side request forgery vulnerability because IsNonPublicAddr and ValidateExemptionHost in intercept/target_exempt.go do not treat 0.0.0.0/8 as non-public.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a server-side request forgery vulnerability because IsNonPublicAddr and ValidateExemptionHost in intercept/target_exempt.go do not treat 0.0.0.0/8 as non-public. Attackers can register addresses such as 0.0.0.1 as target-gate exemptions to weaken SSRF protections and reach non-public network destinations.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151914",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:25.697Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-151914",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d01e6f87143298e1180abc2c",
-      "title": "BaaRai ARTEX before 0.7.1 contains a server-side request forgery vulnerability in the POST /api/llm/test endpoint, which lacks the modelURLGuard host validation applied to /api/llm/models.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains a server-side request forgery vulnerability in the POST /api/llm/test endpoint, which lacks the modelURLGuard host validation applied to /api/llm/models. Authenticated administrators can supply a base_url pointing to loopback, private, or metadata addresses and read internal service responses returned in the reply or error fields.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151913",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:25.527Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-151913",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_35e42f25e1b6d99df9239aa4",
-      "title": "BaaRai ARTEX before 0.7.1 contains an improper authorization vulnerability that allows removed group members to retain approval access because the chat bridge approval handler uses stale batch…",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an improper authorization vulnerability that allows removed group members to retain approval access because the chat bridge approval handler uses stale batch membership. Removed members whose button presses are queued during batch dispatch can still approve or block pending requests, because the handler does not recheck current membership.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151912",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:25.350Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.3,
-      "cve": "CVE-2026-151912",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1d501810da371f0930172b6b",
-      "title": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements' credentials from world-readable transcripts and plant persistent hooks in the shared exec-home directory.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151911",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:25.173Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.4,
-      "cve": "CVE-2026-151911",
-      "cwes": [
-        "CWE-250"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_6b9017fb92d7351b315e185d",
-      "title": "BaaRai ARTEX before 0.7.1 contains an incorrect authorization vulnerability that allows agents to widen sandbox egress by expanding operator-approved company scope into mutable inventory.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an incorrect authorization vulnerability that allows agents to widen sandbox egress by expanding operator-approved company scope into mutable inventory. Agents can call add_company_scope after approval to inject domains or CIDRs into ScopeDomains and ScopeCIDRs, reaching internal services without operator consent.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151910",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:25.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.3,
-      "cve": "CVE-2026-151910",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4ef2efd1d504600d2e5a05c9",
-      "title": "BaaRai ARTEX before 0.7.1 contains an unchecked error handling vulnerability in the Docker sandbox runner where Kill and Delete report success without verifying container removal.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an unchecked error handling vulnerability in the Docker sandbox runner where Kill and Delete report success without verifying container removal. When Docker transport or status failures occur, worker and egress-proxy containers can keep running after operators pause or delete tasks, undermining the kill switch and losing state needed for retry.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151909",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:24.797Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-151909",
-      "cwes": [
-        "CWE-252"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_03f494e562c8cd7d64eb5204",
-      "title": "BaaRai ARTEX before 0.7.1 contains an information exposure vulnerability that sends confidential target hostnames outside the configured HTTP proxy by using default dnsx resolvers.",
-      "summary": "BaaRai ARTEX before 0.7.1 contains an information exposure vulnerability that sends confidential target hostnames outside the configured HTTP proxy by using default dnsx resolvers. Automatic DNS enrichment queries A, AAAA, and CNAME records through public resolvers, revealing private engagement hostnames and timing to external DNS infrastructure.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151908",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:24.620Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-151908",
-      "cwes": [
-        "CWE-200"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d3ddc04624aaf8180815f4e8",
-      "title": "BaaRai ARTEX before 0.7.2 renders untrusted Markdown in finding reports, task reports, and agent transcripts without URL restrictions, and its Content-Security-Policy lacks an img-src directive.",
-      "summary": "BaaRai ARTEX before 0.7.2 renders untrusted Markdown in finding reports, task reports, and agent transcripts without URL restrictions, and its Content-Security-Policy lacks an img-src directive. An attacker-controlled target website can inject external Markdown image syntax via prompt injection or captured evidence, so an operator viewing the report in the web dashboard leaks credentials or session context to an attacker domain.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151907",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:24.433Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151907",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a74f704257de1dee1903df99",
-      "title": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies to a fixed canonical origin, allowing attackers to exfiltrate them via URL authority substitution or…",
-      "summary": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies to a fixed canonical origin, allowing attackers to exfiltrate them via URL authority substitution or redirects. Attackers or prompt-injected agents can set a parameterized host to an attacker domain or trigger cross-origin 307/308 redirects to leak stored X-API-Key headers and sensitive request bodies.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151906",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:24.253Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-151906",
-      "cwes": [
-        "CWE-201"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5a9b4c02d1554364d0c306e2",
-      "title": "BaaRai ARTEX before 0.7.2 returns the saved global proxy URL, including its username and password, unmasked in GET /api/traffic responses, even though GET /api/settings masks it.",
-      "summary": "BaaRai ARTEX before 0.7.2 returns the saved global proxy URL, including its username and password, unmasked in GET /api/traffic responses, even though GET /api/settings masks it. Because the dashboard calls this endpoint on load, an authenticated admin session exposes the proxy credentials in browser network logs and exported HAR files.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151904",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-14T22:19:24.087Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-151904",
-      "cwes": [
-        "CWE-201"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -25639,6 +25642,6 @@
         "items": 10
       }
     },
-    "durationMs": 11620
+    "durationMs": 10999
   }
 }
