@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T15:49:33.646Z",
+  "generatedAt": "2026-12-19T19:24:54.290Z",
   "itemCount": 1000,
   "items": [
     {
-      "id": "sw_bcd7839757473c2860f0ac56",
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "id": "sw_15c64b3d920a19129ac70d96",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…",
-      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "bleepingcomputer",
       "sourceName": "BleepingComputer",
       "sources": [
@@ -3361,6 +3361,1996 @@
       "cvss": null,
       "cve": null,
       "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f4b47543a66964384da26619",
+      "title": "Type confusion in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page.",
+      "summary": "Type confusion in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153231",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:48.800Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153231",
+      "cwes": [
+        "CWE-843"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_df1c38e440c462ad0e6c6355",
+      "title": "Use after free in Blink in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Blink in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153230",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:48.680Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153230",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a04dab9c4852774275ed9505",
+      "title": "Use after free in WebGL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in WebGL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153229",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:48.567Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153229",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f9bbd3ff496007b844ff5f44",
+      "title": "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153228",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:48.450Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153228",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ec8de99ec85b2a048c8bbb9f",
+      "title": "Expired pointer dereference in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Expired pointer dereference in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153227",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:48.337Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153227",
+      "cwes": [
+        "CWE-825"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dac8106fcea7af086a3afb50",
+      "title": "Buffer overflow in Dawn in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Buffer overflow in Dawn in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153226",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:48.223Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153226",
+      "cwes": [
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ee7414c69d741746cacf81b2",
+      "title": "Use after free in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153225",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:48.100Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153225",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a5040f2791ff0896601fe285",
+      "title": "Race condition in Turbolev in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Race condition in Turbolev in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153224",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.970Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-153224",
+      "cwes": [
+        "CWE-367"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0db6179afb3e437663160107",
+      "title": "Missing authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page.",
+      "summary": "Missing authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153223",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.853Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153223",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b6cb476323a2b65000422d4b",
+      "title": "Type confusion in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Type confusion in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153222",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.737Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153222",
+      "cwes": [
+        "CWE-843"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_297a25116f47d02566c2aeeb",
+      "title": "Use after free in Translate in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Translate in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153221",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.613Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153221",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6938766ee05a58f42100dbb0",
+      "title": "Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153220",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.487Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153220",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_af37ac83fb8617fa68dbf1be",
+      "title": "Use after free in Frames in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Frames in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153219",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.367Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153219",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_121e26d52dd213147c66c067",
+      "title": "Non-equivalent data transformation in WebSQL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to bypass web origin policy via a crafted HTML page.",
+      "summary": "Non-equivalent data transformation in WebSQL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to bypass web origin policy via a crafted HTML page. (Chromium security severity: Low)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153218",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.260Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153218",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a552ffb6111c11fcfc28c94b",
+      "title": "Use after free in DOMStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in DOMStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153217",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:47.120Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153217",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0b3647171876e865a4c99b42",
+      "title": "Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the…",
+      "summary": "Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153216",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.953Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153216",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_32d037d0199dc1c6182329ed",
+      "title": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153215",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.810Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153215",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_581354d3eee694b4fcd7d89f",
+      "title": "Incorrect authorization in Bindings in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page.",
+      "summary": "Incorrect authorization in Bindings in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153214",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.680Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-153214",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9e983fdbbacc8f8e9e7e6603",
+      "title": "Improper initialization in Simple in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page.",
+      "summary": "Improper initialization in Simple in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153213",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.530Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-153213",
+      "cwes": [
+        "CWE-665"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0239b22d295ff02d3dc8d34f",
+      "title": "Uninitialized resource in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to read memory outside the sandbox via a crafted…",
+      "summary": "Uninitialized resource in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153212",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.363Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-153212",
+      "cwes": [
+        "CWE-908"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f7d78c2afd30046eba436dbb",
+      "title": "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153211",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.237Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153211",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6fbd1baeae9315ac7b6a5d21",
+      "title": "Incorrect authorization in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page.",
+      "summary": "Incorrect authorization in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153210",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.123Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153210",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fa9b1b2ccc4cfef4d892dc8c",
+      "title": "Missing authorization in MediaCapture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted Chrome extension.",
+      "summary": "Missing authorization in MediaCapture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted Chrome extension. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153209",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:46.003Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153209",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e3ca0a09157d02cb45f43619",
+      "title": "Use after free in Fullscreen in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via…",
+      "summary": "Use after free in Fullscreen in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153208",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.893Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153208",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0b05c8d60a76ee2a38cabe32",
+      "title": "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153207",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.777Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153207",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ae0cc5fe309a89dbf1a860c8",
+      "title": "Incorrect authorization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to execute arbitrary…",
+      "summary": "Incorrect authorization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153206",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.657Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153206",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0d0f0c142272a6709a934e25",
+      "title": "Incorrect authorization in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page.",
+      "summary": "Incorrect authorization in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153205",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.520Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-153205",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dca759d59d65e4f672eab0a5",
+      "title": "Use after free in Geometry in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Geometry in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153204",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.393Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153204",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a5ce6f6af72b2fca92b73282",
+      "title": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153203",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.277Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153203",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4da01e09aab957ff389769b0",
+      "title": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153202",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.160Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153202",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e9effd89b01ce3bb63129d07",
+      "title": "Incorrect authorization in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page.",
+      "summary": "Incorrect authorization in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153201",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:45.040Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153201",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_de598148d5a704302d00d656",
+      "title": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153200",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:44.917Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153200",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0c65b66f5e8f159581578de5",
+      "title": "Use after free in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a…",
+      "summary": "Use after free in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153199",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:44.800Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153199",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4e1ef62f11a839a272ce852b",
+      "title": "Use after free in Messaging in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Messaging in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153198",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:44.660Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153198",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9182983b477c72f703bdd628",
+      "title": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153197",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:44.520Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153197",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_88f11dfff2bfdaccf3960f81",
+      "title": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML…",
+      "summary": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153196",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:44.367Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153196",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_74901e2ccfe9af024480b4e4",
+      "title": "Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a…",
+      "summary": "Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153195",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:44.220Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153195",
+      "cwes": [
+        "CWE-362"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3b8104d1188befe143f61837",
+      "title": "Use after free in File in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in File in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153194",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:44.070Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153194",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b20c3558ca72fc51b9dda22b",
+      "title": "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153193",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.950Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153193",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a0bdb0a5c2d6cac40cf139a7",
+      "title": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153192",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.833Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153192",
+      "cwes": [
+        "CWE-843"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4c449eed2dc481c1fb00f19e",
+      "title": "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153191",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.717Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153191",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4061980da6f8fcb7bcc5f1e4",
+      "title": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153190",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.590Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153190",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f36e7a592899dec16fe87b3b",
+      "title": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153189",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.480Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153189",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bbfacfd73a117e7a7d9dec73",
+      "title": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153188",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.360Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153188",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bc1c6d9ad0ddfbbd60656adf",
+      "title": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153187",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.240Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153187",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5b5628fbc1693411d82d410a",
+      "title": "Race condition in Bindings in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page.",
+      "summary": "Race condition in Bindings in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153186",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.130Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.8,
+      "cve": "CVE-2026-153186",
+      "cwes": [
+        "CWE-367"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_13322b1bb1b42725ee0556e8",
+      "title": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153185",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:43.013Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153185",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8b2948a16c62d22966d03d30",
+      "title": "Incorrect authorization in Headless in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a…",
+      "summary": "Incorrect authorization in Headless in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153184",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.900Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153184",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_40fd517c2bc69c93ec6412c9",
+      "title": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153183",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.777Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153183",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_18f41778b84abff3609ce8fd",
+      "title": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153182",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.657Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153182",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d50ade5723d2faeba75c3584",
+      "title": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute…",
+      "summary": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153181",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.530Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153181",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b993cfd40b330d06d985ec86",
+      "title": "Out of bounds read in Video in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page.",
+      "summary": "Out of bounds read in Video in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153180",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.410Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153180",
+      "cwes": [
+        "CWE-125"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c0f8b08060232ebef89455f6",
+      "title": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153179",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.293Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153179",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_80cff8049d6859696c12abbd",
+      "title": "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153178",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.177Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153178",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_12f303552989294c4617374a",
+      "title": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML…",
+      "summary": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153177",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:42.060Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153177",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0a7adf8da3ef58303a8c38ac",
+      "title": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153176",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.953Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153176",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d5b361a6c48b28bcb006a283",
+      "title": "Use after free in Model in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML…",
+      "summary": "Use after free in Model in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153175",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.833Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153175",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e8dc2c35cb9830857185131c",
+      "title": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153174",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.713Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153174",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_49403ddfd7af9b6eab9cd1ad",
+      "title": "Use after free in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker leveraging social engineering to execute arbitrary code outside the sandbox via a…",
+      "summary": "Use after free in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker leveraging social engineering to execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153173",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.603Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.4,
+      "cve": "CVE-2026-153173",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_72cb31d2b2eb1f74a86ba7d5",
+      "title": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153172",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.490Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153172",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_01932a5d2d4f87e75a4bed50",
+      "title": "Out of bounds write in Dawn in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Out of bounds write in Dawn in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153171",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.370Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153171",
+      "cwes": [
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7d17efe673708855b18d2bc2",
+      "title": "Use after free in Ozone in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a…",
+      "summary": "Use after free in Ozone in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153170",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.253Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153170",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_86e94c66bf04edc74d807f8d",
+      "title": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153169",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.130Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153169",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_70b0b57aa891dbd3521a8262",
+      "title": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153168",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:41.010Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153168",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4bfaf4ce84fdc9af101a6543",
+      "title": "Use after free in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a…",
+      "summary": "Use after free in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153167",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.890Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153167",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d17eba000892374cbd82677d",
+      "title": "Out of bounds read in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Out of bounds read in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153166",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.777Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153166",
+      "cwes": [
+        "CWE-125"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fdff806069966fe3d911af0c",
+      "title": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via UI Interaction.",
+      "summary": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via UI Interaction. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153165",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.660Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.8,
+      "cve": "CVE-2026-153165",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8dab3e9d8f2e8db0fba36343",
+      "title": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153164",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.550Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153164",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ef6c25a37dfe5325087ccd0c",
+      "title": "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153163",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.440Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-153163",
+      "cwes": [
+        "CWE-367"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9adf73ba6dcfb92550b4672d",
+      "title": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153162",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.320Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153162",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9b1462b79e5aaac98676b990",
+      "title": "Use of released resource in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page.",
+      "summary": "Use of released resource in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153161",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.203Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153161",
+      "cwes": [
+        "CWE-672"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0977dca48672e23ccad358dd",
+      "title": "Uninitialized resource in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page.",
+      "summary": "Uninitialized resource in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: Medium)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153160",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:40.080Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153160",
+      "cwes": [
+        "CWE-908"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_773abed9b9a7386d7bd6ad6f",
+      "title": "Use after free in Extensions in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to execute arbitrary code outside the sandbox via a local program.",
+      "summary": "Use after free in Extensions in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153159",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.967Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.8,
+      "cve": "CVE-2026-153159",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_27f4e1d084f276bc8ec04c21",
+      "title": "Out of bounds write in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page.",
+      "summary": "Out of bounds write in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153158",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.840Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153158",
+      "cwes": [
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8d4101ac1b5a4c2632c07f97",
+      "title": "Use after free in WebAudio in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in WebAudio in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153157",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.720Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153157",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_17a0bc25a1f66f3348c598bf",
+      "title": "Improper input validation in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page.",
+      "summary": "Improper input validation in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153156",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.603Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153156",
+      "cwes": [
+        "CWE-20"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_57996f2660522a622b3abe3c",
+      "title": "Missing authorization in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page.",
+      "summary": "Missing authorization in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153155",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.473Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.1,
+      "cve": "CVE-2026-153155",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_393ae0189d1465a323e7b084",
+      "title": "Use after free in Browser in Google Chrome on on Windows prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via…",
+      "summary": "Use after free in Browser in Google Chrome on on Windows prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153154",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.353Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153154",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e41585bf33559c6fc62f322d",
+      "title": "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted…",
+      "summary": "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153153",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.217Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153153",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d73f98ac7bce42354cf34ba4",
+      "title": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML…",
+      "summary": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153152",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:39.063Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.6,
+      "cve": "CVE-2026-153152",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_36d798be26f8f8dcee078384",
+      "title": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153151",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:38.930Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153151",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_05bcbf27cc043f1231679db0",
+      "title": "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.",
+      "summary": "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153150",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:38.810Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-153150",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_189e4504eb12afc7301ff412",
+      "title": "Origin validation error in Offline in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to obtain…",
+      "summary": "Origin validation error in Offline in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153149",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-16T00:23:38.690Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-153149",
+      "cwes": [
+        "CWE-346"
+      ],
       "affected": [],
       "activelyExploited": false,
       "action": null,
@@ -23633,2012 +25623,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_18ed40cd8def9d5b522ea552",
-      "title": "The WP Fastest Cache – WordPress Cache Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.5.6 due to…",
-      "summary": "The WP Fastest Cache – WordPress Cache Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.5.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires that an administrator has configured a CDN integration URL beginning with 'https://' in the plugin settings, as this is the condition under which set_cdn() preserves the scheme…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131689",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T07:17:51.913Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.4,
-      "cve": "CVE-2026-131689",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b6165f0190bc6daab0a633f0",
-      "title": "Authentication Bypass Using an Alternate Path or Channel vulnerability in Mitsubishi Electric GX Works3 allows a local attacker to bypass Block Password authentication by directly opening the control…",
-      "summary": "Authentication Bypass Using an Alternate Path or Channel vulnerability in Mitsubishi Electric GX Works3 allows a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete the protected control programs information.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128787",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T07:17:51.737Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-128787",
-      "cwes": [
-        "CWE-288"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_797d1ffa200c2cc00f860dd6",
-      "title": "The Simply Static – The Static Site Generator plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.9.5 due to…",
-      "summary": "The Simply Static – The Static Site Generator plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.9.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires an administrator to approve the attacker's initial comment (the payload reads as benign text in the WordPress moderation UI because the markup is hidden inside an HTML…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125002",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T07:17:51.453Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.2,
-      "cve": "CVE-2026-125002",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e082ff1c7fc5922e3e93ca3d",
-      "title": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the…",
-      "summary": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the attacker-supplied `form_role` value in the `default_role()` function, where the only restriction is a single case-sensitive exact-match deny of the literal string `administrator`, allowing all other values — including capability-shaped strings — to be forwarded verbatim to `WP_User::set_role()`.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T07:17:51.193Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-120523",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cf39928c03cf0f5d3e49cb56",
-      "title": "The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and…",
-      "summary": "The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and including, 3.0.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The plugin emits the required nonce on every page carrying the submission or grid shortcode, enabling unauthenticated attackers to retrieve it without any prior…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118058",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T07:17:50.937Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.2,
-      "cve": "CVE-2026-118058",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_86efe44c56b08e3ef271d313",
-      "title": "The Roneous - Creative Multi-Purpose WordPress Theme theme for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 2.1.5 via the 'style' parameter.",
-      "summary": "The Roneous - Creative Multi-Purpose WordPress Theme theme for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 2.1.5 via the 'style' parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. This can only be exploited in Windows environments or where the attacker can create a 'layout-'…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-12179",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T07:17:49.250Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.1,
-      "cve": "CVE-2025-12179",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b178d3bf20bff6b8e630d90b",
-      "title": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a…",
-      "summary": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and passwords, including administrators, and leverage that to gain access to their account. This makes it possible for unauthenticated attackers to change arbitrary user's email addresses, including administrators, and leverage that to reset the user's password and gain access to their account. This is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:38.480Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-83529",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2456ed68982d4bab915d0204",
-      "title": "The Cornerstone Site Builder by Themeco for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 7.9.8 via the 'looper_provider_csv_content' parameter.",
-      "summary": "The Cornerstone Site Builder by Themeco for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 7.9.8 via the 'looper_provider_csv_content' parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information. PHP stream wrappers such as php://filter are accepted by the underlying filter_var URL validation, enabling base64-encoded exfiltration of otherwise unreadable files, and the same primitive can be abused for outbound SSRF via http/https URLs. The builder is included…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77796",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:38.277Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-77796",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a6774f8a393200c302b02634",
-      "title": "MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service attack (via NULL pointer dereference) if the KDC is configured to support PKINIT.",
-      "summary": "MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service attack (via NULL pointer dereference) if the KDC is configured to support PKINIT.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71200",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:38.033Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-71200",
-      "cwes": [
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_dd820a096bd964796ffe29c2",
-      "title": "MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indicator bypass due to insufficient verification of CAMMAC checksums.",
-      "summary": "MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indicator bypass due to insufficient verification of CAMMAC checksums. A checksum could be unkeyed.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71199",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:37.847Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-71199",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b9e5f3b4dd1f618898b018ea",
-      "title": "In devpoll in illumos illumos-gate before 0de9a40, poll(4D) mishandles numfds.",
-      "summary": "In devpoll in illumos illumos-gate before 0de9a40, poll(4D) mishandles numfds. This affects versions starting from a5eb710, which introduced epoll support in 2015. By using crafted ioctls for poll(4D), one can cause an undersized heap to be allocated, but the internals will write well beyond its boundaries.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35384",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:37.620Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-35384",
-      "cwes": [
-        "CWE-190"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8c2682e7cf46488cc779196f",
-      "title": "The Smash Balloon Social Post Feed – Simple Social Feeds for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'linktitlesize' Shortcode Attribute in all versions up to,…",
-      "summary": "The Smash Balloon Social Post Feed – Simple Social Feeds for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'linktitlesize' Shortcode Attribute in all versions up to, and including, 4.9.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injection is only emitted when the configured Facebook feed returns a link, SoundCloud, or video-embed post type, which…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17174",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:37.337Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-17174",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_dd71a87307578a2680ec9194",
-      "title": "The Custom Twitter Feeds – A Tweets Widget or X Feed Widget plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'class' Shortcode Attribute in all versions up to, and including,…",
-      "summary": "The Custom Twitter Feeds – A Tweets Widget or X Feed Widget plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'class' Shortcode Attribute in all versions up to, and including, 2.7.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. wp_kses_post does not neutralize the payload because it does not sanitize content inside shortcode brackets, allowing the malicious attribute…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16803",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:37.150Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-16803",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8bb4f981c498baf2fc8d0686",
-      "title": "XWiki Pro Macros is a set of macros for XWiki.",
-      "summary": "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. Any user, including guests, can execute arbitrary code on the server through the color parameter of the Button macro, which is not escaped. A user with a standard account can also use it to inject JavaScript that runs in the browser of any user who views the page. The vulnerability has been patched in XWiki Pro Macros 1.31.3.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151668",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:36.293Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-151668",
-      "cwes": [
-        "CWE-87",
-        "CWE-157"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_34bbb5f810744a3cc0ac1fc8",
-      "title": "A vulnerability has been found in AllskyTeam Allsky up to 2026.10.01_01.",
-      "summary": "A vulnerability has been found in AllskyTeam Allsky up to 2026.10.01_01. This vulnerability affects the function quoteIt of the file scripts/convertJSON.php. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 2026.10.01_02 is able to resolve this issue. The name of the patch is 87e375d286f8bb9069574f07aac0b5e3fdca67bf. The affected component should be upgraded. The researcher claims to have submitted a GHSA on the repository of the project.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151559",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:36.040Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-151559",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fc9ceb00e992266423c004cd",
-      "title": "A flaw has been found in AllskyTeam Allsky up to 2026.10.01_01.",
-      "summary": "A flaw has been found in AllskyTeam Allsky up to 2026.10.01_01. This affects the function initialize_variables of the file html/includes/functions.php of the component WebUI. This manipulation of the argument latitude/longitude/angle causes os command injection. It is possible to initiate the attack remotely. The exploit has been published and may be used. Upgrading to version 2026.10.01_02 is able to mitigate this issue. Patch name: 87e375d286f8bb9069574f07aac0b5e3fdca67bf. You should upgrade the affected component. The researcher claims to have submitted a GHSA on the repository of the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151558",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:35.790Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-151558",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_af7090c6ca362977df2b8ada",
-      "title": "A vulnerability was detected in AllskyTeam Allsky up to 2026.10.01_01.",
-      "summary": "A vulnerability was detected in AllskyTeam Allsky up to 2026.10.01_01. Affected by this issue is the function DisplayAllskyConfig of the file html/includes/allskySettings.php of the component WebUI. The manipulation results in os command injection. The attack may be performed from remote. The exploit is now public and may be used. Upgrading to version 2026.10.01_02 can resolve this issue. The patch is identified as 87e375d286f8bb9069574f07aac0b5e3fdca67bf. It is advisable to upgrade the affected component. The researcher claims to have submitted a GHSA on the repository of the project.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151557",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:35.527Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-151557",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3e60b05ba94756625584c296",
-      "title": "A security flaw has been discovered in FlowiseAI Flowise up to 3.1.4.",
-      "summary": "A security flaw has been discovered in FlowiseAI Flowise up to 3.1.4. This impacts the function OrganizationService.updateOrganization of the file packages/server/src/enterprise/services/organization.service.ts of the component Enterprise Organization API. Performing a manipulation results in missing authorization. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151542",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:35.260Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151542",
-      "cwes": [
-        "CWE-862",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_72cef718d70ae90ef1c5eba7",
-      "title": "A vulnerability was identified in D-Link R15 1.22.01.",
-      "summary": "A vulnerability was identified in D-Link R15 1.22.01. This affects an unknown function of the file /bin/httpd of the component Hnap API Login. Such manipulation leads to null pointer dereference. The attack may be launched remotely. The exploit is publicly available and might be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151540",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:34.960Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-151540",
-      "cwes": [
-        "CWE-404",
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cc6f782bee72715ad4f20b79",
-      "title": "A vulnerability was determined in CodeIgniter up to 4.7.6.",
-      "summary": "A vulnerability was determined in CodeIgniter up to 4.7.6. The impacted element is the function form_open of the file system/Helpers/form_helper.php of the component Form Helpers. This manipulation of the argument action causes cross site scripting. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 4.7.7 is sufficient to resolve this issue. Patch name: 8e656ef400a740dc4e5836912f152721c3eedfce. The affected component should be upgraded.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151539",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:34.620Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151539",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_dc549b4ba5bea6ab30d02f54",
-      "title": "A vulnerability was found in CodeIgniter up to 4.7.6.",
-      "summary": "A vulnerability was found in CodeIgniter up to 4.7.6. The affected element is the function img/script_tag of the file system/Helpers/html_helper.php of the component HTML Helper. The manipulation of the argument src results in HTML injection. The attack can be launched remotely. The exploit has been made public and could be used. Upgrading to version 4.7.7 is sufficient to fix this issue. The patch is identified as d4ff236caf8120cb6c8b9a330de9e03848027e88. You should upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151538",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:34.323Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151538",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7013ed6db174af271be41754",
-      "title": "A vulnerability has been found in vraj404 Criminal-Management-System up to 2808d057e7ddc5295519a487365b0cacfd0ba8c4.",
-      "summary": "A vulnerability has been found in vraj404 Criminal-Management-System up to 2808d057e7ddc5295519a487365b0cacfd0ba8c4. Impacted is an unknown function of the file home.php. The manipulation leads to cross site scripting. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151537",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:34.063Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151537",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_47bcbe0ad5b9938f5857d6c0",
-      "title": "A flaw has been found in vraj404 Criminal-Management-System up to 2808d057e7ddc5295519a487365b0cacfd0ba8c4.",
-      "summary": "A flaw has been found in vraj404 Criminal-Management-System up to 2808d057e7ddc5295519a487365b0cacfd0ba8c4. This issue affects some unknown processing. Executing a manipulation can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been published and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151536",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:33.807Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-151536",
-      "cwes": [
-        "CWE-287",
-        "CWE-306"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e405287b95270e1b9bc34452",
-      "title": "A vulnerability was identified in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635.",
-      "summary": "A vulnerability was identified in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635. Impacted is an unknown function of the file admin/g.php. Such manipulation of the argument Amount leads to cross site scripting. The attack may be performed from remote. The exploit is publicly available and might be used. This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. The project was informed of the problem early through an issue report but has not responded yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151473",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:33.547Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151473",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_048f1141f37ec37c33b645c2",
-      "title": "A vulnerability was determined in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635.",
-      "summary": "A vulnerability was determined in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635. This issue affects some unknown processing of the file artical.php. This manipulation of the argument title/description causes cross site scripting. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151472",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:33.283Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151472",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8e374f6bafe6b0681a70ea23",
-      "title": "A vulnerability was found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635.",
-      "summary": "A vulnerability was found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635. This vulnerability affects unknown code of the file admin/contact_view.php of the component Contact Form. The manipulation results in cross site scripting. The attack can be executed remotely. The exploit has been made public and could be used. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The project was informed of the problem early through an issue report but has not responded yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151471",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:33.023Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-151471",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_088f31259cbb7a6536fb2d43",
-      "title": "The Appointment Hour Booking – Booking Calendar plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.6.16 This is due to the plugin not properly…",
-      "summary": "The Appointment Hour Booking – Booking Calendar plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.6.16 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with subscriber-level access and above, to toggle the site-wide AI reply feature on or off for the entire installation, and when enabled, unlock transmission of booking message content including customer PII to the external service text.pollinations.ai. Exploitation requires that an administrator…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150450",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:32.473Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-150450",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2fef198c77b145b2f1a48253",
-      "title": "The Location Weather plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.1.3 This is due to the save_block_content_css() REST handler, registered on the…",
-      "summary": "The Location Weather plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.1.3 This is due to the save_block_content_css() REST handler, registered on the spl-weather/v2/weather-save-block-css route, gating access only with a current_user_can('edit_posts') permission callback and then, in its empty-block_css (delete) branch, omitting both the is_numeric() validation and the current_user_can('edit_post', $post_id) ownership check that the save branch enforces. This makes it possible for authenticated attackers, with contributor-level access and above,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150449",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:32.297Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.1,
-      "cve": "CVE-2026-150449",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2cd92cf4124fc43875de101b",
-      "title": "The Appointment Hour Booking – Booking Calendar plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.6.16 This is due to the plugin not properly…",
-      "summary": "The Appointment Hour Booking – Booking Calendar plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.6.16 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with subscriber-level access and above, to send arbitrary emails from the site's configured From address to any recipient, write arbitrary text into booking records, and toggle the site-wide cpappb_ai_reply_enabled option. Exploitation requires that an administrator has first added the attacker's…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150448",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:32.113Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-150448",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_6a5b147b689f4af10d96135c",
-      "title": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 4.14 This is due to the…",
-      "summary": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 4.14 This is due to the `process_remove_file()` function in the `Contacts_Page` class verifying only the generic `edit_contacts` capability while resolving the target contact directly from `$_REQUEST['contact']` via `get_contactdata()`, without a per-contact `current_user_can('edit_contact', $contact)` ownership check before passing the resolved file path to `wp_delete_file()`. This makes it possible for authenticated attackers with…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149888",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:31.927Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-149888",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7ff00cd15c3589af136f5a2b",
-      "title": "The Post Export Import with Media plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_title / title (attachment title stored by the Author)' parameter in all versions up…",
-      "summary": "The Post Export Import with Media plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_title / title (attachment title stored by the Author)' parameter in all versions up to, and including, 1.20.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. On the peiwm_get_media_library path, the wptexturize double-quote encoding can be bypassed by wrapping the payload in a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149807",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:31.743Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-149807",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7772b4b5116c7310bcdb02d2",
-      "title": "The WP Travel Engine – Elementor Widgets | Create Travel Booking Website Using WordPress and Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
-      "summary": "The WP Travel Engine – Elementor Widgets | Create Travel Booking Website Using WordPress and Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'actions[save1][data][elements][...][settings][custom_trip_tabs]' parameter in all versions up to, and including, 1.5.6 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Elementor's wp_kses_post_deep() filter, applied…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149760",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:31.563Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-149760",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ac6ef976023700a8399c414e",
-      "title": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, through a calculation marked authorize?",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, through a calculation marked authorize? true, values that read or field policies hide from them. A calculation with authorize? true loads the relationships it depends on with authorization. Ash.Actions.Read.Calculations skipped that authorization when the destination resource had no authorizer and no nested relationship load reached one. Everything else loaded on such a relationship was then read unauthorized: aggregates over protected resources, the resource's own authorize? true calculations, the relationships…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149755",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:31.263Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-149755",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4eb1112e7b00cf6b0dbfd02e",
-      "title": "The Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS) plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 2.9.1 via the…",
-      "summary": "The Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS) plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 2.9.1 via the 'href attribute of in post_content' parameter parameter. This makes it possible for authenticated attackers, with editor-level access and above, to read the contents of arbitrary files on the server, which can contain sensitive information. The Remove Unused CSS feature must be enabled (easyopt_unused_css option set), and the attacker must trigger the target page as an anonymous visitor to…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149745",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:31.073Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.4,
-      "cve": "CVE-2026-149745",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4eefb1d47da4b5d21eaaf234",
-      "title": "The Post Type Transfer plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 1.7 via deserialization of untrusted input .",
-      "summary": "The Post Type Transfer plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 1.7 via deserialization of untrusted input . This makes it possible for authenticated attackers, with contributor-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149698",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:30.900Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-149698",
-      "cwes": [
-        "CWE-502"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e56d0ecd11cbc99868f0298d",
-      "title": "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
-      "summary": "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'actions[save_builder].data.elements[].settings.ma_el_adv_image_link.custom_attributes' parameter in all versions up to, and including, 3.2.8 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149591",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:30.730Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-149591",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_24e8132ecb21d1c9070083df",
-      "title": "The PixelYourSite – Your smart PIXEL (TAG) & API Manager plugin for WordPress is vulnerable to unauthorized modification of data due to a missing authorization check on the `pys-profile/v1/import`…",
-      "summary": "The PixelYourSite – Your smart PIXEL (TAG) & API Manager plugin for WordPress is vulnerable to unauthorized modification of data due to a missing authorization check on the `pys-profile/v1/import` REST route in all versions up to, and including, 11.4.8. The `automatic_events` loop in `computeCoreChanges()` copies all attacker-supplied keys — including the sensitive `admin_permissions` option — into the pending change set without calling `SiteProfileConfig::isExcludedKey()`, unlike the parallel `values` path which correctly filters excluded keys; `writeModuleValues()` then persists the value…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149587",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:30.557Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-149587",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_94dae752ba4d5e8b3967850e",
-      "title": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Authentication Bypass leading to Administrator Account Takeover in all versions up to, and…",
-      "summary": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Authentication Bypass leading to Administrator Account Takeover in all versions up to, and including, 4.14 The vulnerability exists because the `/gh/v4/contacts/{ID}/meta` REST endpoint accepts arbitrary meta keys — including `user_id` — without an allow-list or deny-list, `Contact::handle_special_meta_keys()` does not reserve `user_id` as a protected column name, and the `Base_Object_With_Meta::__get()` fallback causes a `contactmeta` row named `user_id` to override the data-column value when…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149586",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:30.383Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-149586",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cd7627fad27de007eda7e21f",
-      "title": "The Classified Listing – AI-Powered Business Directory & Classified Ads plugin for WordPress is vulnerable to unauthorized file deletion via the `listingId` and `attach_id` parameters in the…",
-      "summary": "The Classified Listing – AI-Powered Business Directory & Classified Ads plugin for WordPress is vulnerable to unauthorized file deletion via the `listingId` and `attach_id` parameters in the `file_delete()` function in all versions up to, and including, 6.3.1 This is due to a missing logged-in user gate equivalent to the `is_user_logged_in()` check present in the older `AjaxGallery::gallery_delete()`, combined with a logic flaw in `Functions::current_user_can()` that evaluates `get_current_user_id() === get_author_id()` as `0 === 0` and therefore returns true for any anonymous request against…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149550",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:30.200Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-149550",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0ba1985351ee4c82acbe8e50",
-      "title": "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits plugin for WordPress is vulnerable to Arbitrary File Upload in all…",
-      "summary": "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.8 via the real_mimes function. This is due to insufficient file type validation due to the real_mimes() filter callback unconditionally overriding extension and MIME type checks for any filename containing the substring 'main', registered globally rather than scoped to the plugin's own import action, without ever setting proper_filename to enforce a safe stored…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149544",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:30.010Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-149544",
-      "cwes": [
-        "CWE-434"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e49d58202f272e5f204aff2a",
-      "title": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, create, update and destroy records that a forbid_if or authorize_unless filter check on a calculation forbids.",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, create, update and destroy records that a forbid_if or authorize_unless filter check on a calculation forbids. Ash decides some filter checks by querying the records rather than in the action's own query. Ash.Policy.FilterCheck reads the records again for a check left to the records (under access_type :runtime, or when auto_filter/3 returns :unknown), and Ash.Can queries a created record when a create's filter check refers to a relationship. Neither query gave the calculations in the filter the actor or the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149518",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:29.677Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
-      "cve": "CVE-2026-149518",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a93646a85c50e87ddfac5263",
-      "title": "Incorrect Authorization vulnerability in ash-project ash_graphql allows an authenticated GraphQL client to read fields that the application's field policies deny them, through custom queries and…",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash_graphql allows an authenticated GraphQL client to read fields that the application's field policies deny them, through custom queries and mutations that use AshGraphql.load_fields/4. load_fields/4 is the documented helper for loading the fields a GraphQL selection requests on records a custom resolver already has. It determines the actor, tenant and authorize? setting from the resolution or its options, but passed them only to the nested relationship loads it builds. The Ash.load/3 call that loads the requested fields received none of…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149191",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:29.457Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6,
-      "cve": "CVE-2026-149191",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d699bf1402a48b50644fba0e",
-      "title": "The Smart Slider 3 plugin for WordPress is vulnerable to Reflected DOM-Based Cross-Site Scripting via the 'customize_changeset_uuid' parameter in all versions up to, and including, 3.5.1.42 due to…",
-      "summary": "The Smart Slider 3 plugin for WordPress is vulnerable to Reflected DOM-Based Cross-Site Scripting via the 'customize_changeset_uuid' parameter in all versions up to, and including, 3.5.1.42 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that execute if they can successfully trick a user into performing an action such as clicking on a link. Exploitation requires that at least one public-facing page on the target site contains a Smart Slider 3 Gutenberg block, as the vulnerable iframe…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147764",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:29.227Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.1,
-      "cve": "CVE-2026-147764",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c9c32dc7a58d4a11e1256035",
-      "title": "The Extensions for Leaflet Map plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'file' parameter in all versions up to, and including, 6.3.2 due to insufficient input…",
-      "summary": "The Extensions for Leaflet Map plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'file' parameter in all versions up to, and including, 6.3.2 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The plugin server-side fetches the attacker-supplied URL via simplexml_load_file(), extracts the unsanitized name element, and emits it into an inline script block via…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147573",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:29.013Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-147573",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_361f7e54a29108bcd9375764",
-      "title": "Incorrect Authorization vulnerability in phoenixframework phoenix_live_view allows a user who holds a token pair for a LiveView to mount it without the on_mount hooks of its live_session via a…",
-      "summary": "Incorrect Authorization vulnerability in phoenixframework phoenix_live_view allows a user who holds a token pair for a LiveView to mount it without the on_mount hooks of its live_session via a phx_join message that swaps the session and static tokens. Phoenix.LiveView.Static signs both tokens with the same key and salt, so either one verifies in the place of the other. Phoenix.LiveView.Session.verify_session/4 in lib/phoenix_live_view/session.ex decides from the session token alone whether the join must resolve a route. A static token holds neither :route_required? nor :live_session_name, so…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147458",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:28.740Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6,
-      "cve": "CVE-2026-147458",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c00a33598790affdf6236a86",
-      "title": "Incorrect Authorization vulnerability in ash-project ash allows an actor to run the around_transaction hooks of a read action that the policies forbid them to run.",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash allows an actor to run the around_transaction hooks of a read action that the policies forbid them to run. Ash.Actions.Read.run/3 (lib/ash/actions/read/read.ex) wraps the whole read in the around_transaction hooks of the query and authorizes the read inside them. For a query that was built for the action with Ash.Query.for_read/4, which runs the preparations of the action, a hook that a preparation adds therefore ran before the policies were checked, also for a read that they forbid outright. The read still returned the forbidden error…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146940",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:28.493Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-146940",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_810c068d64ab0f2c4f35e794",
-      "title": "Incorrect Authorization vulnerability in ash-project ash allows an actor to update or destroy records that a runtime policy check should forbid.",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash allows an actor to update or destroy records that a runtime policy check should forbid. To authorize an update or destroy, Ash.Can (lib/ash/can.ex) reads the record again and runs each policy check that implements check/4 against it. The fix for CVE-2026-135701 made that read select attributes, but only those that are selected by default. With a data layer that honours the select, such as AshPostgres, an attribute with select_by_default? false reached the check as nil, which the check cannot tell apart from a stored nil. A check that…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146747",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:28.207Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-146747",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c380168c9699fb95a3c09463",
-      "title": "The KiviCare – Clinic & Patient Management System (EHR) plugin for WordPress is vulnerable to generic SQL Injection via the 'appointmentStartDate' parameter in all versions up to, and including,…",
-      "summary": "The KiviCare – Clinic & Patient Management System (EHR) plugin for WordPress is vulnerable to generic SQL Injection via the 'appointmentStartDate' parameter in all versions up to, and including, 4.5.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. On a default WordPress installation without the KiviCare General settings page having been…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146736",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:27.990Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-146736",
-      "cwes": [
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d5d8584429c9e35f3df8a040",
-      "title": "The WP All Export – User Export Add-On plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.0.4 via the 'user meta (nickname / description / first_name…",
-      "summary": "The WP All Export – User Export Add-On plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.0.4 via the 'user meta (nickname / description / first_name / last_name / display_name / user_url)' parameter parameter. This is due to missing sanitization, escaping, or binding of SQL-fetched user meta values before interpolation into eval()'d PHP via str_replace in prepare_data(). This makes it possible for authenticated attackers, with subscriber-level access and above, to execute code on the server. This is exploitable when an administrator has…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146632",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:27.810Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-146632",
-      "cwes": [
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ee11c8b8f5a4af00683137fd",
-      "title": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read records that the read policies hide from them in their tenant, or hid at the point in time they read.",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read records that the read policies hide from them in their tenant, or hid at the point in time they read. When a policy with access_type :runtime has filter checks that the query cannot decide, Ash.Policy.FilterCheck.check/4 (lib/ash/policy/filter_check.ex) reads the records again with the filter of the check. That read was given neither the tenant nor the as_of of the action. On a multitenant resource with global? true, a check that looks at related records matched the rows of every tenant, so a row written in one…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146411",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:27.530Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-146411",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_afa06e05c250086cb5a214dd",
-      "title": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
-      "summary": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content' parameter in all versions up to, and including, 7.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is only exploitable when the Guest Event Submissions setting is enabled, as it allows unauthenticated visitors to submit events using a publicly readable nonce issued by…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145346",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:26.940Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.4,
-      "cve": "CVE-2026-145346",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fc5fbc544220d3888b1783c7",
-      "title": "The Realtyna Organic IDX plugin + WPL Real Estate plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via the 'wpllang' parameter in all versions up to, and including, 5.6.0 due to…",
-      "summary": "The Realtyna Organic IDX plugin + WPL Real Estate plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via the 'wpllang' parameter in all versions up to, and including, 5.6.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that execute if they can successfully trick a user into performing an action such as clicking on a link.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145150",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:26.767Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.1,
-      "cve": "CVE-2026-145150",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_dc0af1a5e2d354f72a5f75d9",
-      "title": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an attacker in possession of a two-component principal whose first component is a left substring of \"kiprop\" can authenticate to…",
-      "summary": "In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an attacker in possession of a two-component principal whose first component is a left substring of \"kiprop\" can authenticate to kadmind's iprop service as any client principal and obtain access to Kerberos database contents, including key data encrypted in the database master key.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144716",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:26.593Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-144716",
-      "cwes": [
-        "CWE-289"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1375d639e087899a03cebe6c",
-      "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a single request, due to quadratic memory consumption in the process of looking for…",
-      "summary": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a single request, due to quadratic memory consumption in the process of looking for an alternate cross-realm TGS principal.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144714",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:26.423Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-144714",
-      "cwes": [
-        "CWE-789"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e6305daa960f581aac494f6d",
-      "title": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an attacker with control of a Kerberos realm connected to the local realm can issue tickets whose clients improperly match rule-based…",
-      "summary": "In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an attacker with control of a Kerberos realm connected to the local realm can issue tickets whose clients improperly match rule-based auth_to_local configuration directives intended to match principals in other realms.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144713",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:26.257Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-144713",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_003dc55e5be3a14cce3cc6f0",
-      "title": "The WowAddons – Product Addons and Product Options With Custom Fields plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'prad_selection' parameter in all versions up to, and…",
-      "summary": "The WowAddons – Product Addons and Product Options With Custom Fields plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'prad_selection' parameter in all versions up to, and including, 1.9.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144258",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:26.070Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.2,
-      "cve": "CVE-2026-144258",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a95551c98f5aba3f82a33b04",
-      "title": "Insufficient Logging vulnerability in team-alembic ash_authentication allows an unauthenticated attacker to keep authentication events, including failed sign-ins, out of the audit log.",
-      "summary": "Insufficient Logging vulnerability in team-alembic ash_authentication allows an unauthenticated attacker to keep authentication events, including failed sign-ins, out of the audit log. With write batching enabled, which is the default, AshAuthentication.AuditLogResource.Batcher wrote all queued audit events with one bulk create and cleared the queue whatever the result. An event the data layer refuses, such as a value containing a NUL byte on PostgreSQL, failed the whole insert, so every other event queued with it was lost. One such request per batch window erases the audit trail for that…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143876",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:25.910Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-143876",
-      "cwes": [
-        "CWE-778"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4a38b660cd9424fd40d10ebc",
-      "title": "The Kargo Takip, Kargo SMS, İlçe Mahalle Sözleşme by Hezarfen plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_first_name (also last_name, company, address_1,…",
-      "summary": "The Kargo Takip, Kargo SMS, İlçe Mahalle Sözleşme by Hezarfen plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_first_name (also last_name, company, address_1, address_2, city)' parameter in all versions up to, and including, 2.15.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This vulnerability is only exploitable when the plugin's Distance Sales Contract feature is enabled, as the billing…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142483",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:25.723Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.4,
-      "cve": "CVE-2026-142483",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_99cbf6245a74cb08dba6091f",
-      "title": "The Extensions for Leaflet Map plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'groups' parameter in all versions up to, and including, 6.3.2 due to insufficient input…",
-      "summary": "The Extensions for Leaflet Map plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'groups' parameter in all versions up to, and including, 6.3.2 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The bypass is possible because esc_html() does not double-encode pre-existing HTML entities, and the plugin's own leafext_unescapeHTML() function subsequently decodes those…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142130",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:25.533Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-142130",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_eaed71f7dec6afe3058b647e",
-      "title": "The Advanced Product Fields (Product Addons) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wapf[field_] (email-type field)' parameter in all versions up…",
-      "summary": "The Advanced Product Fields (Product Addons) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wapf[field_] (email-type field)' parameter in all versions up to, and including, 1.7.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The percent-encoded payload bypasses wp_kses_post() at render time because WooCommerce calls rawurldecode() on stored order item meta before sanitization,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141368",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:25.180Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.2,
-      "cve": "CVE-2026-141368",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_812120800787bd4a9ecb356d",
-      "title": "Missing Authorization vulnerability in ash-project ash allows an actor to read, create, update and destroy records that the policies of a resource do not allow them to.",
-      "summary": "Missing Authorization vulnerability in ash-project ash allows an actor to read, create, update and destroy records that the policies of a resource do not allow them to. Ash.Actions.Helpers.set_opts/3 (lib/ash/actions/helpers.ex) takes the default of the authorize? option from the authorize setting of the domain with Keyword.put_new/3, which keeps an option that is present with the value nil. An action that is called with authorize?: nil therefore runs without authorization in a domain with authorize :by_default, and in a domain with authorize :when_requested when the call has an actor. The…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141257",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:24.877Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
-      "cve": "CVE-2026-141257",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_05a85b8b308d779f7744b435",
-      "title": "Incorrect Authorization vulnerability in ash-project ash allows an actor to update, and with return_records?: true to read, records that the read policies hide from them.",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash allows an actor to update, and with return_records?: true to read, records that the read policies hide from them. A target of Ash.update_many/4 can be given as a record or by its primary key. A target given by its primary key is a record the caller has not read. On the atomic path, Ash.Actions.Update.UpdateMany (lib/ash/actions/update/update_many.ex) built the filter that the data layer matches such a target with from the update policies alone. The read policies were not applied, so a record that the actor may update but not read was…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140442",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:23.877Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-140442",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1492ea73c99f10afecb3ecc1",
-      "title": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
-      "summary": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Sensitive Information Exposure in versions up to, and including, 7.8 via the 'user_name' parameter of the public guest-booking submission. This is due to the plugin running two independent placeholder engines back-to-back in EM_Booking::output(): the first engine substitutes the attacker-controlled booker name (#_BOOKINGNAME → EM_Person::get_name(), filtered only by wp_kses() / wp_kses_data(), neither of which strips the template metacharacters '#', '_', '{' and '}'), and the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139940",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:23.670Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-139940",
-      "cwes": [
-        "CWE-74"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_39d3b1991d1151852d8d27da",
-      "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.",
-      "summary": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137717",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:23.500Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-137717",
-      "cwes": [
-        "CWE-674"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3f817bc422723571010ec889",
-      "title": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.6.4.2.",
-      "summary": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.6.4.2. This is due to the theme not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with subscriber-level access and above, to invoke an admin-only Slider Revolution import routine, writing zip files to wp-content/uploads/installer_temp/ and creating Slider Revolution slider records with associated media without authorization.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137354",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:23.313Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-137354",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f8911af4b503f881082a3c57",
-      "title": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.6.4.2 This is due to the theme not…",
-      "summary": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.6.4.2 This is due to the theme not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with subscriber-level access and above, to overwrite the site's global sidebars_widgets option and all widget_* options with hardcoded demo widget fixtures, permanently destroying the administrator's custom widget layout.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137353",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:23.130Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-137353",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0ade8be7be2acd973775dc57",
-      "title": "Incorrect Authorization vulnerability in ash-project ash allows an actor to destroy records that their read policy hides, and to load related records through join records that their read policy hides.",
-      "summary": "Incorrect Authorization vulnerability in ash-project ash allows an actor to destroy records that their read policy hides, and to load related records through join records that their read policy hides. A read policy that can only be decided against the records, such as one under access_type :runtime, is attached by Ash.Can to the query as a hook that runs when the records are read through Ash. An atomic Ash.bulk_destroy/4, the default strategy and the one a code interface destroy given a primary key uses, hands the query to the data layer as a DELETE in Ash.Actions.Destroy.Bulk, so the hook…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137158",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:22.753Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
-      "cve": "CVE-2026-137158",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_876a83ffc2b705174bfd7708",
-      "title": "Missing Authorization vulnerability in ash-project ash allows an actor to update records that the update policies of a resource forbid them to update.",
-      "summary": "Missing Authorization vulnerability in ash-project ash allows an actor to update records that the update policies of a resource forbid them to update. Ash.update_many/4 did not take the authorize? option from the domain as the other actions do. Ash.Actions.Update.UpdateMany.run/5 (lib/ash/actions/update/update_many.ex) authorized its atomic path only when the caller passed authorize?: true. When the option was left out, a domain with authorize :by_default, authorize :always, or authorize :when_requested and an actor still wrote every target of the atomic path without the update policies.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137156",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:22.490Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-137156",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ed3811f1cc481b91525a17bb",
-      "title": "Missing Authorization vulnerability in ash-project ash allows an actor to update or destroy, and with return_records?: true to read, records that the policies of a resource do not allow them to.",
-      "summary": "Missing Authorization vulnerability in ash-project ash allows an actor to update or destroy, and with return_records?: true to read, records that the policies of a resource do not allow them to. When Ash.bulk_update/4 or Ash.bulk_destroy/4 is given a query that was already built with Ash.Query.for_read/4, Ash.Actions.Update.Bulk.run/6 and Ash.Actions.Destroy.Bulk.run/6 do not resolve the authorize? option: they take it neither from the domain nor from the query. When the call leaves the option out, the stream strategy reads the query without the read policies in a domain with authorize…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137151",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:22.160Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
-      "cve": "CVE-2026-137151",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_34573e800f96972821c1bc4c",
-      "title": "The Advanced Custom Fields: Extended plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'description' parameter in all versions up to, and including, 0.9.2.8 due to…",
-      "summary": "The Advanced Custom Fields: Extended plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'description' parameter in all versions up to, and including, 0.9.2.8 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the target site to have ACFE Developer Mode enabled and an administrator with that mode active to visit the attacker's user profile…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136216",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:21.970Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-136216",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_572ab6a3dfa4dea6a8e98c91",
-      "title": "Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberauth_apple allows an attacker with any Apple account to sign in under another user's email address via a forged…",
-      "summary": "Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberauth_apple allows an attacker with any Apple account to sign in under another user's email address via a forged user callback parameter. handle_callback!/1 in lib/ueberauth/strategy/apple.ex merges the user JSON parameter, which the browser sends unsigned, with the claims of the verified id_token. When the id_token has no email claim, the strategy keeps the email from the user parameter and returns it as auth.info.email, next to the attacker's own uid. The attacker gets such a token by signing in without…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135702",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:21.510Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-135702",
-      "cwes": [
-        "CWE-348"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c9191e48889dc7de0832a082",
-      "title": "Authorization Bypass Through User-Controlled Key vulnerability in ash-project ash_admin allows an AshAdmin user to read, update and delete rows of database tables that no resource exposes.",
-      "summary": "Authorization Bypass Through User-Controlled Key vulnerability in ash-project ash_admin allows an AshAdmin user to read, update and delete rows of database tables that no resource exposes. For resources stored in several tables, AshAdmin takes the selected table from the table URL parameter and sets it as the data layer's table on the page's read query and on the create, update and destroy changesets its forms submit. AshAdmin.PageLive accepted any value instead of only the resource's declared polymorphic_tables, so on a data layer that honours the table context, such as ash_postgres, a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133564",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:20.757Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.6,
-      "cve": "CVE-2026-133564",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7ffae17c5bf73e2088a0ff8a",
-      "title": "The Extra Product Options for WooCommerce plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'epofw_field_*[value]' parameter in all versions up to, and including,…",
-      "summary": "The Extra Product Options for WooCommerce plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'epofw_field_*[value]' parameter in all versions up to, and including, 4.4.9.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The attacker can deliver the payload to arbitrary visitors without any interaction beyond sharing a crafted cart URL, because WooCommerce's Cart-Token mechanism (?session=) allows…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133412",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:20.567Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.4,
-      "cve": "CVE-2026-133412",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_bd8175b208f52a89e505ed44",
-      "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS authenticator checksum validation if the request cannot be decoded by the KDC's simple ASN.1 DER decoder.",
-      "summary": "In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS authenticator checksum validation if the request cannot be decoded by the KDC's simple ASN.1 DER decoder. Using this flaw, an attacker who records a TGS request can cause the KDC to issue tickets with parameters of the attacker's choosing for the next few minutes. The attacker will not obtain the issued tickets' session keys, and thus cannot authenticate to application servers using them. An attacker could use this vulnerability to falsify messages in the KDC log. An attacker with privileges under the traditional S4U2Proxy…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131918",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:19.707Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-131918",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8fb55c4a13e998196cf82184",
-      "title": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong denial of service attack against kadmind via the password-change service.",
-      "summary": "MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong denial of service attack against kadmind via the password-change service.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131917",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:19.547Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-131917",
-      "cwes": [
-        "CWE-405"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7ebea1329683e125a66f8378",
-      "title": "Improper Neutralization of Directives in Dynamically Evaluated Code (Eval Injection) vulnerability in ktn_code in inaka katana_code allows an attacker who controls text passed to ktn_code:consult/1…",
-      "summary": "Improper Neutralization of Directives in Dynamically Evaluated Code (Eval Injection) vulnerability in ktn_code in inaka katana_code allows an attacker who controls text passed to ktn_code:consult/1 to run arbitrary code as the user of the calling application. ktn_code:consult/1 in src/ktn_code.erl is documented as \"Like file:consult/1 but for strings and binaries\". It parses every dot-terminated form as Erlang expressions and evaluates them with erl_eval:exprs/2, so a call such as os:cmd/1 in the input runs. elvis_core passes each analysed rebar.config to this function in…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131910",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:19.260Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-131910",
-      "cwes": [
-        "CWE-95"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c1eff2ed756fb64710f42835",
-      "title": "In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return…",
-      "summary": "In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text. libgssrpc did not use the verified service type included in the RPC request to determine how to unwrap arguments and wrap return values, and instead used the unverified service type included during authentication.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118380",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:17.280Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.7,
-      "cve": "CVE-2026-118380",
-      "cwes": [
-        "CWE-348"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d28201848c3f0ab89133cd34",
-      "title": "The Advanced Custom Fields: Extended plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 0.9.2.8 via the `acf[][]` parameter of the `acfe_form` shortcode's…",
-      "summary": "The Advanced Custom Fields: Extended plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 0.9.2.8 via the `acf[][]` parameter of the `acfe_form` shortcode's User action. The vulnerability exists because `acfe_get_value_from_acf_values_by_key()` in `includes/acfe-helper-functions.php` walks the entire submitted `acf[]` array recursively and returns the last element whose key matches the target field key regardless of nesting depth, while ACF's select field validator only inspects the top-level `acf[field_role]` submission against the configured choice…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116549",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:17.067Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-116549",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3eafb73e3819cc75b1ba0b6b",
-      "title": "MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.",
-      "summary": "MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111423",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:16.483Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-111423",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a76b8bb9b04955e4a3ce914d",
-      "title": "In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.",
-      "summary": "In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107884",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:16.313Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.1,
-      "cve": "CVE-2026-107884",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_40f7de8a8f431cf15d4b2a22",
-      "title": "In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.",
-      "summary": "In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107364",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:16.147Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.8,
-      "cve": "CVE-2026-107364",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d6a52d2acecd9ffcb3cad724",
-      "title": "In MIT krb5 (aka Kerberos 5) before 1.22.1, GSS MIC verification is mishandled.",
-      "summary": "In MIT krb5 (aka Kerberos 5) before 1.22.1, GSS MIC verification is mishandled.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-57736",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T06:20:14.560Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2025-57736",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a9088a1bc61390780ae3728e",
-      "title": "A vulnerability has been found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635.",
-      "summary": "A vulnerability has been found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635. This affects an unknown part of the file admin/passwordchange.php. The manipulation of the argument new_password leads to sql injection. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not responded…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151470",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-15T03:17:53.447Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-151470",
-      "cwes": [
-        "CWE-74",
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -25676,6 +25660,6 @@
         "items": 10
       }
     },
-    "durationMs": 11343
+    "durationMs": 12404
   }
 }
