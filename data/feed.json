@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:27:55.052Z",
+  "generatedAt": "2026-12-20T01:22:01.308Z",
   "itemCount": 1000,
   "items": [
     {
@@ -25629,7 +25629,7 @@
     "sources": {
       "cisa-kev": {
         "ok": true,
-        "items": 238
+        "items": 234
       },
       "nvd-recent": {
         "ok": true,
@@ -25660,6 +25660,6 @@
         "items": 10
       }
     },
-    "durationMs": 10469
+    "durationMs": 10617
   }
 }
