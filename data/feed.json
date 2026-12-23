@@ -1,8 +1,118 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:41:56.092Z",
+  "generatedAt": "2026-12-23T09:12:18.880Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_e2a49b661a3245825010e213",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sources": [
+        "bleepingcomputer"
+      ],
+      "kind": "news",
+      "published": "2026-12-23T08:30:49.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_05a5dbcb482878e1191891c1",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "summary": "Wireshark has a new feature: process metadata capture.",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "source": "sans-isc",
+      "sourceName": "SANS Internet Storm Center",
+      "sources": [
+        "sans-isc"
+      ],
+      "kind": "news",
+      "published": "2026-12-23T08:24:03.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2e3aea56236d00a31810db6e",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods…",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-23T08:21:46.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a88dbfdc3f4f0573579f5d0a",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing…",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-23T08:06:55.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6c03a8ce172b8985d048dd65",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "source": "securityweek",
+      "sourceName": "SecurityWeek",
+      "sources": [
+        "securityweek"
+      ],
+      "kind": "news",
+      "published": "2026-12-23T06:47:22.000Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": true,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_6be5c10976790a00341e7176",
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
@@ -2202,7 +2312,7 @@
     {
       "id": "sw_84afac40703a8ac7ca811b70",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and…",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep,…",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "source": "thehackernews",
       "sourceName": "The Hacker News",
@@ -3703,8 +3813,7 @@
       "sourceName": "CISA Known Exploited Vulnerabilities",
       "sources": [
         "cisa-kev",
-        "thehackernews",
-        "securityweek"
+        "thehackernews"
       ],
       "kind": "vulnerability",
       "published": "2026-12-22T00:00:00.000Z",
@@ -4349,28 +4458,6 @@
           "ecosystem": "go"
         }
       ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4e26662a943972a928dba11a",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed…",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "source": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sources": [
-        "bleepingcomputer"
-      ],
-      "kind": "news",
-      "published": "2026-12-21T15:01:11.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -6112,44 +6199,1862 @@
       "dueDate": null
     },
     {
-      "id": "sw_4aa033342affe59948988fd4",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests…",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
+      "id": "sw_24837c41bc57d9ef202f6a50",
+      "title": "A vulnerability was identified in sap200 rapydmnee up to 1dc3e881d195a0429e3f442d8de403146908a7cc.",
+      "summary": "A vulnerability was identified in sap200 rapydmnee up to 1dc3e881d195a0429e3f442d8de403146908a7cc. This affects the function RapydmneeWebhookModuleFrontController::postProcess of the file controllers/front/webhook.php of the component Webhook Handler. Such manipulation leads to insufficient verification of data authenticity. The attack can be executed remotely. The exploit is publicly available and might be used. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The project was informed of the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155292",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
-        "thehackernews"
+        "nvd-recent"
       ],
-      "kind": "news",
-      "published": "2026-12-18T11:13:35.000Z",
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:59.693Z",
       "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-155292",
+      "cwes": [
+        "CWE-345"
+      ],
       "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
     },
     {
-      "id": "sw_1240b37251c8f048437aa365",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog,…",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
+      "id": "sw_2009e23e06907d699805e7d0",
+      "title": "A vulnerability was determined in zekrisaif sz_payment up to a05045adb24caa528d21aeed96ea3525634309b3.",
+      "summary": "A vulnerability was determined in zekrisaif sz_payment up to a05045adb24caa528d21aeed96ea3525634309b3. Affected by this issue is the function postProcess of the file controllers/front/validation.php of the component Payment Validation Front Controller. This manipulation causes insufficient verification of data authenticity. Remote exploitation of the attack is possible. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155291",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
-        "thehackernews"
+        "nvd-recent"
       ],
-      "kind": "news",
-      "published": "2026-12-18T08:56:08.000Z",
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:59.433Z",
       "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-155291",
+      "cwes": [
+        "CWE-345"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2c39c8d979572a354734720b",
+      "title": "A vulnerability was found in brendanheywood moodle-local_cleanurls up to a19329bd7514e6716a9aa963ab5b00817dd34f99.",
+      "summary": "A vulnerability was found in brendanheywood moodle-local_cleanurls up to a19329bd7514e6716a9aa963ab5b00817dd34f99. Affected by this vulnerability is an unknown functionality of the file local/cleanurls/router.php. The manipulation of the argument q results in improper control of filename for include/require statement in php program. The attack may be launched remotely. The exploit has been made public and could be used. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The project…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155290",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:59.170Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-155290",
+      "cwes": [
+        "CWE-73",
+        "CWE-98"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c0ccf70227da79ad0b24a013",
+      "title": "A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62.",
+      "summary": "A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. Affected is an unknown function of the file admin.html of the component Administrative PHP Handler. The manipulation leads to missing authentication. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The project was informed of the problem…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155277",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:58.897Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-155277",
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d894a03c174bb729d559c2c6",
+      "title": "A flaw was found in the Red Hat eBPF Manager Operator (bpfman).",
+      "summary": "A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit or admin permissions inherits the ability to create BpfApplication custom resources. The operator acts on those resources using its own privileged service account: user-supplied eBPF bytecode can be loaded into the kernel of any node the user names, including control-plane nodes, via an arbitrary OCI image reference or a node filesystem path; cross-namespace Secret reads can be…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154903",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:58.683Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.9,
+      "cve": "CVE-2026-154903",
+      "cwes": [
+        "CWE-269"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_da23d26ae637ac9fba1e823b",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StaxWP BuddyPress Builder for Elementor – BuddyBuilder stax-buddy-builder allows Stored XSS.This…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StaxWP BuddyPress Builder for Elementor – BuddyBuilder stax-buddy-builder allows Stored XSS.This issue affects BuddyPress Builder for Elementor – BuddyBuilder: from n/a before 1.9.7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152475",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:58.303Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152475",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6baab29e0e110a00623238a5",
+      "title": "Missing Authorization vulnerability in BerqWP BerqWP searchpro allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects BerqWP: from n/a before 5.0.5.",
+      "summary": "Missing Authorization vulnerability in BerqWP BerqWP searchpro allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects BerqWP: from n/a before 5.0.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152467",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:58.113Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-152467",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c023b0ad77ca58ab99083b1a",
+      "title": "Missing Authorization vulnerability in Webful Creations RepairBuddy computer-repair-shop allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects RepairBuddy: from…",
+      "summary": "Missing Authorization vulnerability in Webful Creations RepairBuddy computer-repair-shop allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects RepairBuddy: from n/a before 4.1245.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152463",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:57.910Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-152463",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_476b6b83030f9d3506f7cb42",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFunnels Team WPFunnels wpfunnels allows Code Injection.This issue affects WPFunnels: from n/a before…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFunnels Team WPFunnels wpfunnels allows Code Injection.This issue affects WPFunnels: from n/a before 3.13.13.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152459",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:57.723Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152459",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dfb8d2e6de4c8e9bcc5cb703",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BerqWP BerqWP searchpro allows Stored XSS.This issue affects BerqWP: from n/a before 5.0.5.",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BerqWP BerqWP searchpro allows Stored XSS.This issue affects BerqWP: from n/a before 5.0.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152455",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:57.543Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152455",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cb403b086e62c4040a1b6c6b",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sheets sign-up-sheets allows Code Injection.This issue affects Sign-up Sheets:…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sheets sign-up-sheets allows Code Injection.This issue affects Sign-up Sheets: from n/a before 2.4.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152423",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:57.377Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152423",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_42876d322a246c979b17982b",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net Taxonomy Chain Menu taxonomy-chain-menu allows Stored XSS.This issue affects…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net Taxonomy Chain Menu taxonomy-chain-menu allows Stored XSS.This issue affects Taxonomy Chain Menu: from n/a before 2.1.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152419",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:57.193Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152419",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6dd2da0005c97d6e96f4f463",
+      "title": "Missing Authorization vulnerability in Andy Moyle Church Admin church-admin allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Church Admin: from n/a before…",
+      "summary": "Missing Authorization vulnerability in Andy Moyle Church Admin church-admin allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Church Admin: from n/a before 5.1.20.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152405",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:57.017Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.4,
+      "cve": "CVE-2026-152405",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d95f19de9e51a9e2573e6a6b",
+      "title": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, an authenticated tenant administrator could perform actions outside their…",
+      "summary": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, an authenticated tenant administrator could perform actions outside their authorized scope during tenant configuration, potentially affecting the configuration and data of other tenants.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148688",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:56.693Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.2,
+      "cve": "CVE-2026-148688",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e7f520b66e3ba004bc82c895",
+      "title": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an unauthenticated adversary may provide a…",
+      "summary": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an unauthenticated adversary may provide a malicious link or web page that, when opened by a logged-in administrator, could result in unintended actions being performed within the administrator's authenticated web session, potentially leading to a compromise of the confidentiality, integrity, and availability of the system.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144184",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:56.530Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-144184",
+      "cwes": [
+        "CWE-352"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_715a838dbf6a29d497cee40b",
+      "title": "In Progress Flowmon 12 versions prior to 12.5.12, a vulnerability exists whereby an authenticated low-privileged user may send a specially crafted request during the report generation process that…",
+      "summary": "In Progress Flowmon 12 versions prior to 12.5.12, a vulnerability exists whereby an authenticated low-privileged user may send a specially crafted request during the report generation process that could result in unintended actions being performed with elevated privileges, potentially leading to a compromise of the confidentiality, integrity, and availability of the system.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144183",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:56.373Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-144183",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5d00bee4ffad4cb46bac6539",
+      "title": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may send a…",
+      "summary": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may send a specially crafted request during the report export process that results in unintended file system operations on the server, potentially leading to a compromise of the confidentiality, integrity, and availability of the system.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142106",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:56.203Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-142106",
+      "cwes": [
+        "CWE-73",
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3d0d683a69f32c926799bbd1",
+      "title": "Stored cross-site scripting (XSS) in several modules of the administration panel of Daylight Studio FUEL CMS 1.4, such as Content, News, Activities and Posts.",
+      "summary": "Stored cross-site scripting (XSS) in several modules of the administration panel of Daylight Studio FUEL CMS 1.4, such as Content, News, Activities and Posts. An authenticated attacker could store malicious JavaScript code that would be executed in the browser of users who view the affected content.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135907",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:56.083Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-135907",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1f9e1cdd2a732c9ad07dfee7",
+      "title": "Reflected cross-site scripting (XSS) in Daylight Studio FUEL CMS 1.4, through the 'idioma' GET parameter of the '/GGestorIdiomas.php' file.",
+      "summary": "Reflected cross-site scripting (XSS) in Daylight Studio FUEL CMS 1.4, through the 'idioma' GET parameter of the '/GGestorIdiomas.php' file. User input is included without proper sanitization in an E_USER_ERROR PHP error message. An attacker could craft a malicious URL that, when visited by a victim, would execute arbitrary HTML and JavaScript code in the victim's browser within the context of the web application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135906",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:55.963Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.1,
+      "cve": "CVE-2026-135906",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_be85b773001799e5183a43c7",
+      "title": "HTML injection in Daylight Studio FUEL CMS 1.4, through the 'type' parameter of the '/admin/fuel/logs/items' resource.",
+      "summary": "HTML injection in Daylight Studio FUEL CMS 1.4, through the 'type' parameter of the '/admin/fuel/logs/items' resource. An authenticated attacker could inject arbitrary HTML code into the page returned by the application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135905",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:55.840Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-135905",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a26ef431680491f7ef85c150",
+      "title": "Error-based SQL injection in Daylight Studio FUEL CMS 1.4, in the '/admin/fuel/logs/items' resource.",
+      "summary": "Error-based SQL injection in Daylight Studio FUEL CMS 1.4, in the '/admin/fuel/logs/items' resource. An authenticated attacker could inject arbitrary SQL statements and retrieve, modify or delete information from the database.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135904",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:55.703Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-135904",
+      "cwes": [
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ad1c0b5080da0e0c43dfda98",
+      "title": "In Progress Flowmon versions prior to 12.5.12, a vulnerability exists whereby an authenticated administrator may supply specially crafted input during system configuration that results in unintended…",
+      "summary": "In Progress Flowmon versions prior to 12.5.12, a vulnerability exists whereby an authenticated administrator may supply specially crafted input during system configuration that results in unintended commands being executed on the server.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124677",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:53.233Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.2,
+      "cve": "CVE-2026-124677",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_588b0e39f699cd6ff73c1ca2",
+      "title": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may gain…",
+      "summary": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may gain unauthorized access to sensitive data after an administrator performs certain configuration actions.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124676",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:53.120Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.2,
+      "cve": "CVE-2026-124676",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fa5daa55bcd2b3a6e6fe5970",
+      "title": "A vulnerability exists in Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, whereby a logged-in user who visits a malicious web page…",
+      "summary": "A vulnerability exists in Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, whereby a logged-in user who visits a malicious web page provided by an unauthenticated attacker may trigger unintended actions or expose data within their authenticated web session.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124675",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:52.993Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.7,
+      "cve": "CVE-2026-124675",
+      "cwes": [
+        "CWE-346"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2427a463e6e3fdc7f6e2c19d",
+      "title": "In Progress Flowmon 13.0 versions prior to 13.0.17 and 13.1 versions prior to 13.1.6, a vulnerability exists whereby, when diagnostic logging is enabled, an unauthenticated adversary with network…",
+      "summary": "In Progress Flowmon 13.0 versions prior to 13.0.17 and 13.1 versions prior to 13.1.6, a vulnerability exists whereby, when diagnostic logging is enabled, an unauthenticated adversary with network access may send a specially crafted request that results in the unintended exposure of log files, potentially leading to unauthorized access to sensitive data.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124674",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:52.870Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.3,
+      "cve": "CVE-2026-124674",
+      "cwes": [
+        "CWE-22",
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1f02c85bf0c0a57c6eac5f66",
+      "title": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may send…",
+      "summary": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may send specially crafted requests during the PDF generation process that result in the unintended execution of commands on the underlying system.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115335",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T10:17:51.393Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-115335",
+      "cwes": [
+        "CWE-73",
+        "CWE-653"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0c70b992cc094b64755e4c7b",
+      "title": "The convert_markdown_to_pdf expansion module in MISP misp-modules converts user-supplied Markdown to PDF via Pandoc.",
+      "summary": "The convert_markdown_to_pdf expansion module in MISP misp-modules converts user-supplied Markdown to PDF via Pandoc. Prior to this patch, the sanitize_ast function only inspected top-level block nodes of the Pandoc document and did not recurse into nested structures. Raw HTML content (RawBlock and RawInline nodes) embedded within nested elements such as block quotes, bullet lists, table cells, or emphasized paragraphs was therefore passed through to the Pandoc renderer without being converted to literal/escaped code. In addition, YAML front matter was forwarded verbatim, allowing an attacker…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155504",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:24.193Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-155504",
+      "cwes": [
+        "CWE-79",
+        "CWE-116"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b2740f45039422e0f8dc4771",
+      "title": "A flaw has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62.",
+      "summary": "A flaw has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. This impacts the function check_login of the file login.php. Executing a manipulation of the argument firstname can lead to sql injection. The attack can be launched remotely. The exploit has been published and may be used. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. The project was informed of the problem early through an issue report but has not responded yet.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155276",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:23.920Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-155276",
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7d056635772b45107c87e254",
+      "title": "A vulnerability was detected in arthajonar voucher-management-system up to 91e6685736e876356f55bb427669fa022bf70799.",
+      "summary": "A vulnerability was detected in arthajonar voucher-management-system up to 91e6685736e876356f55bb427669fa022bf70799. This affects the function store of the file app/Http/Controllers/VoucherRegistrationController.php. Performing a manipulation of the argument code results in missing authentication. The attack can be initiated remotely. The exploit is now public and may be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155275",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:23.630Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-155275",
+      "cwes": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4f8604dd9b2ab39a5b29e00f",
+      "title": "A security vulnerability has been detected in vadimdemedes video-thumb up to 0.0.3.",
+      "summary": "A security vulnerability has been detected in vadimdemedes video-thumb up to 0.0.3. The impacted element is the function extract of the file lib/video-thumb.js. Such manipulation of the argument path/destPath/time/size leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155274",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:23.360Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-155274",
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ef67837809f997133c35b946",
+      "title": "A weakness has been identified in togettoyou hub-mirror up to 0a3cd37378e049a51b02edca7092fc6c670fff26.",
+      "summary": "A weakness has been identified in togettoyou hub-mirror up to 0a3cd37378e049a51b02edca7092fc6c670fff26. The affected element is an unknown function of the file .github/workflows/hub-mirror.yml of the component GitHub Actions Issue-Mirror Workflow. This manipulation of the argument content causes code injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The reported GitHub issue was closed automatically due to inactivity.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155273",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:23.100Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-155273",
+      "cwes": [
+        "CWE-74",
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0dcc92204ba298d46e15ad63",
+      "title": "In Eclipse Grizzly versions before 5.0.4, the HTTP/2 server does not limit the rate at which a client resets streams.",
+      "summary": "In Eclipse Grizzly versions before 5.0.4, the HTTP/2 server does not limit the rate at which a client resets streams. A stream that the client resets with RST_STREAM frees its slot of the maximum concurrent streams at once, although its request has already been dispatched, so a remote, unauthenticated client can open and reset streams in a loop on a single connection and make the server start an unbounded number of requests (the HTTP/2 Rapid Reset pattern, CVE-2023-44487), exhausting worker threads, the task queue and heap memory.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154219",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:22.637Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-154219",
+      "cwes": [
+        "CWE-400",
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6a33e4c8f9fd5d60098c640f",
+      "title": "In Eclipse Vert.x versions [4.0.0,4.5.37] or [5.0.0,5.2.4], the Vert.x HTTP client handles the `100 (Continue)` and `103 (Early Hints)` interim responses, but treats any other `1xx` response (other…",
+      "summary": "In Eclipse Vert.x versions [4.0.0,4.5.37] or [5.0.0,5.2.4], the Vert.x HTTP client handles the `100 (Continue)` and `103 (Early Hints)` interim responses, but treats any other `1xx` response (other than `101`), for instance `102 (Processing)`, as the final response of the request. With HTTP/1.1 the request then ends and its connection is returned to the pool while the actual response is still expected. The actual response is delivered to the next request using that connection, and every following response on the connection is delivered to the wrong request.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153831",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:22.500Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-153831",
+      "cwes": [
+        "CWE-444"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bcad98de2a55648fe57603cf",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Liquid Web / StellarWP Virtue/Ascend/Pinnacle Toolkit virtue-toolkit allows Stored XSS.This issue…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Liquid Web / StellarWP Virtue/Ascend/Pinnacle Toolkit virtue-toolkit allows Stored XSS.This issue affects Virtue/Ascend/Pinnacle Toolkit: from n/a before 4.9.13.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152452",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:22.307Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152452",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b169013792cee172bd4b2633",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kaliforms Kali Forms kali-forms allows Stored XSS.This issue affects Kali Forms: from n/a before…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kaliforms Kali Forms kali-forms allows Stored XSS.This issue affects Kali Forms: from n/a before 2.4.36.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152451",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:22.123Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152451",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_abfb6737a00302cfac82c194",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Awesomemotive Charitable charitable allows Code Injection.This issue affects Charitable: from n/a before…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Awesomemotive Charitable charitable allows Code Injection.This issue affects Charitable: from n/a before 1.8.16.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152448",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:21.940Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152448",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_843d292a07a10d3122849555",
+      "title": "Missing Authorization vulnerability in PublishPress PublishPress Revisions revisionary allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects PublishPress…",
+      "summary": "Missing Authorization vulnerability in PublishPress PublishPress Revisions revisionary allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects PublishPress Revisions: from n/a before 4.4.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152446",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:21.707Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-152446",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d56ef7d93f53bbf2e52a0ba2",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Blubrry Podcasting PowerPress Podcasting powerpress allows Stored XSS.This issue affects…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Blubrry Podcasting PowerPress Podcasting powerpress allows Stored XSS.This issue affects PowerPress Podcasting: from n/a before 11.19.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152445",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:21.423Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152445",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_31dca9807802c7faf11c21cb",
+      "title": "Generation of Error Message Containing Sensitive Information vulnerability in wappointment Wappointment wappointment allows Retrieve Embedded Sensitive Data.This issue affects Wappointment: from n/a…",
+      "summary": "Generation of Error Message Containing Sensitive Information vulnerability in wappointment Wappointment wappointment allows Retrieve Embedded Sensitive Data.This issue affects Wappointment: from n/a before 2.7.8.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152442",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:21.243Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152442",
+      "cwes": [
+        "CWE-209"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1752d381fee784a8121b82ed",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Dev4Press GD bbPress Tools gd-bbpress-tools allows Code Injection.This issue affects GD bbPress Tools:…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Dev4Press GD bbPress Tools gd-bbpress-tools allows Code Injection.This issue affects GD bbPress Tools: from n/a before 4.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152441",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:21.060Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-152441",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d44ca332541e18bed2d0e02e",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in wappointment Wappointment wappointment allows Stored XSS.This issue affects Wappointment: from…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in wappointment Wappointment wappointment allows Stored XSS.This issue affects Wappointment: from n/a before 2.7.8.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152440",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:20.877Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152440",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_037002d90f61f1dd5520d0ec",
+      "title": "Missing Authorization vulnerability in Kaliforms Kali Forms kali-forms allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Kali Forms: from n/a before 2.4.36.",
+      "summary": "Missing Authorization vulnerability in Kaliforms Kali Forms kali-forms allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Kali Forms: from n/a before 2.4.36.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152439",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:20.697Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152439",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_785e370bc71e39a23c9ebb70",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP EasyCart WP EasyCart wp-easycart allows Code Injection.This issue affects WP EasyCart: from n/a…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP EasyCart WP EasyCart wp-easycart allows Code Injection.This issue affects WP EasyCart: from n/a before 6.0.10.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152438",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:20.507Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152438",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f9e6618dc6d026df7b3d873a",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Kaliforms Kali Forms kali-forms allows Code Injection.This issue affects Kali Forms: from n/a before…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Kaliforms Kali Forms kali-forms allows Code Injection.This issue affects Kali Forms: from n/a before 2.4.36.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152436",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:20.330Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152436",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_65c1fcb9bf55dec367cba4b7",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in bPlugins Lottie Player block - Implement Lottie animations.",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in bPlugins Lottie Player block - Implement Lottie animations. embed-lottie-player allows Stored XSS.This issue affects Lottie Player block - Implement Lottie animations.: from n/a before 1.5.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152434",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:20.150Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152434",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e73759fd34c5812b1ce9e1f6",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Diego Versiani Fluid Checkout for WooCommerce – Lite fluid-checkout allows Code Injection.This issue…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Diego Versiani Fluid Checkout for WooCommerce – Lite fluid-checkout allows Code Injection.This issue affects Fluid Checkout for WooCommerce – Lite: from n/a before 5.1.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152422",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:19.963Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152422",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cc39cc9092442980e88c9524",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Anna PhotoBerry Studio photoberry-studio allows Stored XSS.This issue affects PhotoBerry Studio:…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Anna PhotoBerry Studio photoberry-studio allows Stored XSS.This issue affects PhotoBerry Studio: from n/a before 1.0.28.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152418",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:19.787Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152418",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fe008ea78ebe85fc5e2c3288",
+      "title": "Missing Authorization vulnerability in Code for Recovery 12 Step Meeting List 12-step-meeting-list allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects 12 Step…",
+      "summary": "Missing Authorization vulnerability in Code for Recovery 12 Step Meeting List 12-step-meeting-list allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects 12 Step Meeting List: from n/a before 3.19.22.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152416",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:19.600Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.4,
+      "cve": "CVE-2026-152416",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d72da7462155da691c69e9c0",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Nickboss WordPress File Upload wp-file-upload allows Stored XSS.This issue affects WordPress File…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Nickboss WordPress File Upload wp-file-upload allows Stored XSS.This issue affects WordPress File Upload: from n/a before 5.3.6.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152404",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:19.417Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152404",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fa32a6aacb9497cf62d9a1e0",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThemeGrill BlockArt Blocks blockart-blocks allows Stored XSS.This issue affects BlockArt Blocks:…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThemeGrill BlockArt Blocks blockart-blocks allows Stored XSS.This issue affects BlockArt Blocks: from n/a before 2.4.7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152400",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:19.237Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152400",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b9e47db076f16b7ffdd6b236",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Stored XSS.This issue affects Quiz And…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Stored XSS.This issue affects Quiz And Survey Master: from n/a before 11.3.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152359",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:19.063Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152359",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_02cef362143165b65c60c64d",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Stored XSS.This issue affects Quiz And…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Stored XSS.This issue affects Quiz And Survey Master: from n/a before 11.3.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152358",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:18.853Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-152358",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4cd8a3b40c1214cc9f7ef923",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Code Injection.This issue affects Quiz And…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Code Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152357",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:18.670Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-152357",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d7559051b69afcc5c5a0d4e1",
+      "title": "Improper neutralization of special elements in data query logic (Cypher injection) in the anyOf / allOf placeholder handling for custom queries in Neo4j Spring Data Neo4j versions 7.1.0 through…",
+      "summary": "Improper neutralization of special elements in data query logic (Cypher injection) in the anyOf / allOf placeholder handling for custom queries in Neo4j Spring Data Neo4j versions 7.1.0 through 8.0.9, 8.1.0 through 8.1.3, and 8.2.0 allows a remote attacker to execute arbitrary Cypher, if the underlying repository method accepts a scalar String value instead of a collection/list. Exploitation requires an application that passes unvalidated user input to such a repository method.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151678",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:18.500Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.7,
+      "cve": "CVE-2026-151678",
+      "cwes": [
+        "CWE-943"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3bf8c682b7c71b55d0d2e0f5",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in impleCode eCommerce Product Catalog ecommerce-product-catalog allows Reflected XSS.This issue…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in impleCode eCommerce Product Catalog ecommerce-product-catalog allows Reflected XSS.This issue affects eCommerce Product Catalog: from n/a before 3.7.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150988",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:18.260Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-150988",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_daee46bf3740f5a65e0ab69d",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in weDevs WP User Frontend wp-user-frontend allows Stored XSS.This issue affects WP User Frontend:…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in weDevs WP User Frontend wp-user-frontend allows Stored XSS.This issue affects WP User Frontend: from n/a before 4.3.16.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150984",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:18.077Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-150984",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_05a9c5e7a6e8317db15d85a5",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sheets sign-up-sheets allows Code Injection.This issue affects Sign-up Sheets:…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sheets sign-up-sheets allows Code Injection.This issue affects Sign-up Sheets: from n/a before 2.4.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150974",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:17.800Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-150974",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e3ea27bfa29f85ed81ff28da",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DLX Plugins Highlight and Share highlight-and-share allows Stored XSS.This issue affects…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DLX Plugins Highlight and Share highlight-and-share allows Stored XSS.This issue affects Highlight and Share: from n/a before 6.1.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150971",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:17.600Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-150971",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cdcecce78820472e70195f33",
+      "title": "Cross-Site Request Forgery (CSRF) vulnerability in weDevs WP ERP erp allows Cross Site Request Forgery.This issue affects WP ERP: from n/a before 2.0.1.",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in weDevs WP ERP erp allows Cross Site Request Forgery.This issue affects WP ERP: from n/a before 2.0.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150961",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:17.397Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-150961",
+      "cwes": [
+        "CWE-352"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b1ad63bd6856587a9364b986",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ACF Extended ACF Extended acf-extended allows Reflected XSS.This issue affects ACF Extended: from…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ACF Extended ACF Extended acf-extended allows Reflected XSS.This issue affects ACF Extended: from n/a before 0.9.3.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150886",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:17.183Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-150886",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ab62ebdb8cec8a16d1d83ed8",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Swings Ultimate Gift Cards For WooCommerce woo-gift-cards-lite allows Stored XSS.This issue…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Swings Ultimate Gift Cards For WooCommerce woo-gift-cards-lite allows Stored XSS.This issue affects Ultimate Gift Cards For WooCommerce: from n/a before 3.2.15.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150847",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:16.980Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-150847",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fa921c3d2f9090cce6e7024a",
+      "title": "Cross-Site Request Forgery (CSRF) vulnerability in Mohamed Magdy Quill Forms quillforms allows Cross Site Request Forgery.This issue affects Quill Forms: from n/a before 5.7.8.",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Mohamed Magdy Quill Forms quillforms allows Cross Site Request Forgery.This issue affects Quill Forms: from n/a before 5.7.8.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150845",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:16.740Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-150845",
+      "cwes": [
+        "CWE-352"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8c119df2638893fb94216fad",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in HT Plugins HT Contact Form 7 ht-contactform allows Code Injection.This issue affects HT Contact Form 7:…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in HT Plugins HT Contact Form 7 ht-contactform allows Code Injection.This issue affects HT Contact Form 7: from n/a before 2.11.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150838",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:16.530Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-150838",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d7e10e2ef7ccb62fc32a7b86",
+      "title": "Cross-Site Request Forgery (CSRF) vulnerability in Acowebs Dynamic Pricing With Discount Rules for WooCommerce aco-woo-dynamic-pricing allows Cross Site Request Forgery.This issue affects Dynamic…",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Acowebs Dynamic Pricing With Discount Rules for WooCommerce aco-woo-dynamic-pricing allows Cross Site Request Forgery.This issue affects Dynamic Pricing With Discount Rules for WooCommerce: from n/a before 5.1.4.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150818",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:16.277Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-150818",
+      "cwes": [
+        "CWE-352"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_85aa0df6cb40be4ac4b89730",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in NSquared Draw Attention draw-attention allows Stored XSS.This issue affects Draw Attention: from…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in NSquared Draw Attention draw-attention allows Stored XSS.This issue affects Draw Attention: from n/a before 2.1.14.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150413",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:15.967Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-150413",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9face3483224124488d46e9d",
+      "title": "Cross-Site Request Forgery (CSRF) vulnerability in Blair Williams Shortlinks by Pretty Links pretty-link allows Cross Site Request Forgery.This issue affects Shortlinks by Pretty Links: from n/a…",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Blair Williams Shortlinks by Pretty Links pretty-link allows Cross Site Request Forgery.This issue affects Shortlinks by Pretty Links: from n/a before 4.0.19.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150158",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:15.780Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-150158",
+      "cwes": [
+        "CWE-352"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4b5cc177335bedb480391d9c",
+      "title": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `vertx-mysql-client` always advertises `CLIENT_LOCAL_FILES` in the handshake.",
+      "summary": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `vertx-mysql-client` always advertises `CLIENT_LOCAL_FILES` in the handshake. It also treats a `0xFB` (LOCAL INFILE request) reply to any `COM_QUERY` as a valid request, not only a reply to a `LOAD DATA LOCAL` statement sent by the application. The client reads the file name chosen by the server and streams the whole file back, with no option to disable it and no allow-list or directory restriction. An ordinary `SELECT` is enough to trigger it. A malicious or compromised MySQL server can use this to read any file the client process…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150089",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:15.647Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.2,
+      "cve": "CVE-2026-150089",
+      "cwes": [
+        "CWE-200"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a0627898a79f8c5c9be09e25",
+      "title": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `SqlConnection.changeUser` in `vertx-mysql-client` sends the new user's password in clear text in the `COM_CHANGE_USER`packet.",
+      "summary": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `SqlConnection.changeUser` in `vertx-mysql-client` sends the new user's password in clear text in the `COM_CHANGE_USER`packet. The password is written as plain UTF-8 in the authentication-response field, where the server expects the scrambled value for `mysql_native_password`. The server then asks for an authentication switch, which the client answers correctly, so `changeUser` succeeds and nothing looks wrong to the application. The password has already been sent by then. On a connection without TLS, an attacker who can observe…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149239",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:15.517Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.2,
+      "cve": "CVE-2026-149239",
+      "cwes": [
+        "CWE-319"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_01440aef4cbb072ac8206342",
+      "title": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], a Vert.x HTTP server accepting clear text connections lets a client upgrade an HTTP/1.1 request to HTTP/2 (`Upgrade: h2c`), which is…",
+      "summary": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], a Vert.x HTTP server accepting clear text connections lets a client upgrade an HTTP/1.1 request to HTTP/2 (`Upgrade: h2c`), which is enabled by default. The body of that first request still arrives as HTTP/1.1 and is handed to HTTP/2 stream 1 without flow control. When the application pauses the request, the server keeps reading the body and buffers it in memory without limit. An unauthenticated client sends one upgrade request with an endless chunked body. Every byte it sends is held by the server until the request is resumed or…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147782",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:15.387Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-147782",
+      "cwes": [
+        "CWE-400",
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_93867838f4f7ea6586d9609e",
+      "title": "Improper input validation in the Cryptshare for Outlook (Classic) add-in prior to v3.0.5 allows a remote attacker to execute arbitrary code on a user's system.",
+      "summary": "Improper input validation in the Cryptshare for Outlook (Classic) add-in prior to v3.0.5 allows a remote attacker to execute arbitrary code on a user's system.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144764",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:15.270Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.6,
+      "cve": "CVE-2026-144764",
+      "cwes": [
+        "CWE-20"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_416ad3f29731c89e58884f17",
+      "title": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], Vert.x-Web turns a route path declaring parameters, and a virtual host declaring wildcards, into a regular expression\\ that is matched…",
+      "summary": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], Vert.x-Web turns a route path declaring parameters, and a virtual host declaring wildcards, into a regular expression\\ that is matched against the path and the `Host` header of every request. When a path segment declares several\\ parameters that can match the same characters (e.g. `/:name.:ext`), or a virtual host declares several wildcards\\ (e.g. `*.*.example.com`), the generated expression backtracks: the time needed to reject a request that almost\\ matches is polynomial in the length of the request instead of linear. The match…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144443",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:15.123Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-144443",
+      "cwes": [
+        "CWE-400",
+        "CWE-1333"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fdee2ec84090589f2ef1aa6a",
+      "title": "Missing Authorization vulnerability in NSquared Draw Attention draw-attention allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Draw Attention: from n/a…",
+      "summary": "Missing Authorization vulnerability in NSquared Draw Attention draw-attention allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Draw Attention: from n/a before 2.1.14.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144142",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:14.930Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.3,
+      "cve": "CVE-2026-144142",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_84f72f953bba3e9012201c55",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPTasty Tasty Recipes Lite tasty-recipes-lite allows Stored XSS.This issue affects Tasty Recipes…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPTasty Tasty Recipes Lite tasty-recipes-lite allows Stored XSS.This issue affects Tasty Recipes Lite: from n/a before 1.2.13.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141083",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:14.740Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-141083",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3d766438ddb7c19da973d03a",
+      "title": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], a bare line feed (LF) character in the display name of an address header (`From`, `To`, `Cc`) is written verbatim into the SMTP…",
+      "summary": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], a bare line feed (LF) character in the display name of an address header (`From`, `To`, `Cc`) is written verbatim into the SMTP `DATA`stream by `vertx-mail-client`, because the address setters do not validate for CR/LF characters. An unauthenticated remote attacker who controls the display name portion of an email address — for example through a contact form or registration endpoint — can forge arbitrary headers, inject a blank line to smuggle body content, or inject a line containing only `.` to terminate the DATA section early…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140858",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:14.610Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-140858",
+      "cwes": [
+        "CWE-93"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6da2826247377ce53e194a92",
+      "title": "In Eclipse OpenJ9 versions up to 0.63.1, the class-file verifier accepts the constant-pool index size as a valid index although it is one entry past the end of the constant pool.",
+      "summary": "In Eclipse OpenJ9 versions up to 0.63.1, the class-file verifier accepts the constant-pool index size as a valid index although it is one entry past the end of the constant pool.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122033",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:14.313Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7,
+      "cve": "CVE-2026-122033",
+      "cwes": [
+        "CWE-125",
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0bd833b22bdf7de693f706f2",
+      "title": "Use of Hard-coded Credentials vulnerability in Monofor Yazılım A.Ş.",
+      "summary": "Use of Hard-coded Credentials vulnerability in Monofor Yazılım A.Ş. Monofor Identity Client for Windows allows Authentication Abuse. This issue affects Monofor Identity Client for Windows: before 2.4.29.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104756",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T09:18:13.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-104756",
+      "cwes": [
+        "CWE-798"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e5d175e4f8c3294d469828fe",
+      "title": "Deserialization of Untrusted Data vulnerability in Zephyr Project Manager Zephyr Project Manager zephyr-project-manager allows Object Injection.This issue affects Zephyr Project Manager: from n/a…",
+      "summary": "Deserialization of Untrusted Data vulnerability in Zephyr Project Manager Zephyr Project Manager zephyr-project-manager allows Object Injection.This issue affects Zephyr Project Manager: from n/a before 3.3.207.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94172",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-18T08:17:50.370Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.2,
+      "cve": "CVE-2026-94172",
+      "cwes": [
+        "CWE-502"
+      ],
       "affected": [],
       "activelyExploited": false,
       "action": null,
@@ -25644,1910 +27549,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_3e41ac063ad6e3be4676a3f4",
-      "title": "PHP Apache module memory corruption after an included script is aborted.",
-      "summary": "PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150630",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:30.570Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-150630",
-      "cwes": [
-        "CWE-416",
-        "CWE-460"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3af3e432dc38f587356b1bc0",
-      "title": "Apache Traffic Server's ESI plugin can route an ordinary http include to a unix-domain-socket origin that a map_with_recv_port http+unix rule reserves for requests arriving on a unix-socket listener.",
-      "summary": "Apache Traffic Server's ESI plugin can route an ordinary http include to a unix-domain-socket origin that a map_with_recv_port http+unix rule reserves for requests arriving on a unix-socket listener. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150583",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:30.170Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-150583",
-      "cwes": [
-        "CWE-441"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8d968a7a80e84d0806d6554b",
-      "title": "Apache Traffic Server's ip_allow method ACLs can be bypassed: denied methods sent in lower or mixed case, nonstandard methods under deny-only or deny-all rules, and well-known non-method tokens sent…",
-      "summary": "Apache Traffic Server's ip_allow method ACLs can be bypassed: denied methods sent in lower or mixed case, nonstandard methods under deny-only or deny-all rules, and well-known non-method tokens sent as the method can reach the origin despite the configured deny or allow list. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150582",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:29.867Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-150582",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_17188f4194a6a9391de2c285",
-      "title": "Apache Traffic Server's Cripts header iterator skips the header after one that is erased during iteration, so a cript that strips a class of headers lets the second of two adjacent matching headers…",
-      "summary": "Apache Traffic Server's Cripts header iterator skips the header after one that is erased during iteration, so a cript that strips a class of headers lets the second of two adjacent matching headers through. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150581",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:29.593Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-150581",
-      "cwes": [
-        "CWE-672"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3f686c6b608ede98dcfe1089",
-      "title": "Apache Traffic Server built against OpenSSL 3.2 or later negotiates TLS certificate compression with origins and mTLS clients even when the certificate compression algorithm settings are empty, which…",
-      "summary": "Apache Traffic Server built against OpenSSL 3.2 or later negotiates TLS certificate compression with origins and mTLS clients even when the certificate compression algorithm settings are empty, which the documentation describes as disabled. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150580",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:29.303Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-150580",
-      "cwes": [
-        "CWE-1188"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c7cac09a403470d788224bd9",
-      "title": "Apache Traffic Server's default redirect.actions policy treats some addresses that reach the local host or internal networks as routable, including 0.0.0.0/8 and IPv4-mapped IPv6 addresses such as…",
-      "summary": "Apache Traffic Server's default redirect.actions policy treats some addresses that reach the local host or internal networks as routable, including 0.0.0.0/8 and IPv4-mapped IPv6 addresses such as ::ffff:127.0.0.1, so redirect following can reach internal services. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150579",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:29.093Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-150579",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fcc034ce728897c0c970876c",
-      "title": "Apache Traffic Server's regex_remap plugin lets a client redirect a request to an arbitrary host when a substitution places a capture directly after the origin host or port.",
-      "summary": "Apache Traffic Server's regex_remap plugin lets a client redirect a request to an arbitrary host when a substitution places a capture directly after the origin host or port. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150578",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:28.897Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-150578",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b3eb311d8b0a0522ad94c327",
-      "title": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection.",
-      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection. This issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:28.700Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.8,
-      "cve": "CVE-2026-150577",
-      "cwes": [
-        "CWE-444"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_91490ada43cf58a597d6d116",
-      "title": "Apache Traffic Server verifies a client certificate against the global CA store instead of the per-SNI verify_client_ca_certs store when a plugin pauses the TLS certificate hook and the SNI uses a…",
-      "summary": "Apache Traffic Server verifies a client certificate against the global CA store instead of the per-SNI verify_client_ca_certs store when a plugin pauses the TLS certificate hook and the SNI uses a named ssl_multicert entry. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150551",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:28.477Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.6,
-      "cve": "CVE-2026-150551",
-      "cwes": [
-        "CWE-295"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_78151945ac4261ea4951549b",
-      "title": "Apache Traffic Server's experimental rate_limit plugin lets remote clients grow memory without bound when an ip-rep section omits size.",
-      "summary": "Apache Traffic Server's experimental rate_limit plugin lets remote clients grow memory without bound when an ip-rep section omits size. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150550",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:28.273Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150550",
-      "cwes": [
-        "CWE-770"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5f52ddb557bef05866b9add3",
-      "title": "Apache Traffic Server's experimental stale_response plugin lets an unauthenticated client overflow a stack buffer in the proxy with a long X-CCExtensions-Intercept request header.",
-      "summary": "Apache Traffic Server's experimental stale_response plugin lets an unauthenticated client overflow a stack buffer in the proxy with a long X-CCExtensions-Intercept request header. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150549",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:27.973Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-150549",
-      "cwes": [
-        "CWE-121"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_632e7d542c641e391e4c1a05",
-      "title": "Apache Traffic Server's experimental ja4_fingerprint plugin reads up to about 255 bytes past a TLS ClientHello buffer during the handshake, before any authentication.",
-      "summary": "Apache Traffic Server's experimental ja4_fingerprint plugin reads up to about 255 bytes past a TLS ClientHello buffer during the handshake, before any authentication. This issue affects Apache Traffic Server: from 10.1.0 through 10.1.5, 10.2.0. Users are recommended to upgrade to version 10.2.1, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150548",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:27.620Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-150548",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5fd3daf64f5343336301a4aa",
-      "title": "Apache Traffic Server's experimental mp4 plugin overflows a stack buffer on 9.x, and reads past it into the rewritten request URL on 10.x, when a client sends a query string longer than about 1 KB.",
-      "summary": "Apache Traffic Server's experimental mp4 plugin overflows a stack buffer on 9.x, and reads past it into the rewritten request URL on 10.x, when a client sends a query string longer than about 1 KB. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150547",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:27.203Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.3,
-      "cve": "CVE-2026-150547",
-      "cwes": [
-        "CWE-119"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1c0c4dfdb5bc48a91af55c29",
-      "title": "Apache Traffic Server's ESI plugin lets ESI markup read a client's non-Cookie request headers through HTTP_HEADER variables and send them to another host in an include URL.",
-      "summary": "Apache Traffic Server's ESI plugin lets ESI markup read a client's non-Cookie request headers through HTTP_HEADER variables and send them to another host in an include URL. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150546",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:26.800Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.3,
-      "cve": "CVE-2026-150546",
-      "cwes": [
-        "CWE-200"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2794caf7b3f60c7f57ae9dc1",
-      "title": "Apache Traffic Server lets an HTTP/2 client send DATA beyond the advertised connection window when proxy.config.http2.initial_window_size_in is set below 65,535.",
-      "summary": "Apache Traffic Server lets an HTTP/2 client send DATA beyond the advertised connection window when proxy.config.http2.initial_window_size_in is set below 65,535. This issue affects Apache Traffic Server: from 9.2.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150545",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:26.420Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150545",
-      "cwes": [
-        "CWE-770"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_741d816685f75efac755c44f",
-      "title": "Apache Traffic Server can use freed memory when a client aborts a request whose origin connection is being opened with outbound PROXY protocol enabled.",
-      "summary": "Apache Traffic Server can use freed memory when a client aborts a request whose origin connection is being opened with outbound PROXY protocol enabled. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150544",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:26.050Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150544",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_833fa1822c79574ac4c4c786",
-      "title": "Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address.",
-      "summary": "Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150543",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:25.717Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.8,
-      "cve": "CVE-2026-150543",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d12dd4f09e9a37f8912be840",
-      "title": "Apache Traffic Server can apply an outbound address or port that a plugin set for one request to later requests on the same HTTP/1 keep-alive client connection.",
-      "summary": "Apache Traffic Server can apply an outbound address or port that a plugin set for one request to later requests on the same HTTP/1 keep-alive client connection. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, 10.2.0. Users are recommended to upgrade to version 9.2.17 or 10.2.1, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150542",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:25.370Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-150542",
-      "cwes": [
-        "CWE-488"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8dd52b3b1330b503646ae92d",
-      "title": "Apache Traffic Server's cache_range_requests plugin lets a remote client crash the proxy with a malformed X-Crr-Ident request header.",
-      "summary": "Apache Traffic Server's cache_range_requests plugin lets a remote client crash the proxy with a malformed X-Crr-Ident request header. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150541",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:24.997Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150541",
-      "cwes": [
-        "CWE-248"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1618bab4a8d9c5050b718fc9",
-      "title": "Apache Traffic Server can crash when it follows an origin redirect for a POST request with proxy.config.http.redirect_use_orig_cache_key enabled.",
-      "summary": "Apache Traffic Server can crash when it follows an origin redirect for a POST request with proxy.config.http.redirect_use_orig_cache_key enabled. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150540",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:24.623Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150540",
-      "cwes": [
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_34998c90ccb79c068b82ffb8",
-      "title": "Apache Traffic Server can crash when a pooled server session migrates between threads, because EventIO dereferences an event loop that has already been cleared.",
-      "summary": "Apache Traffic Server can crash when a pooled server session migrates between threads, because EventIO dereferences an event loop that has already been cleared. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150539",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:24.240Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150539",
-      "cwes": [
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_455f239dcc56b35ee8717c98",
-      "title": "Apache Traffic Server lets a local client of the JSON-RPC socket stall the single-threaded RPC server with a crafted regular expression in an admin_lookup_records request.",
-      "summary": "Apache Traffic Server lets a local client of the JSON-RPC socket stall the single-threaded RPC server with a crafted regular expression in an admin_lookup_records request. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150538",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:23.893Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-150538",
-      "cwes": [
-        "CWE-1333"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ad71e87e178082ac80846e89",
-      "title": "Apache Traffic Server accepts an origin certificate whose DNS subjectAltName does not match the origin name if its Common Name matches.",
-      "summary": "Apache Traffic Server accepts an origin certificate whose DNS subjectAltName does not match the origin name if its Common Name matches. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150537",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:23.510Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-150537",
-      "cwes": [
-        "CWE-297"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e48cf1faf93a0ff1b089a6d0",
-      "title": "Apache Traffic Server treats a header name that collides with a well-known header's FNV-1a hash and length as that header, allowing request smuggling.",
-      "summary": "Apache Traffic Server treats a header name that collides with a well-known header's FNV-1a hash and length as that header, allowing request smuggling. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150536",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:23.117Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-150536",
-      "cwes": [
-        "CWE-444"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c587e2dda265b5ba59f17c11",
-      "title": "Apache Traffic Server's uri_signing plugin chooses the token verification key from the unverified issuer claim, which lets a holder of one configured issuer's key forge tokens for another.",
-      "summary": "Apache Traffic Server's uri_signing plugin chooses the token verification key from the unverified issuer claim, which lets a holder of one configured issuer's key forge tokens for another. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150535",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:22.783Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-150535",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2368ebed8cf0b30653600cf2",
-      "title": "Apache Traffic Server's experimental stek_share plugin can overflow memory when an authenticated Raft peer sends a log entry or snapshot with an oversized length prefix.",
-      "summary": "Apache Traffic Server's experimental stek_share plugin can overflow memory when an authenticated Raft peer sends a log entry or snapshot with an oversized length prefix. This issue affects Apache Traffic Server: from 9.2.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150534",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:21.857Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-150534",
-      "cwes": [
-        "CWE-120"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_65f6bd83b6da619d1d91a498",
-      "title": "Apache Traffic Server's experimental txn_box plugin crashes on a request whose query string has a pair that no query-filter case matches.",
-      "summary": "Apache Traffic Server's experimental txn_box plugin crashes on a request whose query string has a pair that no query-filter case matches. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150533",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:19.217Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150533",
-      "cwes": [
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2e4dc81e229a688f08237036",
-      "title": "Apache Traffic Server's prefetch plugin, with --cmcd-nor enabled, writes past a stack buffer when a client sends a CMCD nor value of a single quote.",
-      "summary": "Apache Traffic Server's prefetch plugin, with --cmcd-nor enabled, writes past a stack buffer when a client sends a CMCD nor value of a single quote. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150532",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:18.890Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-150532",
-      "cwes": [
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c778033097b17ae4341e3b9a",
-      "title": "Apache Traffic Server can overflow a stack buffer when caching an oversized OCSP response with OCSP stapling enabled.",
-      "summary": "Apache Traffic Server can overflow a stack buffer when caching an oversized OCSP response with OCSP stapling enabled. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150531",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:18.537Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-150531",
-      "cwes": [
-        "CWE-121"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2025108af2e9c607e91f21dc",
-      "title": "Apache Traffic Server writes the client TLS SNI to the access log without escaping, which allows forged or split log records.",
-      "summary": "Apache Traffic Server writes the client TLS SNI to the access log without escaping, which allows forged or split log records. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150530",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:18.117Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-150530",
-      "cwes": [
-        "CWE-117"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a6da21ccf897788d40b302f0",
-      "title": "Apache Traffic Server's Cripts framework aborts traffic_server when a cript edits a path segment after reading the path, because the stored path size wraps.",
-      "summary": "Apache Traffic Server's Cripts framework aborts traffic_server when a cript edits a path segment after reading the path, because the stored path size wraps. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150529",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:17.750Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150529",
-      "cwes": [
-        "CWE-191"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ee1e4c7dcfe7b8adbf1fc800",
-      "title": "Apache Traffic Server's Cripts framework can crash traffic_server when a cript reads remap objects after remap, writes a path segment past the end, or assigns one header to another.",
-      "summary": "Apache Traffic Server's Cripts framework can crash traffic_server when a cript reads remap objects after remap, writes a path segment past the end, or assigns one header to another. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150528",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:15.240Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150528",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e67a4492025283250c3f31bd",
-      "title": "Apache Traffic Server's cachekey plugin lets a client cause cache key collisions across hosts and paths by sending a Host header with percent-encoded delimiters when the canonical prefix is in use.",
-      "summary": "Apache Traffic Server's cachekey plugin lets a client cause cache key collisions across hosts and paths by sending a Host header with percent-encoded delimiters when the canonical prefix is in use. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150527",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:14.810Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-150527",
-      "cwes": [
-        "CWE-116"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_31c57fc522bb18f69b4785cb",
-      "title": "Apache Traffic Server's authproxy plugin lets an authenticated client forge the identity headers it forwards to the origin.",
-      "summary": "Apache Traffic Server's authproxy plugin lets an authenticated client forge the identity headers it forwards to the origin. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150526",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:10.237Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-150526",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f6ceadb7b0a6ac8e9d7081b9",
-      "title": "Apache Traffic Server's authproxy plugin serves protected content without authorization when the request is an internal transaction, such as a plugin subrequest.",
-      "summary": "Apache Traffic Server's authproxy plugin serves protected content without authorization when the request is an internal transaction, such as a plugin subrequest. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150525",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:09.840Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-150525",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_34af618e4dfcb2d43cc92bff",
-      "title": "Apache Traffic Server's ESI plugin trusts unchecked length prefixes and performs misaligned stores when it packs and unpacks cached ESI parse nodes, which can cause out-of-bounds reads or crash the…",
-      "summary": "Apache Traffic Server's ESI plugin trusts unchecked length prefixes and performs misaligned stores when it packs and unpacks cached ESI parse nodes, which can cause out-of-bounds reads or crash the process. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150524",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:09.447Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.4,
-      "cve": "CVE-2026-150524",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e5cf35680843bf6559cbfe5e",
-      "title": "Apache Traffic Server's experimental wasm plugin can free a borrowed server certificate, enter a shared guest VM without its lock from a body transform, and dereference a null SSL handle on plaintext…",
-      "summary": "Apache Traffic Server's experimental wasm plugin can free a borrowed server certificate, enter a shared guest VM without its lock from a body transform, and dereference a null SSL handle on plaintext connections. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150523",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:09.087Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-150523",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f0c1dfd106058c8cbd1682b2",
-      "title": "Apache Traffic Server's lua plugin can read past a URL buffer in ts.fetch, resume a coroutine without the Lua VM lock in ts.host_lookup, and pass logged strings as a printf format in…",
-      "summary": "Apache Traffic Server's lua plugin can read past a URL buffer in ts.fetch, resume a coroutine without the Lua VM lock in ts.host_lookup, and pass logged strings as a printf format in ts.log.object_write. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150522",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:08.743Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.4,
-      "cve": "CVE-2026-150522",
-      "cwes": [
-        "CWE-134"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b1c9ad98a0c4be64e38ac166",
-      "title": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL document with a very long field, argument…",
-      "summary": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL document with a very long field, argument or directive name. The adapters convert every field, argument and directive name of a document. Absinthe.Adapter.LanguageConventions (the default) and Absinthe.Adapter.Underscore call Macro.underscore/1, and Absinthe.Utils.camelize/2 calls Macro.camelize/1. Both functions take time quadratic in the length of the name, and so do the adapter clauses that strip leading underscores.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150520",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:08.307Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-150520",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8aa137317e820c2b939f7dc0",
-      "title": "PHP-FPM sample status page XSS via status values inserted as HTML.",
-      "summary": "PHP-FPM sample status page XSS via status values inserted as HTML. The sample status page installed with PHP-FPM (status.html) inserts the values of the JSON status response into the page as HTML. An unauthenticated remote attacker can place markup in a worker's scoreboard entry, for example through the query string of an ordinary request to any PHP script of the pool, and it runs as JavaScript in the browser of an operator who later loads status data in that page. The status endpoint has to be enabled and the operator has to serve the page, which is not done by default. The script can read…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150387",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:06.903Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-150387",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_08c66a7b44a74249f0acf575",
-      "title": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL document with fragments that each spread…",
-      "summary": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL document with fragments that each spread the next fragment more than once. Absinthe.Resolution.Projector expands a fragment at every spread when it collects the fields of a selection set. When each of k fragments spreads the next one twice, the last fragment is expanded 2^k times. The document is valid and about 1 KB in size. The collected fields merge into one response field, and a selection of __typename has no cost in complexity…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150367",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:06.330Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-150367",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9c820d007379ec393bcfa967",
-      "title": "Stale multibyte state in shell escaping can hang requests on ZTS builds.",
-      "summary": "Stale multibyte state in shell escaping can hang requests on ZTS builds. On thread-safe (ZTS) builds, escapeshellarg() and escapeshellcmd() keep the multibyte conversion state of the worker thread between calls and requests. An argument that ends in an incomplete multibyte character, escaped after the application selected a multibyte locale such as GBK, GB18030, Big5 or Shift_JIS with setlocale(), leaves that state pending. Once the locale is restored at the end of the request, the next call to either function on the same thread can hang. An attacker who controls such an argument can hang the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150185",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:05.700Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-150185",
-      "cwes": [
-        "CWE-459",
-        "CWE-835"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ffbe54b27539f43e1ad3c138",
-      "title": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `FileSystem#chmodRecursive` and `FileSystem#chmodRecursiveBlocking` apply permissions to every entry of a directory tree.",
-      "summary": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `FileSystem#chmodRecursive` and `FileSystem#chmodRecursiveBlocking` apply permissions to every entry of a directory tree. A symbolic link in the tree is not skipped: the permissions are applied to the file or directory the link points to, which can be anywhere on the file system. A local user who can create a symbolic link in a directory the application chmods recursively can change the permissions of any file or directory the application's process owns.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150090",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:05.483Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2,
-      "cve": "CVE-2026-150090",
-      "cwes": [
-        "CWE-59"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3fa24b66de36f7566e4ca686",
-      "title": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'title' parameter in all…",
-      "summary": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'title' parameter in all versions up to, and including, 8.2.6 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that at least one supported forum or community integration (bbPress, BuddyPress,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149884",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:04.127Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-149884",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4ff1de1bb140476de998c417",
-      "title": "A stored Cross-Site Scripting (XSS) vulnerability was found in Moodle's TinyMCE text editor media plugin.",
-      "summary": "A stored Cross-Site Scripting (XSS) vulnerability was found in Moodle's TinyMCE text editor media plugin. Flawed sanitization of media attributes allows an authenticated user capable of adding or modifying multimedia content to embed arbitrary script code. When another user views the page containing the affected media item, the script executes within their browser context, potentially leading to session theft or unauthorized actions.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149805",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:03.440Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.4,
-      "cve": "CVE-2026-149805",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cc302e3f346402b66985dac4",
-      "title": "An information disclosure flaw was identified in Moodle's question bank component.",
-      "summary": "An information disclosure flaw was identified in Moodle's question bank component. A missing capability validation in the category selector interface allows authenticated users to observe category names and total question counts for restricted question banks to which they do not have access rights.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149804",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:02.887Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-149804",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_356f810e188903ca01ffeb72",
-      "title": "An authorization bypass vulnerability was found in Moodle's quiz module.",
-      "summary": "An authorization bypass vulnerability was found in Moodle's quiz module. Due to missing access control verification when selecting random questions, an authenticated teacher could manipulate question bank parameters to view questions from courses outside their assigned scope.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149803",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:02.467Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-149803",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e8a3f01a9c3d87fd3e987513",
-      "title": "A flaw was found in Moodle where REST API write requests (such as setting user preferences) using cookie-based authentication did not validate the session token.",
-      "summary": "A flaw was found in Moodle where REST API write requests (such as setting user preferences) using cookie-based authentication did not validate the session token. By tricking an authenticated user into visiting a crafted web page, an attacker could execute unauthorized requests on behalf of the user, potentially modifying their configuration or preferences.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149802",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:01.907Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-149802",
-      "cwes": [
-        "CWE-352"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_40ea62eb4d40d1444639818c",
-      "title": "The Responsive Addons for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'rael-categories' attachment meta field in versions up to, and including, 2.2.4 This is…",
-      "summary": "The Responsive Addons for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'rael-categories' attachment meta field in versions up to, and including, 2.2.4 This is due to insufficient input sanitization in the rae_custom_field_attachment_link_save() function, which writes the attacker-supplied value straight into post meta via update_post_meta(), and insufficient output escaping in the Image Gallery widget's print_image_gallery() function, which concatenates the meta value into a class attribute and echoes the entire output unescaped through…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149762",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:01.450Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-149762",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_63671812a44f531ab311cc63",
-      "title": "The NextScripts: Social Networks Auto-Poster plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.5.3 This is due to the plugin not properly verifying…",
-      "summary": "The NextScripts: Social Networks Auto-Poster plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.5.3 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with subscriber-level access and above, to overwrite the network-wide 'nxsSUType' value inside the 'nxsSNAPOptions' site option, forcing all multisite blogs without per-blog overrides to auto-post to the main site's social network accounts or disabling SNAP network-wide. The nxssnap nonce is printed…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149709",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:00.757Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-149709",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a8e108870d229d5148a28aef",
-      "title": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sr_sonaar_tts_post_ttml /…",
-      "summary": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sr_sonaar_tts_post_ttml / alb_tracklist[0][track_lyrics]' parameter in all versions up to, and including, 5.17.3 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149705",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:24:00.047Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-149705",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d90e58887ff670673b386874",
-      "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039 - The AJAX handler…",
-      "summary": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039 - The AJAX handler of the system plugin included a field file whose name was taken from the request without filtering, allowing path traversal to arbitrary local PHP files. Depending on the server setup, for example an available pearcmd.php, this could be used to execute code. The issue has been exploited in the wild. The Joomla 3 version of the library is end of life and no fix is available.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149344",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:59.710Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-149344",
-      "cwes": [
-        "CWE-98"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c4fe0d0ed9485e4dd8f567d7",
-      "title": "Joomla Extension - joomunited.com - SQL injection in database table cell editing in Droptables extension 1.0.0-4.3.8 - Values submitted when editing cells of database tables were used in SQL…",
-      "summary": "Joomla Extension - joomunited.com - SQL injection in database table cell editing in Droptables extension 1.0.0-4.3.8 - Values submitted when editing cells of database tables were used in SQL statements without proper sanitization.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149342",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:59.493Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-149342",
-      "cwes": [
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a200ee4b950bf391dbd625fc",
-      "title": "Joomla Extension - joomunited.com - CSRF in table management tasks in Droptables extension 1.0.0-4.3.8 - Tasks of the extension lacked a CSRF token check.",
-      "summary": "Joomla Extension - joomunited.com - CSRF in table management tasks in Droptables extension 1.0.0-4.3.8 - Tasks of the extension lacked a CSRF token check.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149341",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:59.090Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-149341",
-      "cwes": [
-        "CWE-352"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3a06db75289f9704a752b933",
-      "title": "Joomla Extension - joomunited.com - Missing authorization in table management tasks in Droptables extension 1.0.0-4.3.8 - Tasks of the extension lacked permission checks.",
-      "summary": "Joomla Extension - joomunited.com - Missing authorization in table management tasks in Droptables extension 1.0.0-4.3.8 - Tasks of the extension lacked permission checks.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149340",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:58.637Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-149340",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_198c38bcdbb17a2365177f86",
-      "title": "An out-of-bounds write vulnerability exists in the handling of TCP connections to the Telnet service that are terminated by a TCP reset (RST).",
-      "summary": "An out-of-bounds write vulnerability exists in the handling of TCP connections to the Telnet service that are terminated by a TCP reset (RST). When the Telnet service is enabled, an unauthenticated remote attacker with network access to it can repeatedly open connections to the service and reset them. Whether this causes a failure depends on the runtime memory state of the device, which the attacker cannot control. When the failure occurs, the device becomes entirely unresponsive and remains so until it is power cycled. This vulnerability impacts availability only.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149296",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:55.487Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-149296",
-      "cwes": [
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8f2d68ecbcbe4ca3b0ea4827",
-      "title": "A CLI command authorization RBAC vulnerability was discovered in Nokia SR Linux in versions earlier than 26.7.3, 25.10.6 and 24.10.9.",
-      "summary": "A CLI command authorization RBAC vulnerability was discovered in Nokia SR Linux in versions earlier than 26.7.3, 25.10.6 and 24.10.9. SR Linux has several commands which are only available in the CLI. An authenticated user with access to the CLI or JSON-RPC interface can execute unauthorized CLI-only commands by creating an alias to them or by entering them and then using command history to recall them.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149288",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:55.370Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-149288",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5c18e5fdd80572d9df5a0332",
-      "title": "### Summary Three parsing paths in `MultipartParser` and `QuerystringParser` processed crafted input one byte at a time in Python at roughly 100-340x the per-byte CPU cost of a normal upload, without…",
-      "summary": "### Summary Three parsing paths in `MultipartParser` and `QuerystringParser` processed crafted input one byte at a time in Python at roughly 100-340x the per-byte CPU cost of a normal upload, without triggering field-count or part-size limits. An unauthenticated attacker sending sustained multipart or URL-encoded requests (roughly 3-6 MB/s per worker core) can occupy synchronous parsing loops and stall ASGI workers. ### Details In `python_multipart/multipart.py`: 1. **Multipart boundary transport padding (`BOUNDARY_PADDING`, introduced in `0.0.34`):** Contiguous spaces and tabs after a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149228",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:55.157Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-149228",
-      "cwes": [
-        "CWE-400",
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_6e086d7577c77d52ddd5c635",
-      "title": "Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or ZooKeeper.",
-      "summary": "Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or ZooKeeper. The broker SQL routing debug endpoints can return routing metadata to callers without valid credentials or permission to access the target table. The metadata can include server instance identifiers and segment names. It is unknown whether earlier releases are affected. Users should upgrade to Apache Pinot 1.6.1, the first release that contains the fix. The fix was merged in Apache Pinot PR #20506 (commit 4b98b1e5bd) and backported in commit e798d0e1db.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149217",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:55.023Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-149217",
-      "cwes": [
-        "CWE-306",
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_761d78cb91efe737961599c8",
-      "title": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL request that uses one large variable value…",
-      "summary": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL request that uses one large variable value many times. Absinthe.Phase.Document.Variables converts each provided variable value into a Blueprint tree, and Absinthe.Phase.Document.Arguments.Normalize puts that tree at every use of the variable. About 20 later phases walk every copy, so a value of n nodes that is used k times costs n times k in each phase. The value does not need to fit its type, because validation refuses it only at the end.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149194",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:54.767Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-149194",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7a459ad1d3a2728686fd693e",
-      "title": "Missing Authorization vulnerability in WPTasty Business Directory business-directory-plugin allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Business…",
-      "summary": "Missing Authorization vulnerability in WPTasty Business Directory business-directory-plugin allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Business Directory: from n/a before 6.4.32.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148757",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:54.440Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-148757",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_016896608f4dd9776d92cfb4",
-      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Winwar Medi Peppol Plugged peppol-plugged allows Stored XSS.This issue affects Peppol Plugged:…",
-      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Winwar Medi Peppol Plugged peppol-plugged allows Stored XSS.This issue affects Peppol Plugged: from n/a before 1.6.1.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148741",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:54.203Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-148741",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3526c296827815de05471414",
-      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Melapress MelaPress Login Security melapress-login-security allows Stored XSS.This issue affects…",
-      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Melapress MelaPress Login Security melapress-login-security allows Stored XSS.This issue affects MelaPress Login Security: from n/a before 2.5.0.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148737",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:53.980Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-148737",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a4866e599a749767e150fa48",
-      "title": "Apache Pinot 0.10.0 through 1.6.0 allows some direct single-stage server gRPC queries to invoke Groovy even when the broker or table query policy disables it.",
-      "summary": "Apache Pinot 0.10.0 through 1.6.0 allows some direct single-stage server gRPC queries to invoke Groovy even when the broker or table query policy disables it. This affects deployments where a client can reach the server query listener and satisfy any applicable transport and table access controls. Supplied Groovy can execute in the server process. The upstream fix enforces the policy at the server listener and rejects these queries at gRPC brokers before dispatch. Users should upgrade to Apache Pinot 1.6.1, the first release containing the fix.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148701",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:53.850Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-148701",
-      "cwes": [
-        "CWE-693"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7efa4f93f2c0926afa264b9d",
-      "title": "Incorrect authorization in the Apache Pinot single-stage query engine can disclose rows excluded by policies on physical tables behind a logical table.",
-      "summary": "Incorrect authorization in the Apache Pinot single-stage query engine can disclose rows excluded by policies on physical tables behind a logical table. This requires an authenticated caller with READ access to the backing tables, a configured logical table, and broker row and column authorization enabled with an applicable row policy. The affected Apache Pinot versions are 1.4.0 through 1.6.0 inclusive. The fix merged upstream in Apache Pinot pull request #20422. Apache Pinot 1.6.1 is the first fixed release. It includes backport 03e9851433 and the Helix instance-capability prerequisite from…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148700",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:53.730Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-148700",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b982342db53759574ecbeefa",
-      "title": "GroupSession provided by Japan Total System Co.,Ltd.",
-      "summary": "GroupSession provided by Japan Total System Co.,Ltd. contains an unsafe reflection vulnerability, which may allow an authenticated attacker to create an arbitrary file or execute an arbitrary command on the server by sending a crafted request.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148246",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:53.520Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-148246",
-      "cwes": [
-        "CWE-470"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_62e6603ad2d82bb316a11cd9",
-      "title": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 5.17.3 via the 'import_file'…",
-      "summary": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 5.17.3 via the 'import_file' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information. The host blocklist introduced in version 5.17.1 to prevent SSRF via private IP ranges is bypassed by supplying a protocol-relative path such as //etc/passwd, because wp_parse_url() parses the first path segment as the host, which is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147781",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:53.263Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-147781",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_318c1f81848e71332f0fa3b1",
-      "title": "The Avada (Fusion) Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'first_name' parameter in all versions up to, and including, 3.17.1 due to insufficient input…",
-      "summary": "The Avada (Fusion) Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'first_name' parameter in all versions up to, and including, 3.17.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with Subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires an administrator to have published an Avada layout that renders a user's first_name field via User Meta Dynamic Data on a publicly accessible page such as an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147726",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:53.033Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-147726",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_310078f5900bc6a9b335f6ba",
-      "title": "A flaw was found in Wasmtime's Cranelift code generator component.",
-      "summary": "A flaw was found in Wasmtime's Cranelift code generator component. An attacker could exploit an overflow vulnerability in jump offset calculations when processing code near extreme memory boundaries. This flaw allows an attacker to cause memory corruption, potentially leading to arbitrary code execution or a denial of service (DoS).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147386",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:52.280Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-147386",
-      "cwes": [
-        "CWE-190"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9ae99c3ebe38cbdf9192846d",
-      "title": "A flaw was found in Wasmtime's Cranelift code generator.",
-      "summary": "A flaw was found in Wasmtime's Cranelift code generator. A remote attacker can exploit this vulnerability by providing a WebAssembly (Wasm) module containing unusually large function frames, which causes offset calculations for stack spillslots (temporary memory storage locations) to wrap around. This integer wrapping leads to memory corruption, potentially allowing the attacker to execute arbitrary code or cause a denial of service.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147383",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:52.020Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-147383",
-      "cwes": [
-        "CWE-197"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5dbf7bed8c894caa55202fa4",
-      "title": "Missing Authorization vulnerability in WPMU DEV SmartCrawl smartcrawl-seo allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects SmartCrawl: from n/a before 3.17.3.",
-      "summary": "Missing Authorization vulnerability in WPMU DEV SmartCrawl smartcrawl-seo allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects SmartCrawl: from n/a before 3.17.3.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147318",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:51.790Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-147318",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d02333769824dc5759823b92",
-      "title": "Improper Control of Generation of Code ('Code Injection') vulnerability in WP Media WP Rocket wp-rocket allows Code Injection.This issue affects WP Rocket: from n/a before 3.24.4.",
-      "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in WP Media WP Rocket wp-rocket allows Code Injection.This issue affects WP Rocket: from n/a before 3.24.4.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147313",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:51.577Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-147313",
-      "cwes": [
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_000ced4224b577b4985dfe8c",
-      "title": "In Wren:AM through 15.3.1, the /cdcservlet endpoint for cross-domain SSO (CDSSO) of policy agents returns, for a user with a session, a page that automatically posts an authentication response…",
-      "summary": "In Wren:AM through 15.3.1, the /cdcservlet endpoint for cross-domain SSO (CDSSO) of policy agents returns, for a user with a session, a page that automatically posts an authentication response containing the user's SSO token ID to the goto URL of the request. With unique SSO token cookies disabled (com.sun.identity.enableUniqueSSOTokenCookie=false, the default), the server did not check that the goto URL belongs to a registered agent, so an unauthenticated attacker who gets a user to open a crafted link receives the user's SSO token ID and can take over the session, including an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146980",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:51.373Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-146980",
-      "cwes": [
-        "CWE-201",
-        "CWE-601"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a3f9b08e831c6c5b93313163",
-      "title": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL document with many fragments that spread…",
-      "summary": "Inefficient Algorithmic Complexity vulnerability in absinthe-graphql absinthe allows an unauthenticated attacker to cause a denial of service via a GraphQL document with many fragments that spread each other. Absinthe.Phase.Document.Validation.NoFragmentCycles builds a :digraph of the fragment spreads and calls :digraph.get_cycle/2 once for every fragment in the document. Each call searches everything reachable from that fragment, so a chain of N fragments costs time cubic in N. When the fragments form a cycle, every fragment on it receives an error that names the whole cycle, so the error…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146746",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:51.103Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-146746",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_19c3224bf238baae8c1b5c78",
-      "title": "The Advanced Order Export For WooCommerce plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'display_name / account_display_name (external — WP core user-edit or…",
-      "summary": "The Advanced Order Export For WooCommerce plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'display_name / account_display_name (external — WP core user-edit or WooCommerce save_account_details)' parameter in all versions up to, and including, 4.1.4 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The server-side esc_html() encoding is rendered ineffective…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146673",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:50.857Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.4,
-      "cve": "CVE-2026-146673",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_773bcc2ef7e00529de8a14f2",
-      "title": "In Wren:AM before 15.3.2, the legacy remote SDK endpoint /jaxrpc, used by ssoadm and the client SDK, does not restrict some read operations to administrators.",
-      "summary": "In Wren:AM before 15.3.2, the legacy remote SDK endpoint /jaxrpc, used by ssoadm and the client SDK, does not restrict some read operations to administrators. Any user with a valid session can list the internal special accounts together with their stored password hashes (unsalted SHA-1); one of the internal accounts has full administrative rights and the installation sets its password to the amadmin password given during setup, so a weak password can be recovered offline and used to log in with administrative rights. The user can also read the service configuration of the server, including…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146485",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:50.320Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-146485",
-      "cwes": [
-        "CWE-200",
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_334d50448a1a90ec399978a1",
-      "title": "In Wren:AM before 15.3.2, the legacy JAX-RPC interface /jaxrpc/SMSObjectIF, used by the remote client SDK, has an operation validateServiceAttributes that takes the name of an attribute validator…",
-      "summary": "In Wren:AM before 15.3.2, the legacy JAX-RPC interface /jaxrpc/SMSObjectIF, used by the remote client SDK, has an operation validateServiceAttributes that takes the name of an attribute validator class and a set of values. The server did not check the SSO token sent with the request, loaded the named class with static initialization, and created an instance before it checked that the class is a ServiceAttributeValidator. An unauthenticated attacker can therefore make the server initialize any class on the server classpath and instantiate any class that has a public no-argument constructor,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145777",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:30.480Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-145777",
-      "cwes": [
-        "CWE-306",
-        "CWE-407",
-        "CWE-470"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5fbee00d3b8e5f2c1a05ef19",
-      "title": "In Wren:AM before 15.3.2, the legacy remote authentication endpoint /authservice accepts XML requests from the client SDK.",
-      "summary": "In Wren:AM before 15.3.2, the legacy remote authentication endpoint /authservice accepts XML requests from the client SDK. When it parses a SubmitRequirements request, AuthXMLUtils.createCustomCallback takes the class name of a custom callback from the request, loads the class with static initialization, and creates an instance before it checks that the class is a callback type. An unauthenticated attacker can therefore make the server initialize any class on the server classpath and instantiate any class that has a public no-argument constructor; the request needs only the identifier of an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145776",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:30.263Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-145776",
-      "cwes": [
-        "CWE-470"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_563a2a5becc7c1df306de495",
-      "title": "Apache Pinot 1.6.0 is confirmed affected by an authorization flaw in the broker when serving stored cursor results derived from LOOKUP dimension tables.",
-      "summary": "Apache Pinot 1.6.0 is confirmed affected by an authorization flaw in the broker when serving stored cursor results derived from LOOKUP dimension tables. A caller without permission to read a dimension table may receive stored results derived from that table. The fix records the LOOKUP dimension dependencies and rechecks authorization when stored cursor results are read. The fix merged to Apache Pinot master in PR #20459 on December 8, 2026. Apache Pinot 1.6.1 is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145482",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-17T15:23:28.880Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-145482",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -27585,6 +27586,6 @@
         "items": 10
       }
     },
-    "durationMs": 10646
+    "durationMs": 11766
   }
 }
