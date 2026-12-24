@@ -1,8 +1,74 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:55:18.435Z",
+  "generatedAt": "2026-12-24T08:31:45.250Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_655b335ae05ec5dec404657a",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with…",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-24T06:32:03.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d0bab5491f1002c10999ba52",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on…",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "source": "securityweek",
+      "sourceName": "SecurityWeek",
+      "sources": [
+        "securityweek"
+      ],
+      "kind": "news",
+      "published": "2026-12-24T06:29:15.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5fffc47aba5e49179141c81c",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of…",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-24T05:48:28.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": true,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_8aa042e80ba3e3b1a6ba2317",
       "title": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
@@ -3188,28 +3254,6 @@
       "dueDate": null
     },
     {
-      "id": "sw_391be13624972e5d0c2a7bb8",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
-      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "source": "securityweek",
-      "sourceName": "SecurityWeek",
-      "sources": [
-        "securityweek"
-      ],
-      "kind": "news",
-      "published": "2026-12-22T12:26:58.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_d20246e93d03f34ccf5bc2f1",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
@@ -5018,50 +5062,6 @@
           "ecosystem": "go"
         }
       ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8bbde87724ca47505f86b4e5",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows…",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-21T12:29:54.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_388a74118cec60d3c9dff453",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API…",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-21T12:21:36.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -27029,6 +27029,6 @@
         "items": 10
       }
     },
-    "durationMs": 10512
+    "durationMs": 11599
   }
 }
