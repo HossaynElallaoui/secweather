@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T21:05:23.513Z",
+  "generatedAt": "2026-12-25T01:17:05.695Z",
   "itemCount": 1000,
   "items": [
     {
@@ -3316,6 +3316,1765 @@
       "cvss": null,
       "cve": null,
       "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_91a47322305385f66d3a03d0",
+      "title": "A vulnerability has been found in macrozheng mall up to dcaa93b3150352e5044708d7211b5bed0af4509f.",
+      "summary": "A vulnerability has been found in macrozheng mall up to dcaa93b3150352e5044708d7211b5bed0af4509f. Affected is the function validateToken of the file JwtTokenUtil.java of the component Jwt Authentication Token Validation. Such manipulation leads to session expiration. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156894",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:23.363Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-156894",
+      "cwes": [
+        "CWE-613"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6d74869b4756f1b4c234b8ea",
+      "title": "A flaw has been found in Devbigkelly Bagisto-Stripe-Payment-Gateway 0.01/0.02.",
+      "summary": "A flaw has been found in Devbigkelly Bagisto-Stripe-Payment-Gateway 0.01/0.02. This impacts the function Success of the file src/Http/Controllers/StripeController.php of the component Success Callback. This manipulation causes insufficient verification of data authenticity. The attack may be initiated remotely. The exploit has been published and may be used. Patch name: 2b19a575c22d602afaeaf66b5cabfb498a56daf6. It is recommended to apply a patch to fix this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156893",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:23.067Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156893",
+      "cwes": [
+        "CWE-345"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c61ce0ecd9c031136a2a7eeb",
+      "title": "A vulnerability was detected in wontonee Bagisto-Stripe-Payment-Gateway up to 3.0.2.",
+      "summary": "A vulnerability was detected in wontonee Bagisto-Stripe-Payment-Gateway up to 3.0.2. This affects the function Success of the file src/Http/Controllers/StripeController.php of the component Stripe Payment Success Callback. The manipulation results in insufficient verification of data authenticity. The attack can be launched remotely. The exploit is now public and may be used. Upgrading to version 3.0.3 mitigates this issue. The patch is identified as 1aadcfedfa6090505569702be1c53d41d5aac2f3. The affected component should be upgraded.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156892",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:22.773Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156892",
+      "cwes": [
+        "CWE-345"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_64a668b8177a317081837dd3",
+      "title": "A flaw has been found in D-Link DCS-933L 1.14.11.",
+      "summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:22.483Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-156354",
+      "cwes": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4f25159d93abb1319ae14b5b",
+      "title": "A security flaw has been discovered in TOTOLINK X6000R 9.4.0cu.1360_B20241207.",
+      "summary": "A security flaw has been discovered in TOTOLINK X6000R 9.4.0cu.1360_B20241207. This affects the function setVpnAccountCfg of the file /cgi-bin/cstecgi.cgi. The manipulation results in stack-based buffer overflow. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156351",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:22.203Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156351",
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fe11b189ec86f24da9d5ced8",
+      "title": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104.",
+      "summary": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiAclAddConfig in the library /lib/cste_modules/wireless.so. The manipulation of the argument Comment results in out-of-bounds write. It is possible to launch the attack remotely. The exploit has been made public and could be used.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156348",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:21.923Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156348",
+      "cwes": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d512c6b1bef48655b514fa6b",
+      "title": "A vulnerability was detected in RT-Thread up to 5.3.0.",
+      "summary": "A vulnerability was detected in RT-Thread up to 5.3.0. This issue affects the function ptyfs_unregister_pts of the file components/dfs/dfs_v2/filesystems/ptyfs/ptyfs.c of the component Ptyfs Filesystem Driver. Performing a manipulation results in memory leak. The attack requires a local approach. The exploit is now public and may be used. The patch is named 7c974b59fdc258afbdb19c378f250bcd95511537. To fix this issue, it is recommended to deploy a patch.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156345",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:21.627Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 1.9,
+      "cve": "CVE-2026-156345",
+      "cwes": [
+        "CWE-401",
+        "CWE-404"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6796f336aee1468434ef057e",
+      "title": "A security flaw has been discovered in RT-Thread up to 5.3.0.",
+      "summary": "A security flaw has been discovered in RT-Thread up to 5.3.0. Affected by this issue is the function _long_handle_second of the file components/utilities/rt-link/src/rtlink.c of the component rt-link. The manipulation results in out-of-bounds write. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. The patch is identified as e69e6620322f3394f7da5c56ebfcfed408669efb. Applying a patch is advised to resolve this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156342",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:21.317Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156342",
+      "cwes": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f153eeede7215cd1249c7f64",
+      "title": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104.",
+      "summary": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack-based buffer overflow. The attack can be initiated remotely. The exploit has been made public and could be used.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156339",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:21.017Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.5,
+      "cve": "CVE-2026-156339",
+      "cwes": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ccf53aca1eac06fb19f1c60c",
+      "title": "A vulnerability was detected in SourceCodester Basic Hotel Online Reservation System 1.0.",
+      "summary": "A vulnerability was detected in SourceCodester Basic Hotel Online Reservation System 1.0. The affected element is an unknown function of the file add_query_reserve.php. The manipulation results in sql injection. The attack may be performed from remote. The exploit is now public and may be used.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156336",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:20.720Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156336",
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cbe69141bed846cb65c3f753",
+      "title": "A vulnerability was identified in Paymenter up to 1.6.1.",
+      "summary": "A vulnerability was identified in Paymenter up to 1.6.1. The affected element is an unknown function of the file themes/default/views/home.blade.php of the component Home Page. Such manipulation leads to cross site scripting. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156279",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:20.410Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2,
+      "cve": "CVE-2026-156279",
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ea677c1a836718fd57df6eac",
+      "title": "A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.1.",
+      "summary": "A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.1. Affected by this issue is some unknown functionality of the file admin/includes/modules/orders_info_blocks.php of the component Track/Trace. Performing a manipulation of the argument parcel_id results in cross site scripting. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156276",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:20.130Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 1.9,
+      "cve": "CVE-2026-156276",
+      "cwes": [
+        "CWE-79",
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a8b4596c33234629e78a64f8",
+      "title": "A vulnerability was identified in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62.",
+      "summary": "A vulnerability was identified in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. This issue affects some unknown processing of the file menu_dine.php of the component Customer Lookup. Such manipulation of the argument cust_id leads to authorization bypass. The attack can be executed remotely. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156260",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:19.440Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156260",
+      "cwes": [
+        "CWE-285",
+        "CWE-639"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c475fabee17fb66cb7624f90",
+      "title": "A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62.",
+      "summary": "A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. Affected by this issue is some unknown functionality of the file delete_menu.php of the component Administrative Delete Handler. The manipulation leads to sql injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156257",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:19.150Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156257",
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fc378e5decbfa087a45eeb60",
+      "title": "Improper privilege management in the TeamViewer Remote, Tensor, and ONE Full Client and Host for Linux prior to version 15.85.6 allows a local unprivileged attacker to escalate privileges to root via…",
+      "summary": "Improper privilege management in the TeamViewer Remote, Tensor, and ONE Full Client and Host for Linux prior to version 15.85.6 allows a local unprivileged attacker to escalate privileges to root via an attacker-controlled D-Bus session address due to incomplete privilege dropping in the teamviewerd service.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154959",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:12.647Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.8,
+      "cve": "CVE-2026-154959",
+      "cwes": [
+        "CWE-250"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f2ccba395480608ab1ea2bd8",
+      "title": "Missing signature verification of the crashpad_handler.exe helper executable in the TeamViewer Full Client and Host for Windows of TeamViewer Remote, Tensor and ONE prior to version 15.85.6 may allow…",
+      "summary": "Missing signature verification of the crashpad_handler.exe helper executable in the TeamViewer Full Client and Host for Windows of TeamViewer Remote, Tensor and ONE prior to version 15.85.6 may allow a local, low-privileged attacker to escalate privileges. Exploitation requires placing a malicious executable in an attacker-writable custom installation directory before installation and having it subsequently launched by an elevated TeamViewer process.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154958",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:12.450Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7,
+      "cve": "CVE-2026-154958",
+      "cwes": [
+        "CWE-347"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_709ecfb4ad279028cfa02ff3",
+      "title": "SyliusGridBundle is vulnerable to SQL injection in its Doctrine DBAL grid driver.",
+      "summary": "SyliusGridBundle is vulnerable to SQL injection in its Doctrine DBAL grid driver. The driver builds IN and NOT IN conditions by putting filter values from the request directly into the SQL text instead of binding them as parameters. An attacker who can open a grid using this driver (or anyone, if such a grid is on a page that needs no sign-in) can change the SQL query with a crafted request and read data from any table the database user can access; where the database allows multiple statements, they can also modify or delete data or run expensive queries. Only applications that define their…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151215",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:11.957Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.7,
+      "cve": "CVE-2026-151215",
+      "cwes": [
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3570dbbe41a722027289f4c0",
+      "title": "Sylius Mollie Plugin is vulnerable to Authorization Bypass in its complete-payment shop route.",
+      "summary": "Sylius Mollie Plugin is vulnerable to Authorization Bypass in its complete-payment shop route. It takes order's database id from the query string and performs no authentication, session, or CSRF checks. An unauthenticated remote attacker can query this route and enumerate order ids to trigger the payment return flow for any order. This reveals the order's tokenValue, which the attacker can use to view the order number, total, and the customer's email address, name, and phone number. If the id belongs to a cart at the last checkout step, the same request places it as an unpaid order, causing…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151214",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:11.793Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-151214",
+      "cwes": [
+        "CWE-639"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_690e66a982a3175d32b80a45",
+      "title": "Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization flow.",
+      "summary": "Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization flow. The public OAuth Dynamic Client Registration endpoint accepts any HTTPS redirect URI without validation. An unauthenticated attacker can register a client with a redirect URI under their control and get an administrator with the ROLE_API_ACCESS role into opening an authorization link and approving it. The attacker then receives the authorization code and can exchange it for access and refresh tokens that act as that administrator, gaining read and write access to the Admin API. This issue was fixed…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151213",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:11.653Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.4,
+      "cve": "CVE-2026-151213",
+      "cwes": [
+        "CWE-601"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_335d69521304fa44fac2d65a",
+      "title": "Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel.",
+      "summary": "Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel. The plugin allows MCP clients to register themselves but the redirect URIs submitted at registration are stored without validation. An unauthenticated attacker can register a client with a javascript: redirect URI and get a signed-in administrator to open that client's authorization link on the shop's domain, causing the script to execute in the administrator's session in the administration panel, where it can perform any action available to the administrator, including creating another…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151212",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:11.500Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.1,
+      "cve": "CVE-2026-151212",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e960ea607b4b9a50c6c42687",
+      "title": "Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint.",
+      "summary": "Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint. The plugin builds the Sylius Shop API address from the Host header of incoming requests and follows returned image URLs without restricting the destination. An unauthenticated remote attacker can make the server send requests to a destination of their choice and read the responses, leading to disclosure of information from internal systems. With the default settings the attacker chooses the port on local host names (localhost, 127.0.0.1, [::1]). When the allowed hosts check is disabled or a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151211",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:11.330Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.7,
+      "cve": "CVE-2026-151211",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c3cd0c4c25b1c48caed1e9df",
+      "title": "A flaw was found in QEMU's virtio-pci implementation.",
+      "summary": "A flaw was found in QEMU's virtio-pci implementation. Virtio writes guest-chosen data to guest-chosen addresses as part of normal completion: writable descriptors are written back and the used ring is updated. A privileged guest can point either at the Slot Control register of the PCIe root port the device sits behind; with native hot-unplug, QEMU unrealizes the device synchronously from inside the code still servicing it, and the completion path then uses freed state, resulting in a use-after-free.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148665",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:11.093Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.8,
+      "cve": "CVE-2026-148665",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_673956bb4c9e8d64b57a9e37",
+      "title": "Improper application of resource allocation limiting HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service via gzip compression.",
+      "summary": "Improper application of resource allocation limiting HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service via gzip compression. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147205",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:10.947Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.6,
+      "cve": "CVE-2026-147205",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f2e79d69cef8532bfca8589e",
+      "title": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows a server admin to issue arbitrary operating system commands as the CouchDB user.",
+      "summary": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows a server admin to issue arbitrary operating system commands as the CouchDB user. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147198",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:10.787Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-147198",
+      "cwes": [
+        "CWE-20"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c454660c1799550301d05374",
+      "title": "Improper authorization in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause SSRF via replication.Users are recommended to upgrade to version…",
+      "summary": "Improper authorization in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause SSRF via replication.Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147197",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:10.640Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.7,
+      "cve": "CVE-2026-147197",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_91a928d7e9cfaf8737219e4d",
+      "title": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an authenticated attacker to cause a higher privileged user to make unintended requests.",
+      "summary": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an authenticated attacker to cause a higher privileged user to make unintended requests. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147196",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:10.210Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 1.8,
+      "cve": "CVE-2026-147196",
+      "cwes": [
+        "CWE-20"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f4f3c4a5d3db13428108cb3e",
+      "title": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service for authenticated users via memory…",
+      "summary": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service for authenticated users via memory exhaustion. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147195",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:09.493Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.2,
+      "cve": "CVE-2026-147195",
+      "cwes": [
+        "CWE-20"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_86c307043ece7364596876a0",
+      "title": "Improper authorization check in the _replicator database in Apache CouchDB 3.5.3 and below on all platforms allows an authenticated attacker to change the owner of a replication job they do not own.",
+      "summary": "Improper authorization check in the _replicator database in Apache CouchDB 3.5.3 and below on all platforms allows an authenticated attacker to change the owner of a replication job they do not own. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147194",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:09.210Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 0.6,
+      "cve": "CVE-2026-147194",
+      "cwes": [
+        "CWE-285"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_763e08890e6165cfd75b3f7a",
+      "title": "Unconditional use of config input in replicator in Apache CouchDB 3.5.3 and below on all platforms allows an authenticated attacker who can control DNS resolution to cause data exfiltration via…",
+      "summary": "Unconditional use of config input in replicator in Apache CouchDB 3.5.3 and below on all platforms allows an authenticated attacker who can control DNS resolution to cause data exfiltration via replication. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147182",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:09.007Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 1.9,
+      "cve": "CVE-2026-147182",
+      "cwes": [
+        "CWE-494"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3f946db7ccde8dd3546ef73c",
+      "title": "Sylius is vulnerable to Stored Cross-Site Scripting in the admin panel's taxon tree.",
+      "summary": "Sylius is vulnerable to Stored Cross-Site Scripting in the admin panel's taxon tree. A taxon name containing malicious HTML/JavaScript is improperly processed and injected into an HTML title attribute without neutralization. An authenticated administrator can create a taxon whose name contains a malicious payload. When another administrator interacts with the infected taxon tree element, the injected JavaScript executes in the context of the victim's administrator session, potentially enabling administrative operations on behalf of the logged-in victim. This issue was fixed in version 2.2.15…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144751",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:08.813Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.8,
+      "cve": "CVE-2026-144751",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_90f21ab4397572d23bec17a3",
+      "title": "A flaw was found in QEMU's e1000 network device.",
+      "summary": "A flaw was found in QEMU's e1000 network device. In PHY loopback mode a transmitted frame is received synchronously, and the receive path writes the payload to a guest-chosen address. A privileged guest can point the receive descriptor at the PCIe root port's Slot Control register, which unplugs and frees the e1000 device while the receive path is still running, resulting in a use-after-free.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144214",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:08.533Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.8,
+      "cve": "CVE-2026-144214",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_61b818298d20f255888043c9",
+      "title": "Improper scrubbing of sensitive data for design document function arguments in Apache CouchDB 3.5.3 and below on all platforms allows a database admin to read a proxy authorization secret.Users are…",
+      "summary": "Improper scrubbing of sensitive data for design document function arguments in Apache CouchDB 3.5.3 and below on all platforms allows a database admin to read a proxy authorization secret.Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141361",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:08.380Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 3.1,
+      "cve": "CVE-2026-141361",
+      "cwes": [
+        "CWE-212"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6bc800d60f29b2b969fd9573",
+      "title": "Server-Side request forgery (SSRF) vulnerability in Yordam Bilişim Teknoloji Dan.",
+      "summary": "Server-Side request forgery (SSRF) vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Server Side Request Forgery. This issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137824",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:08.183Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-137824",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_545899896f88dbce09258d08",
+      "title": "Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan.",
+      "summary": "Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Accessing Functionality Not Properly Constrained by ACLs. This issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137819",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:07.973Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-137819",
+      "cwes": [
+        "CWE-306"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e7b5f77655851f8bc00edede",
+      "title": "A flaw was found in QEMU's xHCI controller.",
+      "summary": "A flaw was found in QEMU's xHCI controller. A transfer completion write made by the controller itself — an MSI-X message or a DMA bounce-buffer write-back — can reach the Bridge Control register of the PCIe root port above it, triggering a secondary bus reset that runs synchronously inside the controller's own processing. The reset frees the endpoint and transfer state the interrupted code still uses, resulting in a use-after-free.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132203",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:07.707Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.8,
+      "cve": "CVE-2026-132203",
+      "cwes": [
+        "CWE-416"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7e679741c5191b878c3fa570",
+      "title": "A **heap-based buffer over-read** vulnerability has been found in the _svcctl_QueryServiceStatusEx function in srv_svcctl_nt.c of the svcctl service in the **Samba** package.",
+      "summary": "A **heap-based buffer over-read** vulnerability has been found in the _svcctl_QueryServiceStatusEx function in srv_svcctl_nt.c of the svcctl service in the **Samba** package. The server stores the service status in a short internal buffer, and the reply sends the full length the client requested from that buffer. A network attacker or user can connect to the server without an account and request the status of a built-in service. When that request asks for more than 36 bytes, up to 8192 bytes, the reply includes the service status and a limited amount of other memory from the process that…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125632",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:07.403Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-125632",
+      "cwes": [
+        "CWE-126"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6a54ca20d68bbd5fc5a4e516",
+      "title": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service for authenticated users via session login.",
+      "summary": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service for authenticated users via session login. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121605",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T13:19:05.927Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 0.5,
+      "cve": "CVE-2026-121605",
+      "cwes": [
+        "CWE-20"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d2bbdf4e6bf65e16757ad199",
+      "title": "Iguana before 1.2.0 contains an infinite loop vulnerability in yaml_skip_till() that allows remote attackers to hang parsing by supplying a '#' not preceded by a space.",
+      "summary": "Iguana before 1.2.0 contains an infinite loop vulnerability in yaml_skip_till() that allows remote attackers to hang parsing by supplying a '#' not preceded by a space. Attackers can submit crafted YAML such as 'm#sg: 1' to applications using iguana::from_yaml() to spin the parsing thread at 100% CPU, causing denial of service.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157255",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:25.047Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-157255",
+      "cwes": [
+        "CWE-835"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1a35bbbd94ebe825229b0251",
+      "title": "Horusdemodlib before 0.6.0 contains an out-of-bounds read vulnerability in fsk_demod_core() in src/fsk.c that allows nearby attackers to read stack memory via an unchecked eye diagram trace index.",
+      "summary": "Horusdemodlib before 0.6.0 contains an out-of-bounds read vulnerability in fsk_demod_core() in src/fsk.c that allows nearby attackers to read stack memory via an unchecked eye diagram trace index. Attackers within radio range can transmit a crafted FSK signal that skews the symbol timing estimate, crashing receivers using horus_demod or HorusLib.demodulate().",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157254",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:24.550Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-157254",
+      "cwes": [
+        "CWE-125"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b8e8980aca59f0ba81e49ca4",
+      "title": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads.",
+      "summary": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte arg buffers to crash the daemon or potentially execute code.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157253",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:24.340Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-157253",
+      "cwes": [
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f5bc1418e0f2efc8f8c2205b",
+      "title": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads.",
+      "summary": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-byte buffers to crash the daemon or potentially execute code.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157252",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:24.143Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-157252",
+      "cwes": [
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b1cda3c3dce70ebfc022392f",
+      "title": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads.",
+      "summary": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads. Attackers can send overlong whitespace-free command names or arguments to the rigctld TCP port before password checks to crash the daemon or execute code.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157251",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:23.943Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-157251",
+      "cwes": [
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_321726816a80963fba9ced75",
+      "title": "OpenPrinting libppd through 2.1.1 contains a stack-based buffer under-read vulnerability in ppdCacheCreateWithPPD() that allows attackers to crash processes via crafted PPD files.",
+      "summary": "OpenPrinting libppd through 2.1.1 contains a stack-based buffer under-read vulnerability in ppdCacheCreateWithPPD() that allows attackers to crash processes via crafted PPD files. Attackers can declare an out-of-range custom maximum page size so pwgFormatSizeName() leaves pwg_keyword empty, triggering an out-of-bounds read and NULL dereference that crashes cups-filters print filters.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157250",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:23.720Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.8,
+      "cve": "CVE-2026-157250",
+      "cwes": [
+        "CWE-127"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9d86026d4e3744e9e6a85f8e",
+      "title": "OpenPrinting libppd through 2.1.1 contains a divide-by-zero vulnerability in ppdCacheAssignPresets() that allows attackers to crash processes by supplying crafted PPD resolution values.",
+      "summary": "OpenPrinting libppd through 2.1.1 contains a divide-by-zero vulnerability in ppdCacheAssignPresets() that allows attackers to crash processes by supplying crafted PPD resolution values. Attackers can specify 65536x65536 dpi resolutions so 32-bit pixel counts wrap to zero, triggering SIGFPE in cups-filters print filters and causing denial of service.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157249",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:23.457Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.8,
+      "cve": "CVE-2026-157249",
+      "cwes": [
+        "CWE-369"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8e86a6a3b3181f0116c1c8dc",
+      "title": "A flaw was found in ImageMagick.",
+      "summary": "A flaw was found in ImageMagick. This issue is an incomplete fix for CVE-2026-116149. A prior remediation for a stack-based buffer overflow in the handling of bzip2 compressed images did not include the prerequisite error-recording logic required for the status guard to take effect. As a result, crafted bzip2-compressed images can still overwrite stack memory during decoding, leading to memory corruption or a Denial of Service (DoS).",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157208",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:23.253Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.8,
+      "cve": "CVE-2026-157208",
+      "cwes": [
+        "CWE-119"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c4f27fd273c3cfff940a5d06",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Stored XSS.This issue…",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Stored XSS.This issue affects Nexter Blocks: from n/a before 5.0.19.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157184",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:23.060Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-157184",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_471f43779e0eeff8ef1b141f",
+      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Code Injection.This issue…",
+      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Code Injection.This issue affects Nexter Blocks: from n/a before 5.0.19.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157183",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:22.853Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-157183",
+      "cwes": [
+        "CWE-80"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a2265184576b172d345d03e4",
+      "title": "A security vulnerability has been detected in pig-mesh Pig up to 4.2.0.",
+      "summary": "A security vulnerability has been detected in pig-mesh Pig up to 4.2.0. This affects the function handleApiKeyToken of the file PigCustomOpaqueTokenIntrospector.java of the component pig-common-security. Such manipulation leads to use of less trusted source. The attack may be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156843",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:22.597Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-156843",
+      "cwes": [
+        "CWE-348"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e76a201284d54974dd3172e9",
+      "title": "A weakness has been identified in XIV4M FastDrop 0.1.0.",
+      "summary": "A weakness has been identified in XIV4M FastDrop 0.1.0. Affected by this issue is the function resolve_safe_path of the file fastdrop/server.py of the component HTTP API Endpoint. This manipulation of the argument path causes link following. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156842",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:22.327Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156842",
+      "cwes": [
+        "CWE-59"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_479d68f58d0a1e70c2ca3612",
+      "title": "A security flaw has been discovered in Setiawan007 Sistem Informasi Keuangan up to 7af88dc6eabcef587d7a5bc9bd68e1a349f25a40.",
+      "summary": "A security flaw has been discovered in Setiawan007 Sistem Informasi Keuangan up to 7af88dc6eabcef587d7a5bc9bd68e1a349f25a40. Affected by this vulnerability is an unknown functionality of the file periksa_login.php. The manipulation of the argument Username results in sql injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156841",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:22.047Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156841",
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6c141bbbd51fd3dbddcace37",
+      "title": "A vulnerability was identified in CardForest key-path up to 0.3.2.",
+      "summary": "A vulnerability was identified in CardForest key-path up to 0.3.2. Affected is the function compiledGetValueFromFn of the file index.js. The manipulation of the argument pathString leads to code injection. The attack can be initiated remotely. The complexity of an attack is rather high. The exploitability is told to be difficult. The exploit is publicly available and might be used. Upgrading to version 0.4.0 is able to address this issue. The identifier of the patch is 422b677ab898d8ca2dff7378fd7aaf2092271177. Upgrading the affected component is advised.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156840",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:21.770Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.9,
+      "cve": "CVE-2026-156840",
+      "cwes": [
+        "CWE-74",
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5333177f84f18c6c59161bc0",
+      "title": "A security vulnerability has been detected in sgl-project SGLang up to 1.0.0.",
+      "summary": "A security vulnerability has been detected in sgl-project SGLang up to 1.0.0. Affected by this vulnerability is the function build_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/openai/utils.py. The manipulation of the argument Profile leads to allocation of resources. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 1.0.1 addresses this issue. The identifier of the patch is 58859cd81a40909faa7fdf85aa1ac00dbbb32d3b. It is recommended to upgrade the affected component.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156352",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:21.107Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-156352",
+      "cwes": [
+        "CWE-400",
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_48999adcf6218a0f1e0f01eb",
+      "title": "Joomla Extension - kubik-rubik.de - Path traversal in image deletion allows unauthenticated file deletion in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The entry save deleted the file named…",
+      "summary": "Joomla Extension - kubik-rubik.de - Path traversal in image deletion allows unauthenticated file deletion in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The entry save deleted the file named in a request parameter below the image folder of the extension without restricting the path and without comparing it with the image stored for the entry. On sites where the image folder exists, this allowed users who may add entries, by default unauthenticated visitors, to delete files outside that folder. Fixed in version 6.1.1.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154712",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.983Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-154712",
+      "cwes": [
+        "CWE-23"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d385eba554962d5649eb8368",
+      "title": "Joomla Extension - kubik-rubik.de - Denial of service via malformed email BBCode in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The email BBCode handler did not handle values without an @…",
+      "summary": "Joomla Extension - kubik-rubik.de - Denial of service via malformed email BBCode in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The email BBCode handler did not handle values without an @ character, which caused an uncaught exception while the entry list was rendered. This allowed users who may add entries, by default unauthenticated visitors, to make the guestbook page return an error for all visitors until the entry is removed. Fixed in version 6.1.1.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154711",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.863Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-154711",
+      "cwes": [
+        "CWE-248"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_09367f8da49171fe9890fa84",
+      "title": "Joomla Extension - kubik-rubik.de - CSRF in frontend moderation tasks in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The frontend remove and publish tasks did not check a request token.",
+      "summary": "Joomla Extension - kubik-rubik.de - CSRF in frontend moderation tasks in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The frontend remove and publish tasks did not check a request token. This allowed an attacker to delete, publish or unpublish entries by getting a logged-in moderator to open a crafted link. Fixed in version 6.1.1.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154710",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.743Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.1,
+      "cve": "CVE-2026-154710",
+      "cwes": [
+        "CWE-352"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5ff48045e080a25397f914c2",
+      "title": "Joomla Extension - kubik-rubik.de - Missing authorization in entry form discloses unpublished entries and hidden email addresses in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The add task…",
+      "summary": "Joomla Extension - kubik-rubik.de - Missing authorization in entry form discloses unpublished entries and hidden email addresses in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The add task checked the permissions for one request parameter while the model loaded the entry from the hash parameter and pre-filled the form with it. This allowed unauthenticated visitors to read unpublished entries and logged-in users to read email addresses that authors chose not to show. Fixed in version 6.1.1.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154709",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.627Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-154709",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2172fe26329e084822c290ed",
+      "title": "Joomla Extension - kubik-rubik.de - Authorization bypass allows unauthenticated modification of arbitrary guestbook entries in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The save task used…",
+      "summary": "Joomla Extension - kubik-rubik.de - Authorization bypass allows unauthenticated modification of arbitrary guestbook entries in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The save task used an integer-cast entry id for the permission check but passed the raw request value to the database, and accepted server-controlled fields from the request. This allowed users who may add entries, by default unauthenticated visitors, to overwrite other entries, add a forged administrator comment and change the published state. Fixed in version 6.1.1.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154708",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.507Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-154708",
+      "cwes": [
+        "CWE-639"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7c97caaa716f224f384b9d38",
+      "title": "Improper Input Validation vulnerability in Apache NimBLE controller in the central role.",
+      "summary": "Improper Input Validation vulnerability in Apache NimBLE controller in the central role. The controller answered an LL_PAUSE_ENC_RSP PDU that it did not request and, during key refresh, accepted other PDUs after LL_PAUSE_ENC_RSP was received, which could schedule an encryption restart while no encryption procedure was in progress. It also stored the parameters of a received LL_CONNECTION_PARAM_REQ before validating them, so a request rejected later could change a connection update that was already queued, including setting the connection interval to 0. A connected peer could trigger an…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151692",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.387Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-151692",
+      "cwes": [
+        "CWE-20",
+        "CWE-617",
+        "CWE-835"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_371a2ed951d04bca2f6d509a",
+      "title": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).",
+      "summary": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS). The broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125428",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.250Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-125428",
+      "cwes": [
+        "CWE-20",
+        "CWE-125",
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1e94c52c60f40c3a77093160",
+      "title": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json).",
+      "summary": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled data past a buffer on the stack, leading to memory corruption, code execution or denial of service. This issue affects applications that use the JSON decoder to process untrusted input. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125427",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.137Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-125427",
+      "cwes": [
+        "CWE-121"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_226269d967703a826933b077",
+      "title": "Improper Input Validation vulnerability in Apache Mynewt TinyUSB mass storage drivers (msc_flash and msc_fat_view).",
+      "summary": "Improper Input Validation vulnerability in Apache Mynewt TinyUSB mass storage drivers (msc_flash and msc_fat_view). The mass storage flash driver did not check the logical block address of READ10 and WRITE10 commands against the exported flash area, computed flash addresses with 32-bit arithmetic, and erased whole flash sectors, including flash outside of the exported area, when writing a single block. The FAT view driver parsed long file name entries, FAT chains and root directory entries written by the host without checking the size of fixed size buffers, and did not handle transfers that…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125426",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:20.007Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.6,
+      "cve": "CVE-2026-125426",
+      "cwes": [
+        "CWE-20",
+        "CWE-129",
+        "CWE-787",
+        "CWE-835"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6991a5075043b682c58cebd8",
+      "title": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning.",
+      "summary": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning. The Total Length field of a received PB-ADV Transaction Start PDU was not validated against the receive buffer size, the received segment and the number of segments, a PB-ADV Transaction Continuation PDU with segment index 0 was accepted before Transaction Start was received, and buffers allocated for sending provisioning PDUs were never freed. A nearby unauthenticated device could make an unprovisioned device read beyond the PB-ADV receive buffer or write before it, use the provisioning acknowledgement as…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125425",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:19.887Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.1,
+      "cve": "CVE-2026-125425",
+      "cwes": [
+        "CWE-20",
+        "CWE-125",
+        "CWE-401",
+        "CWE-787"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_514bd1dd0783ac36bddd1eb9",
+      "title": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT).",
+      "summary": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being established had no channel assigned. A connected peer disconnecting an EATT channel while such an event was pending, or not responding to the L2CAP Credit Based Connection Request, could cause a use after free and a double free of buffers, or a NULL pointer dereference when a GATT…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:19.760Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-125422",
+      "cwes": [
+        "CWE-415",
+        "CWE-416",
+        "CWE-476"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c9981cf1e9f2d2cf938b972d",
+      "title": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server.",
+      "summary": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server. The host leaked a buffer for every malformed ATT Multiple Handle Value Notification. A connected, unauthenticated peer could exhaust the shared buffer pool, stopping communication on all connections (denial of service). This issue requires support for Multiple Handle Value Notifications (BLE_ATT_SVR_NOTIFY_MULTI, enabled by default with BLE_VERSION 52 or newer). This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125421",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:19.640Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-125421",
+      "cwes": [
+        "CWE-401"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0eb9d0fde2d688412669acf3",
+      "title": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser.",
+      "summary": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser. An advertising data field with zero length caused an integer underflow of the field value length. A nearby unauthenticated advertiser could make host advertising data consumers read up to 255 bytes beyond the received data, exposing memory contents to the application. This issue requires the device to be scanning. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125420",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:19.517Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-125420",
+      "cwes": [
+        "CWE-125",
+        "CWE-191"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_410e53f3e806eca1aae0aaca",
+      "title": "Improper Authentication vulnerability in Apache NimBLE host security manager.",
+      "summary": "Improper Authentication vulnerability in Apache NimBLE host security manager. When initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not validate the identity address distributed by the peer. In addition, the host reported a received Pairing Failed PDU with the reserved reason 0 to the application as a successful encryption change. A malicious pairing peer could complete pairing without knowledge of the passkey or…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125417",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:19.387Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-125417",
+      "cwes": [
+        "CWE-287",
+        "CWE-303"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dd48450872d6668ef053ea56",
+      "title": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels.",
+      "summary": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels. The host did not validate channel identifiers received in an L2CAP Credit Based Reconfigure Request, did not check the channel when handling a Reconfigure Response, did not enforce credits on credit based channels, did not check that a buffer for the received SDU was available, and checked the length of SDU continuation frames incorrectly. A connected, unauthenticated peer could make the host overwrite the ATT MTU of a fixed channel and call a NULL callback, dereference a NULL pointer or receive data…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125416",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:19.233Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-125416",
+      "cwes": [
+        "CWE-20",
+        "CWE-130",
+        "CWE-476"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ee6f1ebfc26e76aace70525b",
+      "title": "Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn).",
+      "summary": "Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn). The TCP and UDP receive handlers copied chained packet buffers using the length of the first buffer for every element of the chain, reading beyond shorter buffers and exposing heap memory in data delivered to the application. The TCP receive handler also asserted when no buffers were available for received data. A remote network peer could cause disclosure of device memory or a device reset (denial of service). This issue requires the lwIP network stack to be used. This issue affects Apache Mynewt:…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125413",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:19.040Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-125413",
+      "cwes": [
+        "CWE-125",
+        "CWE-617"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6f3be62f90ff2d71971a6deb",
+      "title": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller.",
+      "summary": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bearer token to the attacker, enabling privilege escalation to cluster-admin with cluster-wide impact.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:18.833Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.9,
+      "cve": "CVE-2026-11599",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_14db78a366cab1b346058dc1",
+      "title": "Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs.",
+      "summary": "Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs. The controller did not check that the extended header length of a received extended advertising PDU covers all header fields indicated as present. A specially crafted PDU sent by a nearby unauthenticated device could cause the controller to read beyond the received data. When active scanning is used, some of those bytes could be transmitted over the air in a scan request. This issue requires extended advertising support to be enabled and the device to be scanning. This issue…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107760",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:18.707Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-107760",
+      "cwes": [
+        "CWE-125"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f9dae32cda47fd86befa8a26",
+      "title": "Reachable Assertion vulnerability in Apache NimBLE controller when synchronizing to periodic advertising.",
+      "summary": "Reachable Assertion vulnerability in Apache NimBLE controller when synchronizing to periodic advertising. The controller did not validate the channel map received in SyncInfo, either in an extended advertising PDU or in a Periodic Advertising Sync Transfer from a connected device, and stored the channel map received in a Channel Map Update Indication in periodic advertising data before validating it. It also left a chained PDU scheduled when the additional controller data of a periodic advertising PDU was invalid. A specially crafted PDU could trigger an assertion, resulting in a device reset…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107749",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:18.593Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-107749",
+      "cwes": [
+        "CWE-617"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bc2f56bf52529e69b3393d84",
+      "title": "Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem.",
+      "summary": "Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem. The configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted configuration name in a mcumgr configuration read or write request, a shell command or stored configuration could overflow a stack buffer, leading to memory corruption or denial of service. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107235",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T12:19:18.473Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-107235",
+      "cwes": [
+        "CWE-121"
+      ],
       "affected": [],
       "activelyExploited": false,
       "action": null,
@@ -24174,1757 +25933,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_5566437053d6da3c20c37f1e",
-      "title": "A weakness has been identified in D-Link DAP-2310 1.00_o772.",
-      "summary": "A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156216",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:32.590Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-156216",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3ce7d7c3ffd1a27d9b9de071",
-      "title": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2.",
-      "summary": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:32.313Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-156215",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_17fd4be55f3dfe6ba3886fde",
-      "title": "A vulnerability was identified in hejunhui DDXJ-CMS up to bdf054e7aeaae9d37395a9f9b2fa0275c267c5be.",
-      "summary": "A vulnerability was identified in hejunhui DDXJ-CMS up to bdf054e7aeaae9d37395a9f9b2fa0275c267c5be. This vulnerability affects the function cmsUserChangePasswordPOST of the file CmsController.java of the component User Management. The manipulation of the argument userId leads to incorrect authorization. The attack can be initiated remotely. The exploit is publicly available and might be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156214",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:32.047Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-156214",
-      "cwes": [
-        "CWE-285",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a85a1112597d81b03ba96ca4",
-      "title": "A vulnerability was determined in auntvt Timo 2.0.3.",
-      "summary": "A vulnerability was determined in auntvt Timo 2.0.3. This affects the function picture of the file admin/src/main/java/com/linln/admin/system/controller/UserController.java of the component System User Management. Executing a manipulation of the argument p can lead to path traversal. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. The project was informed of the problem early through an issue report but has not responded yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156213",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:31.773Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-156213",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b12b6886858116b9d33321ab",
-      "title": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024.",
-      "summary": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:31.483Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-156212",
-      "cwes": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a000fbed57527bc8e01e6d1e",
-      "title": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515.",
-      "summary": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:31.110Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-156211",
-      "cwes": [
-        "CWE-287"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a57e55c129e9c301de5f16ed",
-      "title": "A vulnerability has been found in jorisvink kore up to 4.3.0.",
-      "summary": "A vulnerability has been found in jorisvink kore up to 4.3.0. The impacted element is an unknown function of the file src/filemap.c of the component filemap_serve. Such manipulation leads to path traversal. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The name of the patch is f1715e81ac842429bf0413013557e3e819a49a68. It is best practice to apply a patch to resolve this issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156204",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:30.627Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-156204",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1922a01c6f1d26f4c408a42b",
-      "title": "A flaw has been found in jorisvink kore up to 4.3.0.",
-      "summary": "A flaw has been found in jorisvink kore up to 4.3.0. The affected element is the function worker_unlock of the file src/worker.c of the component Worker Process Management. This manipulation causes null pointer dereference. The attack is possible to be carried out remotely. The exploit has been published and may be used. Patch name: c7dccaa8e37c5adf45656a93653f4ee7423fb61d. Applying a patch is the recommended action to fix this issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156203",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:30.360Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-156203",
-      "cwes": [
-        "CWE-404",
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cb83e72c7f27f422303fed40",
-      "title": "A vulnerability was identified in AJenbo AGcms up to 1.1.5.",
-      "summary": "A vulnerability was identified in AJenbo AGcms up to 1.1.5. Affected by this issue is the function process of the file application/inc/Services/UploadHandler.php. Such manipulation leads to unrestricted upload. The attack can be launched remotely. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156202",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:30.093Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-156202",
-      "cwes": [
-        "CWE-284",
-        "CWE-434"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_567fc163800bd43d831a7dd9",
-      "title": "A vulnerability was determined in modified eCommerce Shopsoftware up to 3.3.0.",
-      "summary": "A vulnerability was determined in modified eCommerce Shopsoftware up to 3.3.0. Affected by this vulnerability is the function edit_cross_sell of the file admin/includes/classes/categories.php of the component Category Handler. This manipulation of the argument current_product_id causes sql injection. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 3.3.1 addresses this issue. Patch name: 5cb9d6e85d16208d6d388098dc8cb708f8c1c91c. It is advisable to upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156201",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:29.823Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2,
-      "cve": "CVE-2026-156201",
-      "cwes": [
-        "CWE-74",
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e6e56094a29269a3f5154784",
-      "title": "A vulnerability was found in modified eCommerce Shopsoftware up to 3.3.0.",
-      "summary": "A vulnerability was found in modified eCommerce Shopsoftware up to 3.3.0. Affected is the function xtc_draw_hidden_field of the file admin/paypal_webhook.php of the component Admin. The manipulation results in cross site scripting. It is possible to launch the attack remotely. The exploit has been made public and could be used. Upgrading to version 3.3.1 is able to address this issue. The patch is identified as a77c1d6b74935bfef818d9d709a6d2b695ff019f. Upgrading the affected component is advised.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156200",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:29.550Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-156200",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_81887480772def31896502a9",
-      "title": "A vulnerability has been found in SourceCodester PawMatch Pet Adoption Management System 1.0.",
-      "summary": "A vulnerability has been found in SourceCodester PawMatch Pet Adoption Management System 1.0. This impacts an unknown function of the file pets.php of the component Pet Management Admin Area. The manipulation of the argument Name leads to cross site scripting. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156199",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:29.253Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 1.9,
-      "cve": "CVE-2026-156199",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b77be1c0010d4c9aee08033c",
-      "title": "A flaw has been found in sslcommerz SSLCommerz-Opencart up to 3.0.2.",
-      "summary": "A flaw has been found in sslcommerz SSLCommerz-Opencart up to 3.0.2. This affects the function callback of the file catalog/controller/extension/payment/SSLCommerce.php of the component Payment Module Callback Handler. Executing a manipulation of the argument tran_id can lead to insufficient verification of data authenticity. The attack may be performed from remote. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156198",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:28.970Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-156198",
-      "cwes": [
-        "CWE-345"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ed143e32cb21b318b2027206",
-      "title": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506.",
-      "summary": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in os command injection. The attack is possible to be carried out remotely. The exploit is now public and may be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156197",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:28.680Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-156197",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_6bdd7286690b9f1d1b868deb",
-      "title": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610.",
-      "summary": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely. The exploit has been disclosed publicly and may be used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:28.300Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-156196",
-      "cwes": [
-        "CWE-287",
-        "CWE-306"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7f680bc1614ce0b7739ffb27",
-      "title": "A weakness has been identified in Symetrix Edge Audio DSP 1.79.",
-      "summary": "A weakness has been identified in Symetrix Edge Audio DSP 1.79. Impacted is the function IsUserAuthenticated of the component dialer_cgi. This manipulation of the argument File causes out-of-bounds write. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156193",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:27.923Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-156193",
-      "cwes": [
-        "CWE-119",
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e5afbcfb51527c2dce16e7fb",
-      "title": "ComfyUI-Manager 2.48.1 before 3.43.2 and 4.0 before 4.4.2 contains a missing authentication vulnerability in share_3rdparty.py routes that return saved sharing credentials.",
-      "summary": "ComfyUI-Manager 2.48.1 before 3.43.2 and 4.0 before 4.4.2 contains a missing authentication vulnerability in share_3rdparty.py routes that return saved sharing credentials. Unauthenticated attackers reaching an exposed ComfyUI server can request get_matrix_auth, youml/settings, get_openart_auth, or get_comfyworkflows_auth to read Matrix passwords and third-party API tokens.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156189",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:27.273Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-156189",
-      "cwes": [
-        "CWE-306"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_61f1c7a6fc597e5574d94743",
-      "title": "Dispatcharr 0.29.0 before 0.34.0 contains a server-side request forgery vulnerability in _fetch_remote_image because validate_outbound_http_url resolves hostnames separately from requests.get.",
-      "summary": "Dispatcharr 0.29.0 before 0.34.0 contains a server-side request forgery vulnerability in _fetch_remote_image because validate_outbound_http_url resolves hostnames separately from requests.get. Attackers controlling DNS for artwork URLs supplied via M3U or Xtream Codes providers can rebind to loopback or link-local addresses, reaching internal services like cloud metadata endpoints.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156188",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:26.867Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-156188",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cadb2c480a9fbf628e7d69ba",
-      "title": "Yaronf httpsign before 0.7.1 contains an integrity check validation bypass in WrapHandler and Client that skips Content-Digest body verification when components carry key or tr parameters.",
-      "summary": "Yaronf httpsign before 0.7.1 contains an integrity check validation bypass in WrapHandler and Client that skips Content-Digest body verification when components carry key or tr parameters. Attackers positioned between signer and verifier can replace the message body while forwarding original signature fields, causing verification to succeed over tampered content.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156187",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:26.657Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-156187",
-      "cwes": [
-        "CWE-354"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fa60ae05b97eefbb41d17334",
-      "title": "Kirby before 4.9.6 and 5.6.0 contains a missing authorization vulnerability in the files, pages and users Panel field value resolvers, which skip the isListable() access check.",
-      "summary": "Kirby before 4.9.6 and 5.6.0 contains a missing authorization vulnerability in the files, pages and users Panel field value resolvers, which skip the isListable() access check. Authenticated Panel users with update permission can write arbitrary model IDs into these fields to read titles, UUIDs, emails and tokenized file URLs of restricted models.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156186",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:26.420Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-156186",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ea07de346e0dc059e11d3a3e",
-      "title": "VoidAuth before 1.19.4 contains an observable response discrepancy vulnerability in the POST /api/public/send_password_reset handler that allows unauthenticated attackers to enumerate accounts.",
-      "summary": "VoidAuth before 1.19.4 contains an observable response discrepancy vulnerability in the POST /api/public/send_password_reset handler that allows unauthenticated attackers to enumerate accounts. Attackers can submit candidate usernames or emails and distinguish HTTP 404 from HTTP 200 emailSent responses to identify valid accounts.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156185",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:26.210Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-156185",
-      "cwes": [
-        "CWE-204"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9e66e2721dd86216cf17c57a",
-      "title": "Unstract before 0.207.0 uses a default INTERNAL_SERVICE_API_KEY that allows unauthenticated attackers to bypass authentication on internal API paths.",
-      "summary": "Unstract before 0.207.0 uses a default INTERNAL_SERVICE_API_KEY that allows unauthenticated attackers to bypass authentication on internal API paths. Attackers can send the default bearer token with any X-Organization-ID header to internal views like /internal/v1/api-deployments/ and read other tenants' records.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156184",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:26.010Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-156184",
-      "cwes": [
-        "CWE-1392"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8017a90db05170459fbcd91c",
-      "title": "pypdf through 7.4.2 contains an allocation without limits vulnerability that allows attackers to exhaust memory by caching decoded object streams, /ToUnicode CMaps and Type1 font programs in…",
-      "summary": "pypdf through 7.4.2 contains an allocation without limits vulnerability that allows attackers to exhaust memory by caching decoded object streams, /ToUnicode CMaps and Type1 font programs in decoded_self. Attackers can supply a small crafted PDF with many highly compressed streams to exhaust memory during parsing or text extraction, causing denial of service.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156183",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:25.793Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-156183",
-      "cwes": [
-        "CWE-770"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b199483d84d3e71d01253efd",
-      "title": "GNOME libxml2 through 2.15.4 contains a NULL pointer dereference vulnerability in xmlRegExecPushStringInternal() in xmlregexp.c that reads exec->inputStack before it is allocated.",
-      "summary": "GNOME libxml2 through 2.15.4 contains a NULL pointer dereference vulnerability in xmlRegExecPushStringInternal() in xmlregexp.c that reads exec->inputStack before it is allocated. Attackers who supply a pattern like a negated Unicode property class with fixed count to xmlRegexpCompile() and push strings via xmlRegExecPushString2() can crash the application, causing denial of service.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156182",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:25.587Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.8,
-      "cve": "CVE-2026-156182",
-      "cwes": [
-        "CWE-476"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e76873d453652189b343c8ef",
-      "title": "Laminar before 0.3.5 contains an incorrect authorization vulnerability that allows unauthenticated attackers to run client-supplied SQL fragments through the public shared evaluation endpoints.",
-      "summary": "Laminar before 0.3.5 contains an incorrect authorization vulnerability that allows unauthenticated attackers to run client-supplied SQL fragments through the public shared evaluation endpoints. Attackers holding a share link can inject SQL via columns[].sql, filterSql, or sortSql to read unshared evaluation datapoints, spans, and traces in the same project.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156142",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:21.080Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-156142",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f73f2505191c598c897170db",
-      "title": "Laminar before 0.3.5 contains an authorization bypass vulnerability that allows authenticated users to share private traces from other projects by supplying arbitrary trace UUIDs to the trace…",
-      "summary": "Laminar before 0.3.5 contains an authorization bypass vulnerability that allows authenticated users to share private traces from other projects by supplying arbitrary trace UUIDs to the trace visibility endpoint. Attackers who know a victim trace UUID can create a shared_traces marker in their own project and read browser session replay events containing page content and user interactions.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156124",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:50:18.907Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6,
-      "cve": "CVE-2026-156124",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e4a1115c4d834276d3238cf4",
-      "title": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, an authenticated subject with READ permission on any part of a Thing or Policy can stream the persisted modification events (history) of…",
-      "summary": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, an authenticated subject with READ permission on any part of a Thing or Policy can stream the persisted modification events (history) of that entity via the Ditto Protocol (WebSocket, connections), including values it may not read. The things and policies services only check READ permission on the resource path chosen by the requester in the subscription and do not filter the streamed events by the policy, so the requester receives all fields of the Thing including those on which READ is revoked, and the complete Policy including…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155502",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:49:43.757Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-155502",
-      "cwes": [
-        "CWE-204",
-        "CWE-862",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9dfc4f3bf58308c734043087",
-      "title": "In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to JavaScript payload mapping scripts of the connectivity service loads a module before…",
-      "summary": "In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to JavaScript payload mapping scripts of the connectivity service loads a module before checking whether it is located in the sandboxed module paths. A user who may create or test connections (by default, a user with DevOps credentials) can therefore make the connectivity service read any file it has access to (e.g. require(\"file:///etc/passwd\"), or absolute paths and \"..\" segments relative to a configured CommonJS module path) and send HTTP GET requests to any URL it can reach, including…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155500",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:49:43.600Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-155500",
-      "cwes": [
-        "CWE-73",
-        "CWE-209",
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_093cc712fb500fb7285156f6",
-      "title": "In Eclipse Ditto versions 3.9.0 to 3.9.11, changes of a policy do not take effect for policies importing it through a \"transitiveImports\" chain of more than three levels (e.g.",
-      "summary": "In Eclipse Ditto versions 3.9.0 to 3.9.11, changes of a policy do not take effect for policies importing it through a \"transitiveImports\" chain of more than three levels (e.g. A imports B, B imports C, C imports D, with the template entries in D). The policy enforcer cache of the things and policies services only invalidates the cached enforcers of the direct importers of a changed policy and of policies listing it in their own \"transitiveImports\". When a subject is removed from (or permissions are revoked in) the template policy D, Things and policies using policy A keep enforcing the old…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155137",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:49:25.857Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.3,
-      "cve": "CVE-2026-155137",
-      "cwes": [
-        "CWE-613",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0bb8993c5cd335b235757c74",
-      "title": "In the Eclipse iceoryx-gateway-dds repository (main), DDS->iceoryx data readers access the 4-element [EndianessString[]](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e21…",
-      "summary": "In the Eclipse iceoryx-gateway-dds repository (main), DDS->iceoryx data readers access the 4-element [EndianessString[]](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e217919d546371d4c9ccb2ad/include/iceoryx_dds/dds/iox_chunk_datagram_header.hpp#L37) with an index coming from the deserialized [IoxChunkDatagramHeader](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e217919d546371d4c9ccb2ad/include/iceoryx_dds/dds/iox_chunk_datagram_header.hpp#L43) without a range check. This can lead to a crash/minor info leak when the header originates…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154918",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:49:19.813Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-154918",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3c5e4501bb07cd81af339ae9",
-      "title": "In Eclipse Ditto versions 0.3.0-M2 to 3.8.16 and 3.9.0 to 3.9.11, retrieved parts of a Thing and, in versions 3.9.0 to 3.9.11, Thing events contain values the requester may not read.",
-      "summary": "In Eclipse Ditto versions 0.3.0-M2 to 3.8.16 and 3.9.0 to 3.9.11, retrieved parts of a Thing and, in versions 3.9.0 to 3.9.11, Thing events contain values the requester may not read. Retrieving a part of a Thing only requires READ permission on its path or on any path below it, and the things service filters the response afterwards, but it only filtered values that are JSON objects. Arrays were returned unfiltered, including the fields of JSON objects in them on which READ is revoked or not granted (e.g. \"password\" fields of all objects in an \"users\" array, if READ is granted on the Thing and…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152786",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:47:57.720Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-152786",
-      "cwes": [
-        "CWE-200",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8fee0145d4c5bcf1aa609e15",
-      "title": "In Eclipse Ditto versions 0.8.0 to 3.8.16 and 3.9.0 to 3.9.11, the things and policies services compute the entity tag (ETag) of a Thing or Policy sub-resource from the hash code of its complete…",
-      "summary": "In Eclipse Ditto versions 0.8.0 to 3.8.16 and 3.9.0 to 3.9.11, the things and policies services compute the entity tag (ETag) of a Thing or Policy sub-resource from the hash code of its complete value and evaluate the precondition headers If-Match, If-None-Match and if-equal against that value, also when the requester may not read the sub-resource completely. An authenticated user who may read only some fields of a sub-resource, or who may write but not read a field, can therefore confirm guessed values of fields the policy does not let them read: through the ETag of filtered responses and of…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152757",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:47:57.100Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.3,
-      "cve": "CVE-2026-152757",
-      "cwes": [
-        "CWE-204",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e43c38bae6cdaf803a339915",
-      "title": "In Eclipse Ditto versions 0.9.0 to 3.8.16 and 3.9.0 to 3.9.11, the things-search service does not apply the requester's field-level READ permissions to the sort option of a Thing search.",
-      "summary": "In Eclipse Ditto versions 0.9.0 to 3.8.16 and 3.9.0 to 3.9.11, the things-search service does not apply the requester's field-level READ permissions to the sort option of a Thing search. An authenticated user who may read only part of a Thing can sort search results, via the HTTP API as well as the search protocol over WebSocket and connections, by a field the policy does not let them read and learn the order of its values. Sorting by a readable field holding an object also reveals fields inside the object that the user may not read. In addition, the paging cursor of an HTTP search, which is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152212",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:47:33.027Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-152212",
-      "cwes": [
-        "CWE-200",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7fef887664fcaec115e04093",
-      "title": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory.",
-      "summary": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory. Cache::FileCache implements the Cache::Cache interface with entries stored as files. get_keys() lists every file in the namespace directory tree and reads each one with a two-argument open(), so a file name ending in | runs as a shell command. purge() and size() call get_keys(), as does every set() on a Cache::SizeAwareFileCache with a max_size. By default the cache is kept in the system temporary directory, and every directory in it is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151779",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:47:17.040Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.8,
-      "cve": "CVE-2026-151779",
-      "cwes": [
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_858e0722c809d8c8025a149a",
-      "title": "In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys and feature IDs of…",
-      "summary": "In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys and feature IDs of the selected Thing in a filter dropdown; in versions 3.1.0 and later, the fields of an error response in an error notification, which for a message sent from the UI is the response of the device. A user who may write a single attribute or feature of a Thing, or who controls a device, can execute JavaScript in the Explorer UI of an operator who selects that Thing or sends a message to that device,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151685",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:47:12.783Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.4,
-      "cve": "CVE-2026-151685",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cfdf1d6c1092421b717f4207",
-      "title": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the things service can authorize commands on a Thing against the wrong policy.",
-      "summary": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the things service can authorize commands on a Thing against the wrong policy. In versions 3.8.7 to 3.8.16 and 3.9.0 to 3.9.11, the policy ID of a rejected \"create Thing\" command for an already existing Thing stays cached and is used to authorize all subsequent commands on the Thing, and after a command which changes the Thing's policy, subsequent commands can still be authorized against the previous policy. In versions 3.2.0 and later, a rejected \"create Thing\" command can also trigger the rollback of a policy that was created by…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151683",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:47:12.637Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-151683",
-      "cwes": [
-        "CWE-639",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_444d21b29ce1589174133115",
-      "title": "Velociraptor allows a child org's administrator to impersonate any user in their own org.",
-      "summary": "Velociraptor allows a child org's administrator to impersonate any user in their own org. This allows the child org administrator to impersonate an org administrator, and then further escalate access to other orgs which this org administrator has access to.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149145",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:42:34.267Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-149145",
-      "cwes": [
-        "CWE-269",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2b51032b28b9e71ec5518925",
-      "title": "dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses…",
-      "summary": "dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses the Affected SOP Instance UID from a C-STORE request as the file name under the storage directory without validating it. Remote unauthenticated attackers who can open a DICOM association to StoreSCP can send a C-STORE request whose Affected SOP Instance UID contains ../ sequences to create or overwrite arbitrary files with the privileges of the StoreSCP process.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144471",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:37:40.833Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-144471",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b42258944cd973304108d220",
-      "title": "The legacy TEI import format (dkpro-core-tei, \"TEI P5 XML (legacy)\") parsed uploaded XML without disabling DTDs and external entities.",
-      "summary": "The legacy TEI import format (dkpro-core-tei, \"TEI P5 XML (legacy)\") parsed uploaded XML without disabling DTDs and external entities. This format is enabled by default. A user who can import documents into a project (a project manager, which includes any user allowed to create projects) could upload a TEI file that references external entities. That gave them: - File disclosure: the server reads local files, including application configuration such as settings.properties, and they can be retrieved by exporting the document in another format. - Server-side request forgery (SSRF): the server…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142001",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T09:34:24.193Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-142001",
-      "cwes": [
-        "CWE-611"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1c5c13e4899eda2845f13148",
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "summary": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "source": "sans-isc",
-      "sourceName": "SANS Internet Storm Center",
-      "sources": [
-        "sans-isc"
-      ],
-      "kind": "news",
-      "published": "2026-12-21T02:05:17.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_af54f52d39187c047e1c4973",
-      "title": "delight-rhino-sandbox is a sandbox to execute JavaScript code with Rhino in Java.",
-      "summary": "delight-rhino-sandbox is a sandbox to execute JavaScript code with Rhino in Java. Prior to version 0.2.5, when an embedding application enables safe standard objects in delight-rhino-sandbox, scope initialization returns before installing the class access filter and safe wrapper factory. An attacker who can provide JavaScript for that sandbox to execute can access Java classes on the application's classpath and escape the intended restrictions. Version 0.2.5 patches the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97700",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:22:41.380Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.9,
-      "cve": "CVE-2026-97700",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9d82c6c0176d16aea08c518e",
-      "title": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 are vulnerable to server-side…",
-      "summary": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 are vulnerable to server-side request forgery (SSRF), caused by improper validation of user inputs.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95681",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:20:02.663Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-95681",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a0302c3aeec840667c94e4c4",
-      "title": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated…",
-      "summary": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive data in the B2B API.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95677",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:20:02.133Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.9,
-      "cve": "CVE-2026-95677",
-      "cwes": [
-        "CWE-200"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2072f3a66f40346a29501296",
-      "title": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices.",
-      "summary": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. Prior to version 1.7.9, nfdump trusts counts and element lengths in NBAR array records without checking that the array fits inside the enclosing record. An attacker who supplies a malformed collector file that a user or job processes with nfdump can trigger out-of-bounds reads and crash the reader. Version 1.7.9 is marked as patched.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94556",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:19:21.060Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-94556",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_696737991625208728b1fcf0",
-      "title": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices.",
-      "summary": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions on the 1.7.x branch prior to 1.7.9, nfdump's nfcapd collector frees an exporter's IPFIX templates on a withdraw-all record without clearing its list and cache pointers. An unauthenticated exporter whose traffic the listener accepts can cause the collector to use the freed memory and crash. Version 1.7.9 is marked as patched.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94553",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:19:20.693Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-94553",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_238fcd7de9fe39720675d6ac",
-      "title": "Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket.",
-      "summary": "Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket. When a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters. An attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92292",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:16:29.330Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-92292",
-      "cwes": [
-        "CWE-93"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_db8efe2d8baefa6c7436a435",
-      "title": "FreeRDP 3.0.0 before 3.34.0 contains a heap-based buffer overflow in freerdp_dsp_encode_ima_adpcm() because the IMA ADPCM encoder reserves output space only for the input size while writing…",
-      "summary": "FreeRDP 3.0.0 before 3.34.0 contains a heap-based buffer overflow in freerdp_dsp_encode_ima_adpcm() because the IMA ADPCM encoder reserves output space only for the input size while writing server-controlled packet_size bytes per packet. Malicious RDP servers can offer WAVE_FORMAT_DVI_ADPCM with crafted nBlockAlign and FramesPerPacket values over the microphone channel to corrupt heap memory and crash clients built with WITH_DSP_EXPERIMENTAL and without FFmpeg.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91978",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:16:06.137Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6,
-      "cve": "CVE-2026-91978",
-      "cwes": [
-        "CWE-122"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cde6b0624ef9c2bf4f98dd89",
-      "title": "ZeroClaw through 0.9.0 contains a path traversal vulnerability in the shell tool's path check (SecurityPolicy::forbidden_path_argument_impl), which skips any argument containing '://' on the…",
-      "summary": "ZeroClaw through 0.9.0 contains a path traversal vulnerability in the shell tool's path check (SecurityPolicy::forbidden_path_argument_impl), which skips any argument containing '://' on the assumption that it is a URL. Attackers who can steer the agent can create a workspace directory such as 'x:' and run allowlisted commands like 'cat x://../../outside/o.txt' to read files outside the workspace or under forbidden_paths without an approval prompt.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91977",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:16:05.903Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-91977",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d8af4f2bf8d042a9122f4e2d",
-      "title": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn.",
-      "summary": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91976",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:16:05.690Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.2,
-      "cve": "CVE-2026-91976",
-      "cwes": [
-        "CWE-287"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7d518975bc6191f538ae043d",
-      "title": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible…",
-      "summary": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91975",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:16:05.507Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-91975",
-      "cwes": [
-        "CWE-532"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_193a29082ad23b84a08a8abd",
-      "title": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades…",
-      "summary": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:16:05.313Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-91974",
-      "cwes": [
-        "CWE-306"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_77b113aa01d464bb3e3fa077",
-      "title": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client.",
-      "summary": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86036",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:05:27.320Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 10,
-      "cve": "CVE-2026-86036",
-      "cwes": [
-        "CWE-287",
-        "CWE-288"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_282ef0f1b743df801237b77d",
-      "title": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations.",
-      "summary": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache push component interpolates `AC_CACHE_LABEL` into shell command strings (`zip`, filesystem ops, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, Restrict cache labels to `[A-Za-z0-9._/-]`.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85755",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:04:59.627Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-85755",
-      "cwes": [
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_10e47eab3458c2fc0ddb3638",
-      "title": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations.",
-      "summary": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache pull component interpolates `AC_CACHE_LABEL` into shell command strings (`rm -rf`, `mkdir -p`, `unzip`, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, restrict cache labels to `[A-Za-z0-9._/-]`.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85754",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:04:59.450Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-85754",
-      "cwes": [
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1da44e708680cc7cfa0505df",
-      "title": "A flaw was found in Quay.",
-      "summary": "A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85472",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:04:32.673Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-85472",
-      "cwes": [
-        "CWE-522"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e688f452af68af8ab926b1bc",
-      "title": "A flaw was found in quay/quay-builder-qemu.",
-      "summary": "A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sensitive user data, including SSH keys and registry pull secrets, to be written to container logs. A local attacker with `pods/log` or node filesystem access could obtain this information. This vulnerability leads to unauthorized information disclosure.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85470",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:04:32.370Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-85470",
-      "cwes": [
-        "CWE-532"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b3f007b2aa3388383cd6f251",
-      "title": "A flaw was found in the quay-operator.",
-      "summary": "A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, can manipulate the operator to claim or contest a network route's hostname. This bypasses security mechanisms intended to prevent unauthorized hostname assignments. This vulnerability could enable traffic interception or denial of service for other services or tenants within the cluster.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85463",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:04:31.727Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.6,
-      "cve": "CVE-2026-85463",
-      "cwes": [
-        "CWE-441"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_bf4bf0f8c57d58051393a349",
-      "title": "A flaw was found in quay-operator.",
-      "summary": "A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85462",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:04:31.480Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-85462",
-      "cwes": [
-        "CWE-250"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3a8be2d3d18ca518054950c1",
-      "title": "A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup.",
-      "summary": "A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup. This sensitive token is printed verbatim in container logs, which can be accessed by users with namespace view permissions or log-platform operators. An attacker with such access could read the JWT from the logs and use it to impersonate the builder, potentially gaining unauthorized access to push and pull tokens, and SSH deploy keys. This could lead to unauthorized registry operations.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85461",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T23:04:31.250Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-85461",
-      "cwes": [
-        "CWE-532"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b71bb4beccbdfde8df5300d0",
-      "title": "The Gitea Terraform state registry granted read access to a state to anyone who could see the state's owner.",
-      "summary": "The Gitea Terraform state registry granted read access to a state to anyone who could see the state's owner. For public users and organizations, which is the default for new organizations, anonymous visitors could download the current and earlier Terraform states, which commonly contain credentials such as cloud access keys and database passwords; for owners with limited visibility, any signed-in user could. Writing and deleting states was not affected. Reading Terraform state now requires actual package access to the owner, and neither owner visibility nor `public-only` tokens grant it.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78035",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T22:51:39.457Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-78035",
-      "cwes": [
-        "CWE-200",
-        "CWE-276"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7c6548a9e47bb23ecb962241",
-      "title": "Gitea accepted a push mirror address with an `http:` scheme and no host name as a remote URL, but the LFS step of the mirror sync treated that address as a local filesystem path.",
-      "summary": "Gitea accepted a push mirror address with an `http:` scheme and no host name as a remote URL, but the LFS step of the mirror sync treated that address as a local filesystem path. On instances with the LFS server and push mirrors enabled, a registered user who owns a repository could point a push mirror at the temporary checkout created while a repository is generated from their own template, so that the LFS write followed a symbolic link in the template and overwrote the server-side `pre-receive` hook of their repository. Their next push then ran the replaced hook as the Gitea system user,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72504",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T22:44:22.350Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-72504",
-      "cwes": [
-        "CWE-22",
-        "CWE-436"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_57af6e8e9f94522f1dd62f20",
-      "title": "Gitea accepted mirror and migration addresses that have a scheme but no host name, such as `http:/path`, as remote URLs, while later steps used them as local filesystem paths, although importing…",
-      "summary": "Gitea accepted mirror and migration addresses that have a scheme but no host name, such as `http:/path`, as remote URLs, while later steps used them as local filesystem paths, although importing local paths is refused to regular users by default. On instances with the LFS server enabled, a registered user who can create repositories could use a push mirror sync to write files with chosen content into directories the Gitea service account can write to, and could then migrate from such an address to copy repositories from the server's disk, including other users' private repositories. Without…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21390",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:25.920Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-21390",
-      "cwes": [
-        "CWE-73"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_47879ca71b8d61cca395f1ab",
-      "title": "Improper access control in Samsung Email prior to version 6.2.16.5 allows local attackers to access sensitive information.",
-      "summary": "Improper access control in Samsung Email prior to version 6.2.16.5 allows local attackers to access sensitive information.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21217",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.937Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-21217",
-      "cwes": [
-        "CWE-284"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_54f3fb9d631f496e935bdde2",
-      "title": "Improper input validation in Samsung Wallet prior to version 6.1.16 allows local attackers to launch arbitrary activity with Samsung Wallet privilege.",
-      "summary": "Improper input validation in Samsung Wallet prior to version 6.1.16 allows local attackers to launch arbitrary activity with Samsung Wallet privilege.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21216",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.810Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-21216",
-      "cwes": [
-        "CWE-20"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1d65595ccd65570f6cf1dfe0",
-      "title": "Improper export of android application components in Reminder prior to version 12.5.06.1 in Android 14, 12.6.03.1 in Android 15, 12.7.08.1 in Android 16, and 12.8.01.2 in Android 17 allows local…",
-      "summary": "Improper export of android application components in Reminder prior to version 12.5.06.1 in Android 14, 12.6.03.1 in Android 15, 12.7.08.1 in Android 16, and 12.8.01.2 in Android 17 allows local attackers to access sensitive information.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21215",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.707Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-21215",
-      "cwes": [
-        "CWE-926"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_bc5be9fe9f2bdc440e3aa242",
-      "title": "Improper authorization in KnoxPluginUEM prior to version 1.5.74 allows local attackers to modify certain policies.",
-      "summary": "Improper authorization in KnoxPluginUEM prior to version 1.5.74 allows local attackers to modify certain policies.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21214",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.597Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-21214",
-      "cwes": [
-        "CWE-285"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d85b1bd01bd30abe3c60b823",
-      "title": "Improper export of android application components in Samsung Cloud prior to version 5.7.09.5 allows local attackers to inject arbitrary script.",
-      "summary": "Improper export of android application components in Samsung Cloud prior to version 5.7.09.5 allows local attackers to inject arbitrary script.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21213",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.483Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-21213",
-      "cwes": [
-        "CWE-295"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_90120a6ad1f0a7114df89845",
-      "title": "Inadequate encryption strength in Smart Switch prior to version 3.7.73.4 allows local attackers to access backup data.",
-      "summary": "Inadequate encryption strength in Smart Switch prior to version 3.7.73.4 allows local attackers to access backup data.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21212",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.373Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-21212",
-      "cwes": [
-        "CWE-326"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ace53371b4437e06ade5e244",
-      "title": "Improper authorization in Galaxy Buds Manager prior to version 9.0.00.2704 allows local attackers to access sensitive information.",
-      "summary": "Improper authorization in Galaxy Buds Manager prior to version 9.0.00.2704 allows local attackers to access sensitive information.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21211",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.257Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-21211",
-      "cwes": [
-        "CWE-285"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8cf10c03aae5a441df737a35",
-      "title": "Improper access control in Auth Framework prior to version 5.2.10 allows local attackers to access sensitive information.",
-      "summary": "Improper access control in Auth Framework prior to version 5.2.10 allows local attackers to access sensitive information. User interaction is required for triggering this vulnerability.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21210",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.150Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.7,
-      "cve": "CVE-2026-21210",
-      "cwes": [
-        "CWE-284"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ea0bfc9441252ae00dae5724",
-      "title": "Improper authorization in Bixby prior to Chinese version 4.1.20 allows physical attackers to access data across multiple user profiles.",
-      "summary": "Improper authorization in Bixby prior to Chinese version 4.1.20 allows physical attackers to access data across multiple user profiles.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21209",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:07.040Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-21209",
-      "cwes": [
-        "CWE-285"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b5ff4116c1408cee67d0f3ea",
-      "title": "Improper privilege management in Samsung Email prior to version 6.2.16.5 allows remote attackers to obtain the email data of users who have integrated the target email service provider.",
-      "summary": "Improper privilege management in Samsung Email prior to version 6.2.16.5 allows remote attackers to obtain the email data of users who have integrated the target email service provider.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21208",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-20T21:29:06.933Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-21208",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -25962,6 +25970,6 @@
         "items": 10
       }
     },
-    "durationMs": 10643
+    "durationMs": 13223
   }
 }
