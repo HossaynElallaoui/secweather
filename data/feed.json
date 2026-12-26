@@ -1,8 +1,52 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T06:43:05.797Z",
+  "generatedAt": "2026-12-26T13:47:35.982Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_ad543a96ad6644180c9cc7db",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on…",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-26T08:47:44.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f11483b44233b551e7f034f1",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer…",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-26T06:46:11.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_f99eee6474fb61efb6316366",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -1303,28 +1347,6 @@
       ],
       "kind": "news",
       "published": "2026-12-23T08:21:46.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a88dbfdc3f4f0573579f5d0a",
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing…",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-23T08:06:55.000Z",
       "dateAdded": null,
       "severity": "unknown",
       "cvss": null,
@@ -3471,28 +3493,6 @@
           "ecosystem": "npm"
         }
       ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7341bd404ebd4e35f15f59a4",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the…",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-22T17:42:41.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -24697,6 +24697,6 @@
         "items": 10
       }
     },
-    "durationMs": 10939
+    "durationMs": 10689
   }
 }
