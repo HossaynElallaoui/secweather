@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T00:38:48.890Z",
+  "generatedAt": "2026-12-26T06:43:05.797Z",
   "itemCount": 1000,
   "items": [
     {
@@ -3491,6 +3491,182 @@
       "severity": "high",
       "cvss": null,
       "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2408d267c364f83aac145fb8",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nfnetlink_queue: drain cleanup work on netns exit NETLINK_URELEASE unlinks an NFQUEUE instance and schedules its…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nfnetlink_queue: drain cleanup work on netns exit NETLINK_URELEASE unlinks an NFQUEUE instance and schedules its destruction through queue_rcu_work(). The RCU callback queues instance_destroy_work() on nfq_cleanup_wq. Queued entries retain entry->state.net, but nf_queue_entry_get_refs() pins only their sockets and network devices. A migratable device can return to init_net as the old namespace exits. cleanup_net() waits for the RCU callback but not the work it queued. It can free the namespace before…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157643",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:10.187Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157643",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_06c7c5284f0116d18fabf01f",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header. Do not use the transport header when dealing with fragments, simply adjust the transport header after the frag_hdr is removed on reassembly if it was set. Heavily based on patch by Ryosuke Iwahashi.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157642",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:10.067Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157642",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_17f19c52c62146dd03aaefc2",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: net/mlx5: Enter error state on surprise removal On PCI surprise removal, remove_one() drains the health work before tearing the…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net/mlx5: Enter error state on surprise removal On PCI surprise removal, remove_one() drains the health work before tearing the device down, so the fatal health work never puts the dead device in error state. Work already posted to the device, such as the IPoIB multicast leave MADs sent during IB unregister, then never completes and the removal hangs in mcast_remove_one(). On remove_one(), after draining the health work, enter error state if the device is dead. Do it without the \"previous error is still being handled\" check…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157641",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:09.953Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157641",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_65a20ccb0afae6a9889c9f08",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: gtp: don't account echo responses to the ingress device gtp0_send_echo_resp_ip() and gtp1u_send_echo_resp() turn the received skb…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: gtp: don't account echo responses to the ingress device gtp0_send_echo_resp_ip() and gtp1u_send_echo_resp() turn the received skb into the echo response and pass it to udp_tunnel_xmit_skb() with skb->dev still set to the device the request arrived on. iptunnel_xmit() then calls iptunnel_xmit_stats() on that device, which only handles NETDEV_PCPU_STAT_TSTATS and NETDEV_PCPU_STAT_DSTATS. A request received on lo, which has NETDEV_PCPU_STAT_LSTATS, hits the WARN_ON_ONCE() there: WARNING: include/net/ip_tunnels.h:701 at…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157640",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:09.833Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157640",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9d72466d6f3f0adc86680a74",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: ice: Fix uninitialized ndlist in ice_lag_rebuild() ice_lag_rebuild() only populates ndlist on the non-primary path, yet it…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ice: Fix uninitialized ndlist in ice_lag_rebuild() ice_lag_rebuild() only populates ndlist on the non-primary path, yet it unconditionally passes ndlist to ice_lag_destroy_netdev_list() on exit. When rebuilding on a primary interface, ndlist.node is never initialized and the cleanup path walks uninitialized stack memory, passing bogus pointers to kfree(). Keep ndlist local to the block that actually needs it and build, use and destroy it there. This removes the need to initialize a list head that the primary path never…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157639",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:09.720Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157639",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_823049a55db4cd5014a113f3",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: ipv4: do not trust ICMP-locked PMTU while forwarding Commit f87c10a8aa1e (\"ipv4: introduce ip_dst_mtu_maybe_forward and protect…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ipv4: do not trust ICMP-locked PMTU while forwarding Commit f87c10a8aa1e (\"ipv4: introduce ip_dst_mtu_maybe_forward and protect forwarding path against pmtu spoofing\") made the forwarding path ignore path MTUs learned from ICMP, because they can be forged, and only honour an MTU the administrator locked on the route. Commit d52e5a7e7ca4 (\"ipv4: lock mtu in fnhe when received PMTU < net.ipv4.route.min_pmtu\") made ICMP-learned values below min_pmtu \"locked\" as well, so the host stops setting DF on its own packets, and switched…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157638",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:09.570Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157638",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_64ae19945a9ef50d8f807cbd",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: tcp: Don't queue skb to listener's backlog.",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: Don't queue skb to listener's backlog. When SYN processing races with shutdown() for a listener transitioning to TCP_CLOSE followed by listen(), skb could be put into the backlog and processed later. Since the cited commit, tcp_add_backlog() calls tcp_cleanup_skb() and strips skb_dst(skb) to avoid costly refcounting. However, icsk->icsk_af_ops->conn_request() requires skb_dst() for broadcast/multicast checks, triggering NULL ptr deref below. [0] Let's drop skb for (ex-)listener in tcp_add_backlog(). Note that the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157637",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:09.460Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157637",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_56fadf8aab423bbea3462ef1",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: net: sparx5/lan969x: don't report host FDB entries to the bridge Since commit 9f01cfbf2922 (\"net: sparx5: Use Switchdev fdb events…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: sparx5/lan969x: don't report host FDB entries to the bridge Since commit 9f01cfbf2922 (\"net: sparx5: Use Switchdev fdb events for managing fdb entries\"), the driver handles the FDB events of every netdev in the system. The entries of a netdev that is not a sparx5 port are trapped to the CPU as host entries, and, like port entries, reported back to the bridge with SWITCHDEV_FDB_ADD_TO_BRIDGE on that netdev. For a foreign bridge port, such as a veth or tap in the offloaded bridge, or a port of an unrelated software bridge,…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157636",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:09.330Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157636",
       "cwes": [],
       "affected": [],
       "activelyExploited": false,
@@ -24484,269 +24660,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_8141a15b92a9996a6afae209",
-      "title": "The canva-recording custom protocol handler in the Canva for Mac and Canva for Windows desktop apps before 1.127.0 did not adequately restrict which callers could request locally stored recordings.",
-      "summary": "The canva-recording custom protocol handler in the Canva for Mac and Canva for Windows desktop apps before 1.127.0 did not adequately restrict which callers could request locally stored recordings. A remote threat actor could craft a page that, when loaded as an embed in a Canva design opened by a user in the desktop app, could access recordings created during that application session.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109078",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T23:18:57.410Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.7,
-      "cve": "CVE-2026-109078",
-      "cwes": [
-        "CWE-939"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c88333524eb2730a7f12b1a6",
-      "title": "Skilleton is a deterministic AI skill dependency management system for teams.",
-      "summary": "Skilleton is a deterministic AI skill dependency management system for teams. In versions before 0.3.2, Skilleton preserves repository-supplied symbolic links when installing a skill without verifying that their targets remain inside the skill root. If a user or automated job installs an untrusted skill, a consuming agent can follow those links and read files outside the skill directory that its process is permitted to access. Version 0.3.2 fixes the issue.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102336",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T23:18:57.213Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-102336",
-      "cwes": [
-        "CWE-22",
-        "CWE-59"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1e8dab4929174c5afdda0cb9",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source": "krebs",
-      "sourceName": "Krebs on Security",
-      "sources": [
-        "krebs"
-      ],
-      "kind": "news",
-      "published": "2026-12-21T23:05:56.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_50a239d5d195c8d67baa528d",
-      "title": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
-      "summary": "### Summary The `numcodecs.pickles.Pickle` codec decodes data by calling `pickle.loads` on the input buffer. Deserializing untrusted pickle data can execute arbitrary code during decoding. Because the `Pickle` codec is registered by default and is selected from the codec id stored in array metadata, a maliciously crafted array can cause arbitrary code execution in the reading process the moment a chunk is read — the victim never has to choose the codec or call `pickle` themselves. ### Details `numcodecs` codecs are looked up by a string id. `get_codec({\"id\": \"pickle\"})` resolves to the…",
-      "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T22:57:01.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 0,
-      "cve": "CVE-2026-149205",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "numcodecs",
-          "versions": [
-            ">= 0.17.0, < 0.17.1"
-          ],
-          "fixedIn": [
-            "0.17.1"
-          ],
-          "ecosystem": "pip"
-        },
-        {
-          "vendor": null,
-          "product": "numcodecs",
-          "versions": [
-            ">= 0.16.0, < 0.16.6"
-          ],
-          "fixedIn": [
-            "0.16.6"
-          ],
-          "ecosystem": "pip"
-        },
-        {
-          "vendor": null,
-          "product": "numcodecs",
-          "versions": [
-            ">= 0.1.0, < 0.15.2"
-          ],
-          "fixedIn": [
-            "0.15.2"
-          ],
-          "ecosystem": "pip"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3cd1a3933a6dd67aa8a22c33",
-      "title": "ujson leaks objects returned by a recursive `default` handler",
-      "summary": "### Summary ultrajson leaks one reference on every failed `ujson.dumps()`/`ujson.dump()`/`ujson.encode()` call if it uses a `default=` handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in. ### Details ultrajson's serialisation functions take an optional `default()` function to convert non-serialisable types into serialisable ones. This function may return a non-serialisable type which will be fed back into `default()` until either a serialisable object is returned or a maximum depth of 3 is reached, at which point a TypeError is…",
-      "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T22:56:07.000Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 0,
-      "cve": "CVE-2026-145573",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "ujson",
-          "versions": [
-            ">= 4.2.0, < 6.0.0"
-          ],
-          "fixedIn": [
-            "6.0.0"
-          ],
-          "ecosystem": "pip"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_61d376aec23e1bba1b058f96",
-      "title": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
-      "summary": "Found with AploSec and confirmed by execution. ## Summary In the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that chunk, and the probe never resolves. In the test, 1,500 MB sent gave 1,564 MB of resident memory. ## Affected versions - probe-image-size 7.4.0 (npm latest, published 2026-08-15). Default-branch HEAD 64565c3c (\"7.4.0 released\") is identical to the release, and it is still the latest commit and version as of 2026-10-22. ## Details `lib/parse_stream/webp.js:91` (`parseExif`).…",
-      "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T22:55:17.000Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 0,
-      "cve": "CVE-2026-134166",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "probe-image-size",
-          "versions": [
-            "<= 7.4.0"
-          ],
-          "fixedIn": [
-            "7.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d410fc7ba6446c4f5ba1136d",
-      "title": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
-      "summary": "## Summary In the stream and URL paths, an AVIF file whose first `ftyp` box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resolves. In the test, 800 MB sent gave 860 MB of resident memory. ## Affected versions - probe-image-size 7.4.0 (npm latest, published 2026-08-15). Default-branch HEAD 64565c3c (\"7.4.0 released\") is identical to the release, and it is still the latest commit and version as of 2026-10-22. ## Details `lib/parse_stream/avif.js`, `ftyp` handling near line 151: the box is read with…",
-      "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T22:55:04.000Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 0,
-      "cve": "CVE-2026-134165",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "probe-image-size",
-          "versions": [
-            "<= 7.4.0"
-          ],
-          "fixedIn": [
-            "7.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c3e1f8ae73bf5f6a05b044f5",
-      "title": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
-      "summary": "Found with AploSec and confirmed by execution. ## Summary A 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes `probe.sync` block the event loop for about 23 seconds. The cost grows about 15x each time the entry count doubles. The same code runs for `probe(stream)` and `probe(url)`. ## Affected versions - probe-image-size 7.4.0 (npm latest, published 2026-08-15). Default-branch HEAD 64565c3c (\"7.4.0 released\") is identical to the release, and it is still the latest commit and version as of 2026-10-22. - Also present, unchanged, in 7.3.0 (same timings). This is…",
-      "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T22:54:31.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 0,
-      "cve": "CVE-2026-134164",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "probe-image-size",
-          "versions": [
-            "<= 7.4.0"
-          ],
-          "fixedIn": [
-            "7.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -24784,6 +24697,6 @@
         "items": 10
       }
     },
-    "durationMs": 10096
+    "durationMs": 10939
   }
 }
