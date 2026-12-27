@@ -1,8 +1,52 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:58:39.128Z",
+  "generatedAt": "2026-12-27T19:37:10.133Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_51157a977bd5086ec66572ba",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sources": [
+        "bleepingcomputer"
+      ],
+      "kind": "news",
+      "published": "2026-12-27T16:40:59.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ef6d2ad04c523cbb2b908fa9",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sources": [
+        "bleepingcomputer"
+      ],
+      "kind": "news",
+      "published": "2026-12-27T15:37:46.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_0db60b94484f48ce37f9cc5c",
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
@@ -1061,50 +1105,6 @@
       ],
       "kind": "news",
       "published": "2026-12-23T15:29:06.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_778f093b711f6548571bdda7",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "source": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sources": [
-        "bleepingcomputer"
-      ],
-      "kind": "news",
-      "published": "2026-12-23T15:00:10.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a38eea2ad90176eea45151b6",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "source": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sources": [
-        "bleepingcomputer"
-      ],
-      "kind": "news",
-      "published": "2026-12-23T13:54:39.000Z",
       "dateAdded": null,
       "severity": "unknown",
       "cvss": null,
@@ -3515,6 +3515,28 @@
           "ecosystem": "npm"
         }
       ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5d47834b5947560aba9c35a9",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: drm/meson: constrain the DW-HDMI regmap range The DesignWare HDMI regmap declares 0x10000 as its inclusive maximum register.",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: drm/meson: constrain the DW-HDMI regmap range The DesignWare HDMI regmap declares 0x10000 as its inclusive maximum register. A regmap traversal can consequently read one byte past the directly mapped G12A 64 KiB resource. It also treats the Meson TOP window from offset 0x8000 as DWC registers. On the older indirect interface, the address is truncated to 16 bits and aliases register zero. Limit the regmap to 0x7e12, the last register defined by the supported Synopsys HDMI controller. This also keeps register iteration below…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157644",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T14:21:10.310Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-157644",
+      "cwes": [],
+      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -24633,30 +24655,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_49f9ac1120465194e7b9dd16",
-      "title": "Continue CLI through 1.5.47 contains an OS command injection vulnerability in the Search tool that allows attackers to execute commands by injecting shell syntax into .gitignore lines or search…",
-      "summary": "Continue CLI through 1.5.47 contains an OS command injection vulnerability in the Search tool that allows attackers to execute commands by injecting shell syntax into .gitignore lines or search arguments. Attackers can plant $() command substitution in a repository .gitignore or steer search patterns via prompt injection, which child_process.exec runs without confirmation as the local user.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156922",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-21T23:19:02.883Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-156922",
-      "cwes": [
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -24694,6 +24692,6 @@
         "items": 10
       }
     },
-    "durationMs": 10394
+    "durationMs": 12728
   }
 }
