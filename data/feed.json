@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T23:16:46.993Z",
+  "generatedAt": "2026-12-28T02:58:27.221Z",
   "itemCount": 1000,
   "items": [
     {
@@ -1464,6 +1464,126 @@
       "activelyExploited": true,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "dueDate": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "sw_fa0030fe5e5215eb714f272d",
+      "title": "Laravel Firewall before 2.3.1 and 3.0.0 before 3.0.1 contains an IP spoofing vulnerability in the ip() helper in src/Traits/Helper.php that trusts the CF-Connecting-IP header without verifying the…",
+      "summary": "Laravel Firewall before 2.3.1 and 3.0.0 before 3.0.1 contains an IP spoofing vulnerability in the ip() helper in src/Traits/Helper.php that trusts the CF-Connecting-IP header without verifying the request originated from Cloudflare. Unauthenticated attackers can send a forged CF-Connecting-IP header to match a whitelisted address, skip all firewall middleware, evade IP blocks, or trigger automatic blocking of other IP addresses.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158279",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T23:18:37.880Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-158279",
+      "cwes": [
+        "CWE-348"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d14d0f99ee8624a7f567d4b4",
+      "title": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers.",
+      "summary": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that steals the editor's session and repo-scoped GitHub token.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158278",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T23:18:37.670Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-158278",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_27b5e7eb13e97f4aac3a7d88",
+      "title": "Laravel Boost before 2.11.2 contains an improper certificate validation vulnerability in MakesHttpRequests::client() that disables TLS verification when the environment is local or testing.",
+      "summary": "Laravel Boost before 2.11.2 contains an improper certificate validation vulnerability in MakesHttpRequests::client() that disables TLS verification when the environment is local or testing. Attackers positioned to intercept developer traffic can impersonate the hosted Boost API to read requests and tamper with documentation search results returned to AI agents.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158277",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T23:18:37.457Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.3,
+      "cve": "CVE-2026-158277",
+      "cwes": [
+        "CWE-295"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_feffbe1517696fd130c75c19",
+      "title": "Tunarr before 2026.12.1 contains a path traversal vulnerability in extractLocalUploadFilename() and deleteIfLocalAndCleared() in iconUtil.ts that allows unauthenticated attackers to delete files by…",
+      "summary": "Tunarr before 2026.12.1 contains a path traversal vulnerability in extractLocalUploadFilename() and deleteIfLocalAndCleared() in iconUtil.ts that allows unauthenticated attackers to delete files by abusing unvalidated backslash sequences. On Windows, attackers can set a channel icon path through the channel update API using backslash traversal, then clear the icon to delete any file writable by the server process.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158276",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T23:18:37.230Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-158276",
+      "cwes": [
+        "CWE-22"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_268ece419c64e5c96e62e10c",
+      "title": "Snipe-IT 8.8.4 before 8.8.7 contains an observable discrepancy vulnerability in the MCP list_licenses tool that searches masked license serials without checking viewKeys permission.",
+      "summary": "Snipe-IT 8.8.4 before 8.8.7 contains an observable discrepancy vulnerability in the MCP list_licenses tool that searches masked license serials without checking viewKeys permission. Authenticated users with license index access can search candidate product key values and infer masked license keys from which licenses are returned.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158275",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-22T23:18:37.010Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-158275",
+      "cwes": [
+        "CWE-203"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
     },
     {
       "id": "sw_c5e4f2bcdd07634ef94ca762",
@@ -23923,134 +24043,13 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_6b05e3080719eac6be230f96",
-      "title": "GNU LibreDWG 0.14 before 0.15 contains a use-after-free vulnerability in src/dwg_api.c that allows attackers to crash programs by triggering stale Dwg_Object pointer dereferences in dwg_add_VIEWPORT,…",
-      "summary": "GNU LibreDWG 0.14 before 0.15 contains a use-after-free vulnerability in src/dwg_api.c that allows attackers to crash programs by triggering stale Dwg_Object pointer dereferences in dwg_add_VIEWPORT, dwg_add_LEADER, dwg_add_DIMENSION_*, dwg_add_ATTRIB and dwg_add_Attribute. Attackers can supply a DWG file whose object count forces realloc of the dwg->object array during nested additions, causing freed heap memory reads and crashes in dwgadd or add API consumers.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157263",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-22T14:20:15.503Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.8,
-      "cve": "CVE-2026-157263",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_27c9d04484e3209ba75da1d8",
-      "title": "A security flaw has been discovered in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200,…",
-      "summary": "A security flaw has been discovered in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This vulnerability affects unknown code of the component RTTY Client. The manipulation results in improper certificate validation. The…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156900",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-22T14:20:12.163Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.9,
-      "cve": "CVE-2026-156900",
-      "cwes": [
-        "CWE-287",
-        "CWE-295"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_18fa405dc4d4321a427f0a73",
-      "title": "A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000,…",
-      "summary": "A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This affects an unknown part of the component EMQX MQTT Message Handler. The manipulation leads to incorrect authorization. The attack is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156898",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-22T14:20:11.770Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9,
-      "cve": "CVE-2026-156898",
-      "cwes": [
-        "CWE-285",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fbc2e688cc0f2ebbda9bef7f",
-      "title": "A vulnerability was determined in usmannasir CyberPanel up to 3.0.22.",
-      "summary": "A vulnerability was determined in usmannasir CyberPanel up to 3.0.22. Affected by this issue is some unknown functionality of the file emailDelivery/views.py. Executing a manipulation can lead to missing authorization. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156897",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-22T14:20:11.503Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-156897",
-      "cwes": [
-        "CWE-862",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_45f410173625ccac2f1fba96",
-      "title": "In the Linux kernel, the following vulnerability has been resolved: usb: gadget: uvc: fix oops on a premature STREAMON VIDIOC_STREAMON ends in uvc_video_prep_requests(), which looks at the descriptor…",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: gadget: uvc: fix oops on a premature STREAMON VIDIOC_STREAMON ends in uvc_video_prep_requests(), which looks at the descriptor of the streaming endpoint. video->ep->desc is NULL after usb_ep_autoconfig(). It is set by config_ep_by_speed() when the host selects alternate setting 1 of the streaming interface, and UDC drivers such as dwc3 clear it again when the endpoint is disabled. An application which allocates buffers and calls STREAMON without waiting for the UVC_EVENT_STREAMON event dereferences a NULL pointer. Return…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156757",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-22T14:20:09.427Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": "CVE-2026-156757",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
     "sources": {
       "cisa-kev": {
         "ok": true,
-        "items": 237
+        "items": 236
       },
       "nvd-recent": {
         "ok": true,
@@ -24081,6 +24080,6 @@
         "items": 10
       }
     },
-    "durationMs": 10549
+    "durationMs": 10830
   }
 }
