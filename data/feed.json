@@ -1,8 +1,118 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T02:51:23.670Z",
+  "generatedAt": "2026-12-31T10:03:08.345Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_5566853b572acb846d5aa5c9",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems,…",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-31T08:51:31.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cb63105e36b767826094a6a9",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog,…",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-31T08:48:35.000Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": true,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8b12343a508c6eb58603b822",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key…",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2026-12-31T08:34:19.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6f04023abd02dce749a7da29",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "source": "securityweek",
+      "sourceName": "SecurityWeek",
+      "sources": [
+        "securityweek"
+      ],
+      "kind": "news",
+      "published": "2026-12-31T08:33:19.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b325ae64421a5192bc53fa56",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sources": [
+        "bleepingcomputer"
+      ],
+      "kind": "news",
+      "published": "2026-12-31T08:15:23.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_629ebc6165cb312287eefe0b",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -3940,6 +4050,1191 @@
       "dueDate": null
     },
     {
+      "id": "sw_f7c10224ddc3a469081205d2",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_serdev: serialize flush with transmit work hci_uart_flush() runs on HCI close and reset and frees hu->tx_skb while…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_serdev: serialize flush with transmit work hci_uart_flush() runs on HCI close and reset and frees hu->tx_skb while write_work may still be sending the same partial frame. The worker can then resume with a freed skb, or both paths can free the frame. The tty flush has stopped write_work before freeing the partial frame since commit 1b0d946d6f08 (\"Bluetooth: hci_uart: clear HCI_UART_SENDING when write_work is canceled\"). Do the same in the serdev flush: disable and drain write_work before releasing the frame, and…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161665",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:10.857Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161665",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6ccd130ef43d80deb0f2b43f",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: usb: gadget: r8a66597: free the IRQ before deleting the timer r8a66597_remove() deletes r8a66597->timer while the interrupt is…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: gadget: r8a66597: free the IRQ before deleting the timer r8a66597_remove() deletes r8a66597->timer while the interrupt is still live: the IRQ is devm-managed and only freed at detach, and r8a66597_irq() re-arms the timer when sampling VBUS (VBINT). An interrupt landing after timer_delete_sync() re-arms the timer, and r8a66597_timer() then runs on freed memory. Store the requested IRQ number at probe time and free it before deleting the timer; freeing also waits for any running handler, so nothing can re-arm the timer…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161664",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:10.740Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161664",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c25608e594e75361991855f6",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: tipc: check the monitor record length before reading it tipc_mon_rcv() reads member_cnt, gen, ack_gen and len from the domain…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: tipc: check the monitor record length before reading it tipc_mon_rcv() reads member_cnt, gen, ack_gen and len from the domain record before it checks that dlen covers the record header. A node whose monitor is not active sends its STATE messages without a record (tipc_mon_prep() leaves dlen at 0), which is the normal case in a cluster below the monitoring threshold, so the receiver reads these fields past the end of every such message: BUG: KMSAN: uninit-value in tipc_mon_rcv (net/tipc/monitor.c:499) tipc_mon_rcv…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161663",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:10.610Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161663",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8c3057136279dcbf6ff39d28",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: ALSA: usx2y: Count completions apart from the URB array length usx2y_rate_set() allocates a snd_usx2y_urb_seq with len set to the…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ALSA: usx2y: Count completions apart from the URB array length usx2y_rate_set() allocates a snd_usx2y_urb_seq with len set to the number of URBs, and i_usx2y_04int() decrements len once per completed URB to know when all of them are done. Since len is also the __counted_by() bound of the urb[] array, every access to the array after the first completion is out of range for UBSAN, and the cleanup loop in usx2y_rate_set() trips it on every prepare: UBSAN: array-index-out-of-bounds in sound/usb/usx2y/usbusx2yaudio.c:694:18 index…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161662",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:10.493Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161662",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9c99c12ee04c72bb4e996b15",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: 6lowpan: Always consume the skb in chan_recv_cb The l2cap_chan_ops recv callback takes ownership of the skb on success…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: 6lowpan: Always consume the skb in chan_recv_cb The l2cap_chan_ops recv callback takes ownership of the skb on success and leaves it to the caller on failure. chan_recv_cb() violates this: when recv_pkt() fails it returns -EAGAIN even though skb_share_check() may already have dropped the caller's reference to a shared skb and replaced it with a clone. The L2CAP caller then calls kfree_skb() on the original skb, over-releasing it, while the clone is leaked. Make recv_pkt() free the skb on its drop path and have…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161661",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:10.340Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161661",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a5abd56ab18f6767e8e7c8db",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: cxl/region: Restore a target's position from its slot after sorting Region auto-discovery records each arriving endpoint decoder in…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: cxl/region: Restore a target's position from its slot after sorting Region auto-discovery records each arriving endpoint decoder in the first free @targets slot and sets cxled->pos to that slot. Once every member has arrived, cxl_region_sort_targets() calculates each one's interleave position and sorts the array by it. The original version of that function then restored cxled->pos from the member's slot in the sorted array, so that follow-on code could rely on p->targets[cxled->pos] naming the member, failed sort or not.…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161660",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:10.210Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161660",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d758da3191929b9d2461ff25",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_sync: Disable connection works before draining A connection delayed work whose timer was armed before…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_sync: Disable connection works before draining A connection delayed work whose timer was armed before hci_dev_close_sync() can expire while drain_workqueue() runs. delayed_work_timer_fn() then queues it on the draining workqueue and triggers the \"cannot queue ... on wq\" warning. hci_conn_drop() can also queue disc_work from another context during the drain. Disable the per-connection delayed works under hdev->lock before draining. A disabled work is cancelled and any later attempt to queue it fails, so neither…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161659",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:10.100Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161659",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b0dccdefdd8d9f6870ee54c5",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: net: sparx5: fix RX ring stall on frames from inactive ports If the source port of a received frame does not map to a port with a…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: sparx5: fix RX ring stall on frames from inactive ports If the source port of a received frame does not map to a port with a netdev, sparx5_fdma_rx_get_frame() returns false without consuming the DB. The DB keeps its DONE bit, so every following poll picks the same DB and grows its skb with skb_put() again. This ends in skb_over_panic(), or in an RX stall if no more frames arrive. Drop the frame and return true, so that the DB is consumed like any other. Remove the extraction queue flush, as the FDMA has already…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161658",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.973Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161658",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d5313c525f4e403444a427c9",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: ring-buffer: Do not WARN when trace_rb_cpu_prepare() fails to allocate Creating a tracing instance allocates the buffers of the…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ring-buffer: Do not WARN when trace_rb_cpu_prepare() fails to allocate Creating a tracing instance allocates the buffers of the other CPUs through trace_rb_cpu_prepare(), which WARNs if the allocation fails. But __rb_allocate_pages() bails out on purpose when si_mem_available() is too low or the task gets killed, so a mkdir in instances/ with a large trace_buf_size is enough to trigger it: WARNING: kernel/trace/ring_buffer.c:8094 at trace_rb_cpu_prepare+0xf1/0x100 The same failure for the current CPU, or in…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161657",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.853Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161657",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_eee6f78d04f52b8f675d9b0d",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: net: make room for the tunnel header in skb_segment_list() skb_segment_list() pushes each frag_list member back to the outer MAC…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: make room for the tunnel header in skb_segment_list() skb_segment_list() pushes each frag_list member back to the outer MAC header and copies the tunnel headers in front of it, but never checks that the member has the headroom. A fraglist GRO packet forwarded into a tunnel and segmented in software then hits skb_under_panic() on IPIP, and on VXLAN the copy writes before the member's head (KASAN: slab-out-of-bounds write in skb_segment_list()). Call skb_cow_head() on each member before pushing it.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161656",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.727Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.1,
+      "cve": "CVE-2026-161656",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2c46bbe4a36607eca6e439f3",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: memory: fsl_ifc: Clear fsl_ifc_ctrl_dev on probe failure and removal Global fsl_ifc_ctrl_dev is allocated with devm_kzalloc(), so…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: memory: fsl_ifc: Clear fsl_ifc_ctrl_dev on probe failure and removal Global fsl_ifc_ctrl_dev is allocated with devm_kzalloc(), so it is freed when probe fails or when the device is unbound, but the exported global pointer is never reset. Subsequent calls to fsl_ifc_find() or probing of fsl_ifc_nand would then pass the NULL check and dereference freed memory. Issue is mostly theoretical, because there are no users/calls to fsl_ifc_find(). Rework the logic, so the global fsl_ifc_ctrl_dev is assigned only after device state is…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161655",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.600Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161655",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7321bd095c910dd1fd9e7424",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: scsi: mpt3sas: Validate data_out size before SMP link-reset check _ctl_do_mpt_command() handles MPI2_FUNCTION_SMP_PASSTHROUGH by…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: mpt3sas: Validate data_out size before SMP link-reset check _ctl_do_mpt_command() handles MPI2_FUNCTION_SMP_PASSTHROUGH by reading data[1] and data[10] of the data_out buffer to detect SMP link-reset requests. The non-IMMEDIATE path sets data = data_out after checking only for a NULL pointer, so a payload shorter than 11 bytes can read past the end of the buffer, and out-of-bounds bytes can unexpectedly set ioc_link_reset_in_progress and ignore_loginfos. However, a short SMP request is not invalid: SMP_REPORT_GENERAL,…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161654",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.473Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161654",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2f87a6bdfa0efeff25bd665c",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: pinctrl: tegra186: Fix register bank for AON drive pin groups The Tegra186 AON pinmux device defines only a single register bank…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: pinctrl: tegra186: Fix register bank for AON drive pin groups The Tegra186 AON pinmux device defines only a single register bank (bank 0). However, the AON drive pin groups were configured with bank index 1 in DRV_PINGROUP_ENTRY_Y macros. When querying or setting pinconf properties for these groups, tegra_pinconf_group_get() or tegra_pinconf_group_set() accesses pmx->regs[bank], causing an out-of-bounds array access. Fix the bank index in the AON drive pingroup definitions from 1 to 0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161653",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.367Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161653",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a032224238a9b6b59a5a536c",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: pinctrl: qcom: fix a use-after-free bug in system shutdown path msm_pinctrl_probe() allocates the pctrl structure via…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: pinctrl: qcom: fix a use-after-free bug in system shutdown path msm_pinctrl_probe() allocates the pctrl structure via devm_kzalloc() and unconditionally populates the global variables poweroff_pctrl and pm_power_off. If msm_pinctrl_probe() subsequently fails, devres resources - including the memory allocated for pctrl - are automatically freed. However, the global pointers are never cleared, resulting in a use-after-free during kernel_power_off(). Schedule a devres action clearing the global pointers that runs before the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161652",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.243Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161652",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a10ce2799e8f804f76fcd6f0",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: drm/amd/display: guard NULL secondary pipe in dcn_validate_bandwidth() resource_find_free_secondary_pipe_legacy() returns NULL when…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: drm/amd/display: guard NULL secondary pipe in dcn_validate_bandwidth() resource_find_free_secondary_pipe_legacy() returns NULL when no free pipe is available, but the result is only passed to ASSERT() (a WARN_ON_ONCE() that does not stop execution) and then dereferenced in split_stream_across_pipes() and dcn_bw_calc_rq_dlg_ttu(). The sibling resource callers (dcn10/dcn20/dcn201) already NULL-check this function's result. Do the same here and skip the split when no free pipe is available. Found by Linux Verification Center…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161651",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:09.100Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161651",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bd4801a8c43294d628e9a176",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: usb: mtu3: don't run gadget completion callbacks with interrupts disabled mtu3_irq() is a threaded handler, so it runs in process…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: mtu3: don't run gadget completion callbacks with interrupts disabled mtu3_irq() is a threaded handler, so it runs in process context, but it takes mtu->lock with spin_lock_irqsave(). mtu3_req_complete() then drops the lock with a plain spin_unlock() around usb_gadget_giveback_request(), which leaves hardware interrupts disabled across the gadget function's completion callback. That breaks any callback that reaches netif_rx(). Since the threaded handler is in neither hardirq nor softirq context, netif_rx() takes its…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161650",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.940Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161650",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_db7be1106e69a5e057a8f265",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: bridge: mcast: Fix source list rollback on failure When the bridge fails to add or replace an MDB entry with a source list,…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: bridge: mcast: Fix source list rollback on failure When the bridge fails to add or replace an MDB entry with a source list, br_mdb_add_group_srcs() rolls back the operation by looking up and deleting the source entries of all the sources that were already processed. This is wrong for two reasons. First, with NLM_F_REPLACE, a source can appear more than once in the source list. Its source entry is deleted when rolling back one occurrence and the lookup fails for the other, triggering a WARN_ON_ONCE() [1]. Second, when…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161649",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.820Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161649",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_40370111e47013e705cb2542",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: devlink: fix bus name copy size in notify filter set devlink_nl_notify_filter_set_doit() stores the bus name and the device name in…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: devlink: fix bus name copy size in notify filter set devlink_nl_notify_filter_set_doit() stores the bus name and the device name in one buffer of data_size bytes, the sum of both attribute lengths plus their terminators. The bus name is copied with nla_strscpy() using the whole data_size as the destination size, and the return value plus one is added to data_offset without checking it. The policy does not limit the length of either string, so the sum can exceed U16_MAX. nla_strscpy() then triggers WARN_ON_ONCE() and returns…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161648",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.700Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161648",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ff5925baff1f09a0519bddd6",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: power: supply: max77759: initialize registration, configurations Booting a Pixel 6 with CONFIG_INIT_STACK_NONE can oops in…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: power: supply: max77759: initialize registration, configurations Booting a Pixel 6 with CONFIG_INIT_STACK_NONE can oops in internal_create_group() while probing the MAX77759 charger. The probe only initializes fwnode and drv_data in its automatic power_supply_config. The power-supply core copies the uninitialized attr_grp into dev->groups, allowing sysfs to follow an invalid attribute-group pointer. The local regulator_config is also only partly initialized. Its unused init_data, regmap and ena_gpiod fields can be consumed by…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161647",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.593Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161647",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_461359794d46861659804643",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: phy: exynos5-usbdrd: Use dynamic phy_cfg size to prevent OOB access The probe loop currently iterates using EXYNOS5_DRDPHYS_NUM…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: phy: exynos5-usbdrd: Use dynamic phy_cfg size to prevent OOB access The probe loop currently iterates using EXYNOS5_DRDPHYS_NUM (2), creating both UTMI and PIPE3 PHY instances regardless of the SoC capability. Several SoCs (Exynos2200, Exynos7870, Exynos850, Exynos990, and ExynosAutoV920) provide phy_cfg arrays containing only a single element. On these SoCs, when the loop reaches index 1, the driver reads past the end of the rodata array, populating the second PHY instance with garbage data. Since the configuration structure…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161646",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.483Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161646",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_282712fb5dbd844a67100d0f",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: parisc: Don't enable interrupts in ipi_interrupt() ipi_interrupt() briefly enables interrupts between IPI operations to \"let in any…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: parisc: Don't enable interrupts in ipi_interrupt() ipi_interrupt() briefly enables interrupts between IPI operations to \"let in any pending interrupts\". That dates from commit 7085689ed135 (\"[PARISC] Allow nested interrupts\"), before commit e58aa3d2d0cc (\"genirq: Run irq handlers with interrupts disabled\") made every handler run with interrupts disabled. Enabling interrupts in hardirq context lets other interrupts nest on the IRQ stack, and lockdep rejects it: DEBUG_LOCKS_WARN_ON(lockdep_hardirq_context()) WARNING:…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161645",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.360Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161645",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_38f9d8aa7c5b36551a17acb1",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: parisc: Don't sleep with pdc_lock held when taking down a CPU The firmware may need up to 8 seconds to move a CPU into the…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: parisc: Don't sleep with pdc_lock held when taking down a CPU The firmware may need up to 8 seconds to move a CPU into the rendezvous state, and no other PDC calls may be made meanwhile. So __cpu_die() takes pdc_lock and arch_cpuhp_cleanup_dead_cpu() releases it after waiting with schedule_timeout(). pdc_lock is a spinlock, so this sleeps in atomic context, and when the task migrates while asleep the lock is released on a different CPU than the one whose preempt count it raised: BUG: scheduling while atomic:…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161644",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.223Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161644",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a2d24f21ca3d483adf5f88ec",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: wifi: brcmfmac: skip bus_reset cancel when the work was never initialized When the firmware request fails, brcmf_pcie_setup()…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: brcmfmac: skip bus_reset cancel when the work was never initialized When the firmware request fails, brcmf_pcie_setup() releases its own driver, which runs brcmf_pcie_remove() -> brcmf_bus_cancel_reset_work(). At that point brcmf_alloc() has set bus_if->drvr, but brcmf_attach() has not run, so drvr->bus_reset was never INIT_WORK()ed. cancel_work_sync() on the zeroed work then trips WARN_ON(!work->func) in __flush_work(): brcmfmac 0000:01:00.0: Direct firmware load for brcm/brcmfmac43752-pcie.bin failed with error -2…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161643",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:08.080Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161643",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_983f39ef183a734783b692d8",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: fix UAF after skb_realloc_headroom() in bridged RX In nxpwifi_uap_queue_bridged_pkt(), uap_rx_pd and rx_pkt_hdr…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: fix UAF after skb_realloc_headroom() in bridged RX In nxpwifi_uap_queue_bridged_pkt(), uap_rx_pd and rx_pkt_hdr point into the original skb->data buffer. If skb_headroom(skb) is less than NXPWIFI_MIN_DATA_HEADER_LEN, skb_realloc_headroom() allocates a new skb and kfree_skb() frees the old skb, leaving uap_rx_pd and rx_pkt_hdr dangling when updating station and bridge statistics (in addition to rx_pkt_hdr->eth803_hdr.h_source having been partially overwritten in the SNAP-to-Ethernet-II header move). Cache…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161642",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.973Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161642",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3fa7c25214a370e80632e474",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: mptcp: pm: kernel: c-flag: keep local_addr_used in sync The ID was marked as used before incrementing local_addr_used counter when…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: pm: kernel: c-flag: keep local_addr_used in sync The ID was marked as used before incrementing local_addr_used counter when the families were not matching. Marking endpoints as used while they are not can have an impact on the local_addr_used counter when endpoints not linked to the initial subflow are removed -- CAP_NET_ADMIN is required -- and active connections have such badly marked endpoints. In this case, the local counter will be decremented while it shouldn't. If the counter was already at 0, this warning will…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161641",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.850Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161641",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_44a6d5af7f4cfec67472efc5",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: client: unlock reconnect_mutex before putting session on terminate In smb2_reconnect_server(), when server->terminate is set,…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: unlock reconnect_mutex before putting session on terminate In smb2_reconnect_server(), when server->terminate is set, the early exit path calls cifs_put_tcp_session(server, true) while still holding pserver->reconnect_mutex and unlocks pserver->reconnect_mutex afterwards. Dropping the last session reference can free server (which equals pserver for primary channels), causing mutex_unlock() to touch freed memory; the normal done: label at the end of the same function explicitly unlocks reconnect_mutex before…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161640",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.723Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-161640",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0b39b1a68116c07db25bad09",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't warn if a teardown races with the connection setup smbdirect_connect_negotiate_start() and…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't warn if a teardown races with the connection setup smbdirect_connect_negotiate_start() and smbdirect_accept_connect_request() create the memory pools and the QP, which may sleep, and then take a recv_io from the pool, with a WARN_ON_ONCE() if that fails. But a concurrent teardown can set first_error in the meantime, e.g. when the waiter of a connect times out or is interrupted or the listener is torn down, and then smbdirect_connection_get_recv_io() returns NULL although the pool was just filled: CPU0…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161639",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.610Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161639",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c27e0f11cbb02915c58bc708",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't warn about a status changed by a concurrent teardown syzbot reported this warning:…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't warn about a status changed by a concurrent teardown syzbot reported this warning: expected[RESOLVE_ADDR_RUNNING] != DISCONNECTED first_error=-ERESTARTSYS local=127.0.0.1:51036 remote=127.0.0.1:445 WARNING: fs/smb/smbdirect/connect.c:307 at smbdirect_connect_rdma_event_handler+0x1e02/0x2820 fs/smb/smbdirect/connect.c:307, CPU#1: kworker/u8:7/198 Workqueue: rdma_cm cma_work_handler Call Trace: cma_cm_event_handler+0xac/0x2c0 drivers/infiniband/core/cma.c:2181 cma_work_handler+0x265/0x520…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161638",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.490Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161638",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_53066710d9b06c445ad8399e",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: gpiolib: fix stack out-of-bounds access in gpiochip_add_hog() In gpiochip_add_hog(), parsing a device tree with an excessively…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: gpiolib: fix stack out-of-bounds access in gpiochip_add_hog() In gpiochip_add_hog(), parsing a device tree with an excessively large \"#gpio-cells\" property causes a stack out-of-bounds write when populating the GPIO specification. The value read from #gpio-cells is used to copy the values into right places in struct fwnode_reference_args but that struct's args field is an array of size NR_FWNODE_REFERENCE_ARGS so a value larger than it will make the loop write past the end of that array. If #gpio-cells is 0, we can trigger a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161637",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.383Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.4,
+      "cve": "CVE-2026-161637",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4cdcbf1de7868baed2767944",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: s390/dasd: Fix wrong free and refcount leak in build_check_tcw error path dasd_eckd_build_check_tcw() allocates its request with…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: s390/dasd: Fix wrong free and refcount leak in build_check_tcw error path dasd_eckd_build_check_tcw() allocates its request with dasd_fmalloc_request(), but its out_err path frees it with dasd_sfree_request(). The latter uses a different pool and therefor, leading to invalid pointer arithmetic and a crash. Use the matching dasd_ffree_request() instead. The same error path also leaves start_priv->count incremented without ever decrementing it again. This leaks a permanent reference on every build failure. Decrement it before…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161636",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.247Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161636",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e0aa275483e54121fde8c903",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: reject invalid LE supervision timeout relationships The LE parameter validator calculates an unsigned maximum latency by…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: reject invalid LE supervision timeout relationships The LE parameter validator calculates an unsigned maximum latency by subtracting one from a truncated quotient. If the quotient is zero, this wraps and accepts invalid parameters. Exact quotient boundaries also accept equality where the supervision timeout must be greater. Compare the products directly after checking the field bounds. The validated interval and latency limits keep the products within int. This enforces the strict timeout relationship without…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161635",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:07.107Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161635",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0a7b924932d0d4d548814e38",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: mgmt: reply to cancelled mgmt commands instead of silently dropping The kernel sets HCI_AUTO_OFF when a controller is…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: mgmt: reply to cancelled mgmt commands instead of silently dropping The kernel sets HCI_AUTO_OFF when a controller is first registered and starts a 2-second timer. On slower boots bluetoothd and the HCI_AUTO_OFF timer can race: hci_power_off() is already queued while bluetoothd is still in the middle of its adapter setup sequence. hci_cmd_sync_clear() then cancels any pending mgmt commands with -ECANCELED, including the MGMT_OP_REMOVE_ADV_MONITOR sent by reset_adv_monitors() early in the setup sequence. When…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161634",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.977Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161634",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_94f739a54ced2826252a8bf0",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: iio: proximity: hx9023s: Allocate trigger before requesting IRQ An IRQ handler that already read trigger_enabled can poll…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: iio: proximity: hx9023s: Allocate trigger before requesting IRQ An IRQ handler that already read trigger_enabled can poll data->trig after buffer disable. Detaching the virtual IRQ does not join this physical IRQ, and trigger deselection can drop the consumer reference. Devres may then free the trigger before joining the handler. Allocate the trigger before requesting the IRQ so devres joins the handler before dropping the allocation reference. This issue was identified as part of our ongoing research while reviewing kernel…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161633",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.863Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161633",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2beaa1cc6c21b777a9369e87",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: backing-file: pass RWF_NOAPPEND to synchronous writes pwritev2() with RWF_NOAPPEND ignores the offset and appends the data on an…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: backing-file: pass RWF_NOAPPEND to synchronous writes pwritev2() with RWF_NOAPPEND ignores the offset and appends the data on an overlayfs or FUSE passthrough file that was opened with O_APPEND, and the call still returns success. The flag must make the write go to the given offset even though the file is in append mode. Any user who can write to the file is affected, with the default mount options. overlayfs and FUSE passthrough forward the reads and writes on their files to a backing file on an underlying filesystem,…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161632",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.737Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161632",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4d9a46d93ff0a58810adc3d6",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: vhost-scsi: reject delayed virtqueue setup vhost_scsi_set_endpoint() allocates command pools only for I/O virtqueues that are…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: vhost-scsi: reject delayed virtqueue setup vhost_scsi_set_endpoint() allocates command pools only for I/O virtqueues that are already set up, but publishes the backend for every virtqueue. Userspace can complete a skipped queue after attaching the endpoint, then kick it with scsi_tags uninitialized and trigger the alloc_hint warning in sbitmap_get(). Delayed virtqueue setup is not supported. Leave skipped I/O virtqueues inactive and reject changes to the vring size or addresses while an endpoint is attached. Userspace must…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161631",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.593Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161631",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_13e4bd21c229144da7133ed5",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: btrfs: reject refs=0 subvolume without DEAD in SUBVOL_SYNC_WAIT btrfs_ioctl_subvol_sync() assumes that a cached root with zero…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: btrfs: reject refs=0 subvolume without DEAD in SUBVOL_SYNC_WAIT btrfs_ioctl_subvol_sync() assumes that a cached root with zero references has BTRFS_ROOT_SUBVOL_DEAD set, and asserts that before waiting for the cleaner. Two states break the assumption: - A corrupt ROOT_ITEM with zero references and a matching orphan item, on a writable filesystem. - A failed subvolume deletion. btrfs_delete_subvolume() zeroes the root references, aborts the transaction, which forces the filesystem read-only, and then clears DEAD again. No…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161630",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.480Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161630",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_84ced894837ecae166e3bfc9",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: dm crypt: fix use of uninitialized percpu_counter in ctr error path If percpu_counter_init() fails in crypt_ctr() (e.g.",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: dm crypt: fix use of uninitialized percpu_counter in ctr error path If percpu_counter_init() fails in crypt_ctr() (e.g. when the underlying percpu allocation fails under memory pressure or fault injection), the error path jumps to \"bad\", which calls crypt_dtr(). crypt_dtr() then evaluates WARN_ON(percpu_counter_sum(&cc->n_allocated_pages) != 0) and calls percpu_counter_destroy() on a counter that was never initialized, because __percpu_counter_init_many() returns -ENOMEM before calling raw_spin_lock_init() on fbc->lock. With…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161629",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.327Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161629",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8d679346ba1af1bd4914f5c2",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: gpio: keep the chip reference when deferred setup fails gpiochip_setup_devs() runs once gpiolib has been initialized and finishes…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: gpio: keep the chip reference when deferred setup fails gpiochip_setup_devs() runs once gpiolib has been initialized and finishes the registration of the chips that were added before that. When the registration of such a chip fails, the function drops the reference taken in gpiochip_add_data_with_key() with gpio_device_put(), and only then logs the error through &gdev->dev. For these chips that reference is the last one, so gpiodev_release() frees gdev: the dev_err() dereferences freed memory, and the chip is still linked in…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161628",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.207Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.4,
+      "cve": "CVE-2026-161628",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_26148f4fb0fc94741e36425e",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: s390/dasd: Don't trust userspace-supplied result field in format check BIODASDCHECKFMT used to copy the entire format_check_t…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: s390/dasd: Don't trust userspace-supplied result field in format check BIODASDCHECKFMT used to copy the entire format_check_t struct from userspace, including the result/unit/rec/num_records/blksize/ key_length fields that are output fields only. dasd_eckd_format_evaluate_tracks() relies on cdata->result being zero to decide whether to apply an index correction (i--/pos--) after a successful check. A caller that pre-sets result to a non-zero value can suppress that correction, leaving pos advanced past the last valid entry;…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161627",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:06.060Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161627",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_813e8359ae25c854f685ae8c",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: bpf: Fix the join of fp+0 with a value that is not a pointer to stack arg_track follows pointers to the stack through registers and…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf: Fix the join of fp+0 with a value that is not a pointer to stack arg_track follows pointers to the stack through registers and spills. Scalar evolution and the removal of dead slots rely on it to know which slots an insn reads and writes. Where two paths meet, a register can be fp-N on one path and not a pointer to the stack on the other path. There is no value for that. The join adds a fake second offset, fp+0: with two offsets no store through the register is a certain write. But for fp+0 the fake offset is the offset…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161626",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:05.950Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161626",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d58b19318752cd34f4d92ddb",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: virtio-blk: clamp max_segments to virtqueue ring size In virtblk_add_req(), each request consumes 2 extra descriptors (out_hdr and…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: virtio-blk: clamp max_segments to virtqueue ring size In virtblk_add_req(), each request consumes 2 extra descriptors (out_hdr and in_hdr) in addition to the data scatter-gather segments. When a hypervisor (e.g. QNX Hypervisor) advertises VIRTIO_BLK_F_SEG_MAX with seg_max = 1024 alongside a 1024-entry split ring (vring.num = 1024) and VIRTIO_RING_F_INDIRECT_DESC disabled, lim->max_segments is set to 1024. When the block layer submits requests with 1023 or 1024 data segments, total_sg reaches 1025 or 1026. This exceeds…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161625",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:05.823Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161625",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2096c8529923e048d233a616",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: bpf: Use the inner transport header after a decap If skb->encapsulation is set, qdisc_pkt_len_segs_init() reads the TCP header of a…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf: Use the inner transport header after a decap If skb->encapsulation is set, qdisc_pkt_len_segs_init() reads the TCP header of a GSO packet at skb->inner_transport_header. Otherwise it uses skb->transport_header. A decap with BPF_F_ADJ_ROOM_DECAP_L4_{GRE,UDP} removes the outer transport header. It clears skb->encapsulation if no tunnel flag remains in gso_type. The result in BPF_ADJ_ROOM_MAC mode is: before | MAC | outer IP | GRE | inner IP | TCP | payload transport_header ^ ^ inner_transport_header after | MAC | inner IP…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161624",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:05.710Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161624",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cb621dfa161c578d0ad484b3",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: net: stmmac: re-apply taprio offload in __stmmac_open() and stmmac_resume() The core soft reset issued by stmmac_init_dma_engine(),…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: stmmac: re-apply taprio offload in __stmmac_open() and stmmac_resume() The core soft reset issued by stmmac_init_dma_engine(), called from stmmac_hw_setup(), clears the MTL_EST registers. Nothing re-applies the taprio offload afterwards, so priv->est->enable stays true while the hardware EST block is left disabled: taprio keeps being reported as offloaded, the TX/XDP paths keep dropping frames larger than priv->est->max_sdu[], and the programmed base time is stale. Re-apply the offload from __stmmac_open() and…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161623",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:05.573Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161623",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_60c906a8552814261d287428",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_core: Convert hci_conn flags to a bitmap struct hci_conn stores its flags in a single unsigned long, but the…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_core: Convert hci_conn flags to a bitmap struct hci_conn stores its flags in a single unsigned long, but the HCI_CONN_* enum already has 33 entries (up to HCI_CONN_PA_SYNC_FAILED = 32), so on 32-bit architectures set_bit()/test_bit() on the highest flags access memory past the flags field, aliasing the adjacent conn_reason field. Fix this by declaring flags with DECLARE_BITMAP() sized by a new __HCI_CONN_NUM_FLAGS terminator so it can accommodate any number of flags.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161622",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:05.463Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161622",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7b6f2a627d1a92709d66cb9d",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: ACPI: scan: Do not hold physical_node_lock across device_offline() and device_online() acpi_bus_offline() and acpi_bus_online()…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ACPI: scan: Do not hold physical_node_lock across device_offline() and device_online() acpi_bus_offline() and acpi_bus_online() hold the physical_node_lock of the ACPI device being hot-removed while they call device_offline() and device_online() for its physical nodes. Offlining a CPU this way takes cpu_add_remove_lock and the CPU hotplug lock under physical_node_lock, and lockdep connects that to the uevent attribute of platform devices, whose store method takes physical_node_lock in acpi_primary_dev_companion():…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161621",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:05.293Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161621",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0d657938cc38d322e42fe93f",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: tracing/probes: Reject array count on non-dereference string sources The runtime array loop (FETCH_OP_LP_ARRAY) for string types…",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing/probes: Reject array count on non-dereference string sources The runtime array loop (FETCH_OP_LP_ARRAY) for string types requires a preceding memory dereference instruction so it can advance the pointer address on each iteration. Non-dereference string sources such as $comm, immediate strings, and eprobe event fields cannot be indexed as pointer arrays, but finalize_fetch_insn() still accepts an array count on them and emits an invalid FETCH_OP_LP_ARRAY sequence. Reject string array counts when the preceding operation…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161620",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:05.147Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161620",
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3a56b5f4609c29f96e7c206b",
+      "title": "A security flaw has been discovered in Mercury B360G 1.0.5 Build 20241220.",
+      "summary": "A security flaw has been discovered in Mercury B360G 1.0.5 Build 20241220. The affected element is an unknown function of the file /bin/dms of the component dms Service. The manipulation of the argument mac results in buffer overflow. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161582",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:04.850Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-161582",
+      "cwes": [
+        "CWE-119",
+        "CWE-120"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6e78a16b3f3587b25019f2da",
+      "title": "DateTime versions before 1.69 for Perl return wrong dates and read out of bounds via integer overflow for very large years.",
+      "summary": "DateTime versions before 1.69 for Perl return wrong dates and read out of bounds via integer overflow for very large years. DateTime is a date and time object for Perl. _rd2ymd multiplies a day count by 4 and by 12 with no overflow check when converting it to a year, month and day. The multiplication overflows for years above about 6.3 quadrillion with 64-bit integers, or 1.47 million with 32-bit integers, and the resulting month can be less than 1. The XS implementation uses that month as an index and reads before the start of its month tables. The pure-Perl implementation returns wrong…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161368",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:02.727Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 3.7,
+      "cve": "CVE-2026-161368",
+      "cwes": [
+        "CWE-125",
+        "CWE-190"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cb5086fc1eca8287385afcd9",
+      "title": "DateTime versions before 1.69 for Perl allow CPU exhaustion via a per-day loop when adding or subtracting seconds.",
+      "summary": "DateTime versions before 1.69 for Perl allow CPU exhaustion via a per-day loop when adding or subtracting seconds. DateTime is a date and time object for Perl. The XS implementation of _normalize_leap_seconds crosses day boundaries one day at a time, so add(seconds => $n) on an object with a non-floating time zone takes about |$n|/86400 iterations, and nothing limits $n. Perl defers signals while the loop runs, so alarm does not interrupt it. The pure-Perl implementation does not have the loop. An attacker who controls the number of seconds added or subtracted can keep the process busy for as…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161367",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:02.607Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.9,
+      "cve": "CVE-2026-161367",
+      "cwes": [
+        "CWE-407"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a6f19adf2d904a0ab448706b",
+      "title": "MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed.",
+      "summary": "MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed. MIME::Lite is a lightweight MIME message generator. Without Mail::Address, a built-in parser extracts the envelope addresses for send_by_smtp and send_by_smtp_simple, and the sender for sendmail -f. It ends a quoted string at a backslash-escaped quote, so the rest of the display name is read as an address. A header such as \"\\\",\" , \"Bob\" names Alice and Bob, but the message is sent to attacker@example.com and Bob. This is an…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161366",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:02.487Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": "CVE-2026-161366",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_eb0ca2350314b4ee953255bc",
+      "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group).",
+      "summary": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a crafted RTPS DATA message followed by a HEARTBEAT can place a high sequence-number change in StatefulReader::NotifyChanges and cause excessive numeric-gap iteration in the receiver thread. The excessive iteration can consume CPU and block communications. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161322",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:20:00.153Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-161322",
+      "cwes": [
+        "CWE-400",
+        "CWE-407",
+        "CWE-606",
+        "CWE-834"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ef0364b80ad2e0b2743bc272",
+      "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group).",
+      "summary": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, crafted RTPS sequence-number values can reach uncapped arithmetic in SequenceNumber_t and trigger assertions. The assertion failure terminates affected reader processes. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161321",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:19:59.923Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.2,
+      "cve": "CVE-2026-161321",
+      "cwes": [
+        "CWE-617"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1a32a578b21971d5470e40f9",
+      "title": "Joomla Extension - rolandd.com - Multi-factor authentication bypass in administrator SSO login in RO Single Sign On extension 1.0.0-2.3.1 - The system plugin only redirected after a single sign-on…",
+      "summary": "Joomla Extension - rolandd.com - Multi-factor authentication bypass in administrator SSO login in RO Single Sign On extension 1.0.0-2.3.1 - The system plugin only redirected after a single sign-on login when the login was forced, but not for an explicit login request that carries another page in the URL. The requested administrator page was rendered for the freshly logged in user before the multi-factor authentication check of Joomla ran. An attacker who has the identity provider credentials of an administrator can access backend pages without the second factor.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156697",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T16:19:54.567Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7,
+      "cve": "CVE-2026-156697",
+      "cwes": [
+        "CWE-288"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
       "id": "sw_37e18afe36d6fc97ba33d7cd",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December…",
@@ -4022,6 +5317,174 @@
       "cvss": null,
       "cve": null,
       "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b68daad2d06e8f117eb15a81",
+      "title": "Observable response discrepancy vulnerability in Rihef Yazılım ve Danışmanlık Ltd.",
+      "summary": "Observable response discrepancy vulnerability in Rihef Yazılım ve Danışmanlık Ltd. Şti. OxyFitClub allows Account Footprinting. This issue affects OxyFitClub: from 1.0.0 before 1.1.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19428",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T15:18:23.850Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-19428",
+      "cwes": [
+        "CWE-204"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1c654e31581f81f4af67f0bd",
+      "title": "XWiki Blog Application is an XWiki extension to create and manage blogs in a wiki.",
+      "summary": "XWiki Blog Application is an XWiki extension to create and manage blogs in a wiki. It is not bundled with XWiki Standard by default and must be installed manually: only instances where it is installed are affected. The Blog Application evaluates the attacker-controlled title property of a Blog.BlogClass object as Velocity code from the privileged, administrator-authored Blog.BlogSheet document. Because the title is evaluated in the sheet's security context, it runs with the sheet author's rights (programming right), regardless of who authored the page that carries the object. As a result, any…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161909",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T15:18:23.510Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-161909",
+      "cwes": [
+        "CWE-95"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_507de0be3a61c09ad554ddb9",
+      "title": "Joomla Extension - joomboost.com - Stored XSS in Open Graph and Twitter tags in JoomVideos extension 1.0.0-6.1.8 - Titles and descriptions were printed into the Open Graph and Twitter tags of the…",
+      "summary": "Joomla Extension - joomboost.com - Stored XSS in Open Graph and Twitter tags in JoomVideos extension 1.0.0-6.1.8 - Titles and descriptions were printed into the Open Graph and Twitter tags of the page without escaping, allowing members to inject HTML and JavaScript. The issue is fixed in version 6.1.9.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160374",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T15:18:17.637Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.1,
+      "cve": "CVE-2026-160374",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3a12f21bce6d4988cc9959a3",
+      "title": "Joomla Extension - joomboost.com - Default cron job key in JoomVideos extension 1.0.0-6.1.8 - All installations shared the same default cron key, allowing unauthenticated users to trigger the cron…",
+      "summary": "Joomla Extension - joomboost.com - Default cron job key in JoomVideos extension 1.0.0-6.1.8 - All installations shared the same default cron key, allowing unauthenticated users to trigger the cron tasks of the component. The issue is fixed in version 6.1.9.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160373",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T15:18:17.520Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-160373",
+      "cwes": [
+        "CWE-1392"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cc6d227b9e7dd4f15b2cc0a4",
+      "title": "Joomla Extension - joomboost.com - Missing authorization and CSRF checks in counter reset in JoomVideos extension 1.0.0-6.1.8 - Resetting the hits, likes or dislikes of an item required neither the…",
+      "summary": "Joomla Extension - joomboost.com - Missing authorization and CSRF checks in counter reset in JoomVideos extension 1.0.0-6.1.8 - Resetting the hits, likes or dislikes of an item required neither the form token nor the right to edit that item. The issue is fixed in version 6.1.9.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160372",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T15:18:17.397Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-160372",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c41175a9a5ea0951b5ff118f",
+      "title": "Joomla Extension - joomboost.com - Video conversion of arbitrary files in JoomVideos extension 1.0.0-6.1.8 - The video conversion accepted a file other than the stored file of a video the member may…",
+      "summary": "Joomla Extension - joomboost.com - Video conversion of arbitrary files in JoomVideos extension 1.0.0-6.1.8 - The video conversion accepted a file other than the stored file of a video the member may edit, allowing members to have other files processed by the converter. The issue is fixed in version 6.1.9.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160371",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T15:18:17.273Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-160371",
+      "cwes": [
+        "CWE-73"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_07d79ef8ad44e16e7b6b760d",
+      "title": "Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8 - Uploads and imports did not consistently check the form token, the rights of…",
+      "summary": "Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8 - Uploads and imports did not consistently check the form token, the rights of the member, the allowed file types, the file size and the quotas, allowing the upload of files of unintended types. The issue is fixed in version 6.1.9.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160370",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T15:18:17.153Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9,
+      "cve": "CVE-2026-160370",
+      "cwes": [
+        "CWE-434"
+      ],
       "affected": [],
       "activelyExploited": false,
       "action": null,
@@ -10542,28 +12005,6 @@
       "dueDate": null
     },
     {
-      "id": "sw_0a293e06295f1bf5d2fa4bd2",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "source": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sources": [
-        "bleepingcomputer"
-      ],
-      "kind": "news",
-      "published": "2026-12-29T10:56:50.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_cd30c664c6e697fb1eaf881f",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek.",
@@ -10582,28 +12023,6 @@
       "cwes": [],
       "affected": [],
       "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f1b2e5c3f053bbc1f62271fa",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "source": "securityweek",
-      "sourceName": "SecurityWeek",
-      "sources": [
-        "securityweek"
-      ],
-      "kind": "news",
-      "published": "2026-12-29T10:25:43.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": true,
       "action": null,
       "dueDate": null
     },
@@ -13819,9 +15238,9 @@
       "id": "sw_ea7629e318e18a5d4a178f9c",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary `pki.verifyCertificateChain()` accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first `basicConstraints` and `keyUsage` extensions allow it to act as a CA is accepted as one, even if later copies added by the issuing CA say it is not a CA or set a `pathLenConstraint`. Fixed in node-forge 1.4.5. ### Details RFC 5280 section 4.2 says a certificate must not include more than one instance of an extension. node-forge parses every extension in a certificate, and `cert.getExtension()` returns the first one that matches.…",
-      "url": "https://github.com/advisories/GHSA-4f2g-8g52-xpr2",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161320",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -13836,6 +15255,15 @@
         "CWE-295"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -13857,9 +15285,9 @@
       "id": "sw_f82117257f44d451d2e0314e",
       "title": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
       "summary": "### Summary `pki.verifyCertificateChain()` applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted without the anchor's constraints. Fixed in node-forge 1.4.5. ### Details Since 1.4.3 (GHSA-3cc4-3294-vgjf), `pki.verifyCertificateChain()` checks each certificate's names against the nameConstraints of every CA certificate above it in the chain and of the trust anchor in the CA store that issued the last certificate. The…",
-      "url": "https://github.com/advisories/GHSA-m29p-c7xq-xwj3",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161319",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -13874,6 +15302,16 @@
         "CWE-295"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -13895,9 +15333,9 @@
       "id": "sw_1ed8e42c50bd27158dac52fe",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks only subjectAltName extensions using OID 2.5.29.17 even though node-forge also parses deprecated OID 2.5.29.7 under the same extension name. A constrained CA holder can place a forbidden name in the deprecated extension and an allowed name in the current extension so verification checks only the allowed name while cert.getExtension('subjectAltName') returns the unchecked forbidden name to the application. This issue is fixed in…",
-      "url": "https://github.com/advisories/GHSA-3749-gxg9-4qm7",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161318",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -13912,6 +15350,16 @@
         "CWE-295"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -13933,9 +15381,9 @@
       "id": "sw_c4b31f24b9cf9fa5c9b5223f",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares directoryName attributes without decoding UTF8String, BMPString, UniversalString, and TeletexString values consistently, and extracts some URI hosts differently from WHATWG URL parsers. A constrained CA holder can issue a certificate whose excluded or nonpermitted name node-forge compares as a different value, while the application or another component interprets the intended directory name or URI host, causing the certificate to be…",
-      "url": "https://github.com/advisories/GHSA-fx9c-v7fv-x2gr",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161317",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -13943,14 +15391,24 @@
       "kind": "vulnerability",
       "published": "2026-12-28T23:18:36.463Z",
       "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
+      "severity": "high",
+      "cvss": 7.5,
       "cve": "CVE-2026-161317",
       "cwes": [
         "CWE-295",
         "CWE-436"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -14011,9 +15469,9 @@
       "id": "sw_bbadff8bca9316451fedc5c3",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AES-CBC reads the first 16 bytes of an encrypted record as the explicit IV without first checking the fragment length. A malicious server or on-path attacker can send a record with a zero-to-fifteen-byte fragment before MAC validation, causing connection.process() to throw an uncaught invalid-IV-length error and potentially terminate the Node.js process; forge.tls servers and TLS 1.0 connections are not affected. This issue is fixed in…",
-      "url": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161315",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -14021,14 +15479,24 @@
       "kind": "vulnerability",
       "published": "2026-12-28T23:18:36.080Z",
       "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
+      "severity": "high",
+      "cvss": 7.5,
       "cve": "CVE-2026-161315",
       "cwes": [
         "CWE-248",
         "CWE-1284"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 0.9.1",
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -14089,9 +15557,9 @@
       "id": "sw_13b1ccc995f1eb65f21ee3df",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary `forge.form.serialize()` built its result object from form field names without own-property checks, so a field named `__proto__[x]` or `constructor[prototype][x]` set `x` on `Object.prototype`. Someone who can add a named input to a form that a page serializes with `forge.form` can change the page's application logic. Fixed in node-forge 1.4.5. ### Details `forge.form.serialize(form, sep, dict)` (`lib/form.js`) turns each field name into a path, split on the separator (default `.`) and on square brackets, and walks the result object along it. `_addField()` tested `if(obj[name])`…",
-      "url": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161312",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -14100,12 +15568,21 @@
       "published": "2026-12-28T23:18:35.640Z",
       "dateAdded": null,
       "severity": "medium",
-      "cvss": 4.2,
+      "cvss": 5.4,
       "cve": "CVE-2026-161312",
       "cwes": [
         "CWE-1321"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -14362,9 +15839,9 @@
       "id": "sw_f58c265d3c9b5ca578fc1d37",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary `pki.verifyCertificateChain()` compares host names with name constraints literally. A fully qualified host name with a trailing dot, such as `evil.com.`, is the same host as `evil.com` for host name matching, but it was not matched by an excluded subtree for `evil.com`. A name-constrained CA could therefore issue a certificate for a host it is not allowed to certify. Fixed in node-forge 1.4.5. ### Details Name constraints are enforced in `pki.verifyCertificateChain()` since node-forge 1.4.3 (GHSA-3cc4-3294-vgjf). The dNSName, rfc822Name and uniformResourceIdentifier checks…",
-      "url": "https://github.com/advisories/GHSA-g43v-85q5-vxpx",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -14372,14 +15849,24 @@
       "kind": "vulnerability",
       "published": "2026-12-28T23:18:34.240Z",
       "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
+      "severity": "critical",
+      "cvss": 9.1,
       "cve": "CVE-2026-161290",
       "cwes": [
         "CWE-295",
         "CWE-436"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -14401,9 +15888,9 @@
       "id": "sw_58dd13fddf10970195805efd",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary `pki.verifyCertificateChain()` compares a wildcard dNSName such as `*.example.com` with excluded name constraint subtrees as written. Under a CA whose excluded subtrees contain `bank.example.com`, a certificate for `*.example.com` was accepted, although host name matching accepts it for `bank.example.com`. A name-constrained CA could therefore issue a certificate usable for a host it is not allowed to certify. Fixed in node-forge 1.4.5. ### Details Name constraints are enforced in `pki.verifyCertificateChain()` since node-forge 1.4.3 (GHSA-3cc4-3294-vgjf). A dNSName was treated as…",
-      "url": "https://github.com/advisories/GHSA-v534-89xw-5wvm",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -14411,13 +15898,23 @@
       "kind": "vulnerability",
       "published": "2026-12-28T23:18:34.020Z",
       "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
+      "severity": "critical",
+      "cvss": 9.1,
       "cve": "CVE-2026-161288",
       "cwes": [
         "CWE-295"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -14439,9 +15936,9 @@
       "id": "sw_4367de43c0f9dd4ee9bc49d9",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary In node-forge 1.4.5, `pki.verifyCertificateChain()` can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doesn't need to be trusted, so an unauthenticated TLS peer can send one. Fixed in node-forge 1.4.6. Earlier versions are not affected. ### Details The wildcard checks added in 1.4.5 (GHSA-v534-89xw-5wvm) scanned a host name more often than needed: - To decide whether a commonName looks like a host name, the position of the first \".\" was searched again for each `*`. This is quadratic in the…",
-      "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161287",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -14456,6 +15953,15 @@
         "CWE-407"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            "1.4.5"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -14475,8 +15981,8 @@
     },
     {
       "id": "sw_12d059b1a92f2da7654d16ba",
-      "title": "MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes…",
-      "summary": "MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for…",
+      "title": "MikoPBX before 2026.12.32 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes…",
+      "summary": "MikoPBX before 2026.12.32 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for…",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160790",
       "source": "nvd-recent",
       "sourceName": "NVD (recent CVEs)",
@@ -20096,9 +21602,9 @@
       "id": "sw_a181adace98478dd8466c303",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary `pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6. ### Details An RDN can have more than one attribute, such as `O=Good+OU=Evil`. The attributes of all RDNs were compared as one list. RFC 5280, section 7.1, requires that two matching RDNs have the same attributes, in any order. - With a permitted subtree of `O=Good`, the subject `O=Good+OU=Evil` was…",
-      "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159118",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -20113,6 +21619,16 @@
         "CWE-295"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.4.6"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -20134,9 +21650,9 @@
       "id": "sw_8a201cd9f098d2fa14065b2d",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0. ### Details Name constraints apply to the CN only if a certificate has no DNS names in subjectAltName. `pki.verifyCertificateChain()` follows this rule, like OpenSSL. The default `verify` callback of `forge.http.createClient()`, which `forge.xhr` uses too, didn't. A certificate with the CN `victim.example`…",
-      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159117",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -20151,6 +21667,16 @@
         "CWE-297"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.5.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -20248,9 +21774,9 @@
       "id": "sw_18d5d7866366a229e0338e72",
       "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
       "summary": "### Summary `pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0. ### Details SmtpUTF8Mailbox (RFC 9598) is a kind of otherName for internationalized mail addresses. RFC 9598, section 6, extends rfc822Name constraints to these names. node-forge only checked rfc822Name entries and emailAddress attributes of the subject against such constraints, and ignored SmtpUTF8Mailbox names. OpenSSL rejects…",
-      "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159084",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
       "sources": [
         "nvd-recent",
         "github-advisories"
@@ -20265,6 +21791,16 @@
         "CWE-295"
       ],
       "affected": [
+        {
+          "vendor": "digitalbazaar",
+          "product": "forge",
+          "versions": [
+            ">= 1.4.3",
+            "< 1.5.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": null
+        },
         {
           "vendor": null,
           "product": "node-forge",
@@ -22382,50 +23918,6 @@
       ],
       "kind": "news",
       "published": "2026-12-28T16:09:24.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d0c84cb76c9dcbb98be9f70a",
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to…",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-28T16:04:50.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2a51c6ff31db29bf52573add",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and…",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-28T15:47:05.000Z",
       "dateAdded": null,
       "severity": "unknown",
       "cvss": null,
@@ -24717,1478 +26209,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_59d4e706e379479cdf7d7aa0",
-      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Photo Reviews for WooCommerce woo-photo-reviews allows Code Injection.This issue affects…",
-      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Photo Reviews for WooCommerce woo-photo-reviews allows Code Injection.This issue affects Photo Reviews for WooCommerce: from n/a before 1.2.35.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159319",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T08:18:01.887Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-159319",
-      "cwes": [
-        "CWE-80"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_038cb981d6dbf11ee39e557e",
-      "title": "Missing Authorization vulnerability in VillaTheme Checkout Upsell Funnel for WooCommerce checkout-upsell-funnel-for-woo allows Exploiting Incorrectly Configured Access Control Security Levels.This…",
-      "summary": "Missing Authorization vulnerability in VillaTheme Checkout Upsell Funnel for WooCommerce checkout-upsell-funnel-for-woo allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Checkout Upsell Funnel for WooCommerce: from n/a before 1.0.23.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159310",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T08:18:01.697Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-159310",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8c518f5f0d74108318e3a7fd",
-      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in VillaTheme Vargal vargal-additional-variation-gallery-for-woo allows Stored XSS.This issue…",
-      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in VillaTheme Vargal vargal-additional-variation-gallery-for-woo allows Stored XSS.This issue affects Vargal: from n/a before 1.1.4.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158491",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T08:18:01.503Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-158491",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e80f6f47ae9116d911476c20",
-      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Advanced Product Information for WooCommerce woo-advanced-product-information allows Code…",
-      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Advanced Product Information for WooCommerce woo-advanced-product-information allows Code Injection.This issue affects Advanced Product Information for WooCommerce: from n/a before 1.1.11.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158490",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T08:18:01.320Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-158490",
-      "cwes": [
-        "CWE-80"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8c0f78870910b108f97704aa",
-      "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Thank You Page Customizer for WooCommerce woo-thank-you-page-customizer allows Code…",
-      "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Thank You Page Customizer for WooCommerce woo-thank-you-page-customizer allows Code Injection.This issue affects Thank You Page Customizer for WooCommerce: from n/a before 1.2.8.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158487",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T08:18:01.130Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-158487",
-      "cwes": [
-        "CWE-80"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_acb1ebdb31d6c90efb27d47c",
-      "title": "Missing Authorization vulnerability in VillaTheme Checkout Upsell Funnel for WooCommerce checkout-upsell-funnel-for-woo allows Exploiting Incorrectly Configured Access Control Security Levels.This…",
-      "summary": "Missing Authorization vulnerability in VillaTheme Checkout Upsell Funnel for WooCommerce checkout-upsell-funnel-for-woo allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Checkout Upsell Funnel for WooCommerce: from n/a before 1.0.23.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158485",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T08:18:00.910Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-158485",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7a894fb74a365fca6ed106f5",
-      "title": "An improper access control vulnerability exists in the VTS module of the ZTE Z80 Ultra product.",
-      "summary": "An improper access control vulnerability exists in the VTS module of the ZTE Z80 Ultra product. Successful exploitation of this vulnerability may compromise integrity.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108510",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T08:18:00.583Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2,
-      "cve": "CVE-2026-108510",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a5a96fd3d7324150a7254f01",
-      "title": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062.",
-      "summary": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T07:18:29.130Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 10,
-      "cve": "CVE-2026-160603",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9899dbcdfe083b57dc2c6f85",
-      "title": "A security vulnerability has been detected in synaptikcms synaptik-cms up to 1.4.6.",
-      "summary": "A security vulnerability has been detected in synaptikcms synaptik-cms up to 1.4.6. This affects the function handleRename of the file admin/file-manager.php of the component Admin File Manager. The manipulation of the argument item_type leads to unrestricted upload. The attack may be initiated remotely. Upgrading to version 1.4.7 is able to mitigate this issue. The identifier of the patch is 4789473578ea7344c647664b3ede58e9a4f99fd7. It is recommended to upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160602",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T07:18:28.623Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-160602",
-      "cwes": [
-        "CWE-284",
-        "CWE-434"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_685cd30c9c2b5790940fc114",
-      "title": "The MStore API WordPress plugin before 4.22.1 does not perform any authorisation check before applying a caller-supplied approval status to submitted comments and reviews, allowing unauthenticated…",
-      "summary": "The MStore API WordPress plugin before 4.22.1 does not perform any authorisation check before applying a caller-supplied approval status to submitted comments and reviews, allowing unauthenticated attackers to publish arbitrary comments and reviews and bypass the site's comment moderation entirely.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97215",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:25.013Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-97215",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f4b062e37fa94c1b7eb5a675",
-      "title": "The MStore API WordPress plugin before 4.22.1 does not restrict access to one of its public review-listing REST routes, nor redact the data it returns, allowing unauthenticated users to retrieve the…",
-      "summary": "The MStore API WordPress plugin before 4.22.1 does not restrict access to one of its public review-listing REST routes, nor redact the data it returns, allowing unauthenticated users to retrieve the email address of every commenter and reviewer on the site, along with the content of comments that are still awaiting moderation or were left on private posts.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97214",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.907Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-97214",
-      "cwes": [
-        "CWE-200"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f7a9e48f5cdd94e3adf7b0df",
-      "title": "The Optimole WordPress plugin before 4.2.16 does not sanitize SVG files on every upload path while allowing SVG uploads, allowing users with the Author role and above to store files containing…",
-      "summary": "The Optimole WordPress plugin before 4.2.16 does not sanitize SVG files on every upload path while allowing SVG uploads, allowing users with the Author role and above to store files containing scripts that execute in the browser of any user, such as an administrator, who opens them.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96528",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.780Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.8,
-      "cve": "CVE-2026-96528",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_54fabd4f9a283976c3ca2ac9",
-      "title": "The Square Gateway for GiveWP by WPExperts WordPress plugin before 1.3.3 does not perform any authorisation, nonce or capability check on one of its AJAX actions, allowing unauthenticated users to…",
-      "summary": "The Square Gateway for GiveWP by WPExperts WordPress plugin before 1.3.3 does not perform any authorisation, nonce or capability check on one of its AJAX actions, allowing unauthenticated users to retrieve the site's stored payment gateway access token, which permits impersonation of the merchant against the payment provider's API.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94237",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.680Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-94237",
-      "cwes": [
-        "CWE-200"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_580762b02580dfefd1808cce",
-      "title": "The File Manager for Google Drive WordPress plugin before 1.6.8 does not have proper authorisation on one of its file-removal handlers, allowing unauthenticated attackers to delete arbitrary files…",
-      "summary": "The File Manager for Google Drive WordPress plugin before 1.6.8 does not have proper authorisation on one of its file-removal handlers, allowing unauthenticated attackers to delete arbitrary files and folders from the Google Drive account the site is connected to.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88906",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.580Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-88906",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8efaa61b791e0027d46bcb6a",
-      "title": "The Simple Membership WordPress plugin before 4.8.3 does not verify that the code submitted to complete a paid registration matches the targeted member record, and it derives the new WordPress user's…",
-      "summary": "The Simple Membership WordPress plugin before 4.8.3 does not verify that the code submitted to complete a paid registration matches the targeted member record, and it derives the new WordPress user's role from the targeted membership level rather than the one the registrant is entitled to, so on sites where a membership level is mapped to a privileged WordPress role and a member is enrolled at it, unauthenticated attackers can create a WordPress account holding that role.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88786",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.477Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.6,
-      "cve": "CVE-2026-88786",
-      "cwes": [
-        "CWE-269"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_aed9671943e933e48bd2cd6b",
-      "title": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier…",
-      "summary": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84255",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.373Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-84255",
-      "cwes": [
-        "CWE-287"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_18de139f422ab32e94de1dce",
-      "title": "The SupportCandy WordPress plugin before 3.5.4 does not properly validate attachment ownership when a ticket is created or replied to, allowing any authenticated customer with Subscriber-level access…",
-      "summary": "The SupportCandy WordPress plugin before 3.5.4 does not properly validate attachment ownership when a ticket is created or replied to, allowing any authenticated customer with Subscriber-level access and above to bind another customer's private ticket attachment to their own ticket and then download it, disclosing other customers' private support attachments.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81023",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.260Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-81023",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ba8a6edfa987647f41b944dc",
-      "title": "The Breeze Cache WordPress plugin before 2.5.14 does not validate a third-party service identifier it extracts from the rendered page before using it to build a remote request, and caches the fetched…",
-      "summary": "The Breeze Cache WordPress plugin before 2.5.14 does not validate a third-party service identifier it extracts from the rendered page before using it to build a remote request, and caches the fetched response under a fixed name without recording which identifier produced it, allowing unauthenticated users to make the site host and serve attacker-chosen JavaScript from its own origin on all of its front-end pages. Exploitation requires a non-default option to be enabled and the site to be using the third-party service.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79711",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.160Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-79711",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_90a9c9220469265df253940a",
-      "title": "The WPFunnels WordPress plugin before 3.13.0, wpfunnels-pro WordPress plugin before 2.10.0 do not validate that the product being added to the cart is one the offer was configured for, and perform no…",
-      "summary": "The WPFunnels WordPress plugin before 3.13.0, wpfunnels-pro WordPress plugin before 2.10.0 do not validate that the product being added to the cart is one the offer was configured for, and perform no authorisation check before applying a custom price to it, allowing unauthenticated users to buy arbitrary products at a fraction of their price or, in some configurations, for nothing.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79629",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:24.060Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-79629",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b9538bf49285553ecc7ac90c",
-      "title": "The WPFunnels WordPress plugin before 3.13.0, wpfunnels-pro WordPress plugin before 2.10.0 do not correctly verify that the caller owns the order named in a request before modifying it, and a second…",
-      "summary": "The WPFunnels WordPress plugin before 3.13.0, wpfunnels-pro WordPress plugin before 2.10.0 do not correctly verify that the caller owns the order named in a request before modifying it, and a second handler returns any order's key to anyone, allowing unauthenticated users to enumerate orders, read their keys, and add products to other customers' orders.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79628",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:23.957Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-79628",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_03c9c7feb3beb8be1575c88c",
-      "title": "The MultiVendorX WordPress plugin before 5.0.18 does not correctly authorise requests to its host MultiVendorX WordPress plugin before 5.0.18's REST API, treating a permission grant intended for…",
-      "summary": "The MultiVendorX WordPress plugin before 5.0.18 does not correctly authorise requests to its host MultiVendorX WordPress plugin before 5.0.18's REST API, treating a permission grant intended for reads as covering writes as well, allowing unauthenticated users to disclose store orders, customers and coupons and to create, modify and delete store records.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74924",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:23.830Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-74924",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_64af0bf9b777b0415ba8ade9",
-      "title": "The analyticswp WordPress plugin before 2.3.0 does not restrict access to AJAX actions that generate site analytics reports, allowing unauthenticated users to retrieve non-public analytics data or…",
-      "summary": "The analyticswp WordPress plugin before 2.3.0 does not restrict access to AJAX actions that generate site analytics reports, allowing unauthenticated users to retrieve non-public analytics data or have it emailed to an address of their choosing.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19648",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:23.500Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-19648",
-      "cwes": [
-        "CWE-284"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7535299e28c8cf220a0bf24c",
-      "title": "The analyticswp WordPress plugin before 2.3.0 does not restrict access to an AJAX action that returns stored analytics events, allowing unauthenticated users to retrieve visitor IP addresses, visited…",
-      "summary": "The analyticswp WordPress plugin before 2.3.0 does not restrict access to an AJAX action that returns stored analytics events, allowing unauthenticated users to retrieve visitor IP addresses, visited URLs and the email addresses of visitors who were logged in.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19647",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:23.393Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-19647",
-      "cwes": [
-        "CWE-200"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_45ea9a3eef66cd3fdb12eab7",
-      "title": "The User Frontend WordPress plugin before 4.3.15 does not properly validate its nonce when processing frontend registrations, allowing attackers to make logged-in users create and be silently logged…",
-      "summary": "The User Frontend WordPress plugin before 4.3.15 does not properly validate its nonce when processing frontend registrations, allowing attackers to make logged-in users create and be silently logged into an attacker-controlled account via a CSRF attack.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17564",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:23.280Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-17564",
-      "cwes": [
-        "CWE-352"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3dfebedcdd4289c634613d20",
-      "title": "A weakness has been identified in embedchain 0.1.128.",
-      "summary": "A weakness has been identified in embedchain 0.1.128. Affected by this issue is the function Add of the file embedchain/deployment/modal.com/app.py of the component Deployment Templates. Executing a manipulation of the argument source/data_type can lead to server-side request forgery. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160601",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:23.023Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-160601",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3015bc4574ab9be4cd4dc485",
-      "title": "A security flaw has been discovered in OpenBMB ChatDev 0.1.0.",
-      "summary": "A security flaw has been discovered in OpenBMB ChatDev 0.1.0. Affected by this vulnerability is the function create_local_tool of the file server/routes/tools.py of the component Local Tool Installation Endpoint. Performing a manipulation results in code injection. The attack can be initiated remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160600",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:22.760Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.5,
-      "cve": "CVE-2026-160600",
-      "cwes": [
-        "CWE-74",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_03d85d79303e87a15b7846b6",
-      "title": "A vulnerability was identified in usememos memos up to 26.11.3/26.12.0-rc.2.",
-      "summary": "A vulnerability was identified in usememos memos up to 26.11.3/26.12.0-rc.2. Affected is the function findMemosByUID of the file server/api/user_service_memo_import.go of the component Memo Import API. Such manipulation leads to authorization bypass. It is possible to launch the attack remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160599",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:22.510Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-160599",
-      "cwes": [
-        "CWE-285",
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5ca14bc5013db3837dd90fb2",
-      "title": "A vulnerability was determined in windmill-labs windmill up to 1.884.1.",
-      "summary": "A vulnerability was determined in windmill-labs windmill up to 1.884.1. This impacts the function create_schedule of the component Schedule Creation Handler. This manipulation of the argument script_path causes incorrect authorization. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.885.0 will fix this issue. Patch name: 4b715c422a75e93ac9a6aa9b9c74a31ba786734c. You should upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160598",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T06:18:22.257Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.1,
-      "cve": "CVE-2026-160598",
-      "cwes": [
-        "CWE-285",
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_37ceed876f75913b1e7a2e81",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the…",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-28T05:46:55.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7fc17c503b365d6e9cfeb8cf",
-      "title": "David-Crty Databasement 1.0.0 before 1.7.8 passes Redis/Valkey passwords via the redis-cli -a command-line flag and persists the command string in backup job logs, which allows authenticated…",
-      "summary": "David-Crty Databasement 1.0.0 before 1.7.8 passes Redis/Valkey passwords via the redis-cli -a command-line flag and persists the command string in backup job logs, which allows authenticated low-privilege users (such as viewer or demo-mode users) to obtain cleartext production Redis/Valkey credentials.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160700",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:41.543Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-160700",
-      "cwes": [
-        "CWE-532"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_dca6e169225cdf9b421751a8",
-      "title": "In VoiceMode before 9.2.0, the opt-in whisper_install and kokoro_install MCP tools accepted an unvalidated caller-supplied install_dir parameter and executed shutil.rmtree (when force_reinstall was…",
-      "summary": "In VoiceMode before 9.2.0, the opt-in whisper_install and kokoro_install MCP tools accepted an unvalidated caller-supplied install_dir parameter and executed shutil.rmtree (when force_reinstall was enabled) or git reset --hard and git clean -fd on that path, allowing a caller to delete arbitrary writable directories or discard uncommitted work in an enclosing git repository. This was fixed in 9.2.0 by removing install_dir from the MCP tools, verifying that the target directory is the top of an expected upstream git checkout before deletion or reset, and coercing string boolean parameters.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160699",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:41.347Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.2,
-      "cve": "CVE-2026-160699",
-      "cwes": [
-        "CWE-73"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_651f64f0c5f719832b7a028e",
-      "title": "Vstorm full-stack-ai-agent-template (aka fastapi-fullstack) before 0.2.23 has incorrect access control in generated FastAPI RAG applications.",
-      "summary": "Vstorm full-stack-ai-agent-template (aka fastapi-fullstack) before 0.2.23 has incorrect access control in generated FastAPI RAG applications. Authenticated users can clone third-party sync source credentials across tenants via POST /knowledge-bases/{kb_id}/sync-sources/{source_id}/clone, query unauthorized collections via POST /rag/search, and perform write or delete actions on knowledge bases with only read access. In addition, GET /rag/status/stream lacks authentication and exposes tenant status events.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160698",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:41.143Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.4,
-      "cve": "CVE-2026-160698",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4e1f02f43df744a4078a27a0",
-      "title": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke…",
-      "summary": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160697",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:40.997Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-160697",
-      "cwes": [
-        "CWE-306"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1883fd5e2e4578ec217aaf35",
-      "title": "In MaxKB before 2.10.11-lts, an incorrect authorization vulnerability in TaskSourceTriggerView.get and TaskSourceTriggerView.Operate.get (apps/trigger/views/trigger.py) allows any authenticated…",
-      "summary": "In MaxKB before 2.10.11-lts, an incorrect authorization vulnerability in TaskSourceTriggerView.get and TaskSourceTriggerView.Operate.get (apps/trigger/views/trigger.py) allows any authenticated low-privilege workspace member holding the default USER role to read trigger configurations of private applications and tools owned by other users or administrators in the same workspace, because bare RoleConstants.USER.get_workspace_role() was passed directly into the OR-evaluated @has_permissions decorator without an Operate.SELF resource ownership constraint. Successful exploitation discloses…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160696",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:40.770Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-160696",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4515bf273048882f7ae6c908",
-      "title": "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request…",
-      "summary": "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to the attacker's domain. While Vibe Kanban is running, this lets the page use the local API as that user to read machine and configuration information, list directories, change the app config, add MCP servers with…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160695",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:40.560Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-160695",
-      "cwes": [
-        "CWE-306"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8b256afa1fe7d5cfa4cc4b08",
-      "title": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the…",
-      "summary": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's parsed query collection. A remote attacker who holds any HTTP-Redirect SAMLResponse signed by a trusted identity provider, for example a signed LogoutResponse, can place a forged, unsigned SAMLResponse in front of it with a percent-encoded parameter name or a second '?' in the query string. The signature check passes on the genuine message and the forged one is processed, which…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160694",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:40.343Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-160694",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d48e0ad1f98d7f5bfb049541",
-      "title": "A flaw has been found in MasterKale SimpleWebAuthn up to 13.3.1.",
-      "summary": "A flaw has been found in MasterKale SimpleWebAuthn up to 13.3.1. Impacted is the function validateCertificatePath of the file packages/server/src/helpers/validateCertificatePath.ts of the component Certificate Chain Handler. This manipulation causes improper following of a certificate's chain of trust. The attack can be initiated remotely. Upgrading to version 13.3.2 is recommended to address this issue. Patch name: 67a41fed3dfd96cab1dcf414f6d1792a72e06e35 8a53d70f42bcbb7c744ef1b90e6db35bc4b26d06 dd0d73c716a528e6645efafbd43a972b64df71f9. The affected component should be upgraded.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160498",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:40.040Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-160498",
-      "cwes": [
-        "CWE-295",
-        "CWE-296"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e61c69dc7fa79af815e86adc",
-      "title": "A vulnerability was detected in humanwhocodes humanfs up to 0.16.7.",
-      "summary": "A vulnerability was detected in humanwhocodes humanfs up to 0.16.7. This issue affects the function copy/copyAll of the file packages/node/src/node-hfs.js of the component humanfs-node. The manipulation results in path traversal. Attacking locally is a requirement. Upgrading to version 0.16.8 is capable of addressing this issue. The patch is identified as 22bbaa4487a3e6c1197ca619840de4615d0c3404. You should upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160497",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:39.750Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.8,
-      "cve": "CVE-2026-160497",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_203a1509fac2a3c6968312b3",
-      "title": "A security vulnerability has been detected in ai-action code-ollama up to 0.36.0.",
-      "summary": "A security vulnerability has been detected in ai-action code-ollama up to 0.36.0. This vulnerability affects the function grepSearch in the library /var/lib/apt/lists/* of the file src/utils/tools/filesystem/grep.ts of the component grep_search. The manipulation of the argument Pattern leads to os command injection. An attack has to be approached locally. The exploit has been disclosed publicly and may be used. Upgrading to version 0.36.1 is able to resolve this issue. The identifier of the patch is 35292b8b375a7a3560d90bf31fcf4238dd7ad86f. It is advisable to upgrade the affected component.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160496",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:39.363Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 1.9,
-      "cve": "CVE-2026-160496",
-      "cwes": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_72bdd8622687bcf4fe1e1da5",
-      "title": "A weakness has been identified in djust-org djust up to 1.0.9/1.1.0.",
-      "summary": "A weakness has been identified in djust-org djust up to 1.0.9/1.1.0. This affects the function two of the component Template Auto-Escaping. Executing a manipulation of the argument it can lead to cross site scripting. The attack may be performed from remote. Upgrading to version 1.0.10, 1.1.1 and 1.2.0 is able to mitigate this issue. Upgrading the affected component is advised.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160495",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:39.010Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160495",
-      "cwes": [
-        "CWE-79",
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fef24943c4e5b9c2ad314313",
-      "title": "Relative path traversal and External control of file name or path vulnerability in bizwell xClick allows Path Traversal and Accessing Functionality Not Properly Constrained by ACLs.",
-      "summary": "Relative path traversal and External control of file name or path vulnerability in bizwell xClick allows Path Traversal and Accessing Functionality Not Properly Constrained by ACLs. This issue affects xClick: R2, R3, and R3.1.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157207",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:38.643Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-157207",
-      "cwes": [
-        "CWE-23",
-        "CWE-73"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_91847b8f91e0ed8f428386f8",
-      "title": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL…",
-      "summary": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection. This issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157206",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:38.513Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-157206",
-      "cwes": [
-        "CWE-37",
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cc442e94436a420455779faf",
-      "title": "Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows Directory Indexing.",
-      "summary": "Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows Directory Indexing. This issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157205",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:38.357Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-157205",
-      "cwes": [
-        "CWE-548"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_28d089a84dddfb4b4084b6e0",
-      "title": "Authentication bypass by Assumed-Immutable data vulnerability in jiransecurity OfficeHARD VEX allows Accessing/Intercepting/Modifying HTTP Cookies.",
-      "summary": "Authentication bypass by Assumed-Immutable data vulnerability in jiransecurity OfficeHARD VEX allows Accessing/Intercepting/Modifying HTTP Cookies. This issue affects OfficeHARD VEX: from 3.0.06-18 through 3.0.06-36.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157204",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:38.207Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-157204",
-      "cwes": [
-        "CWE-302"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_27f42b7d06a4ab01eea1f602",
-      "title": "TTProxy provided by TeraTerm Project contains an unchecked return value vulnerability.",
-      "summary": "TTProxy provided by TeraTerm Project contains an unchecked return value vulnerability. If a user connects to a malicious server, Tera Term may crash.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137699",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:38.013Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-137699",
-      "cwes": [
-        "CWE-252"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5cbd9e4efc9f081148177b17",
-      "title": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain a signed-to-unsigned conversion error vulnerability.",
-      "summary": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain a signed-to-unsigned conversion error vulnerability. If a user connects to a malicious server, data in the affected product's memory may be disclosed, or the affected product may crash.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137698",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:37.817Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-137698",
-      "cwes": [
-        "CWE-195"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e4ac384f26f9a46a26e5f805",
-      "title": "TTSSH2 provided by TeraTerm Project contains an out-of-bounds read vulnerability.",
-      "summary": "TTSSH2 provided by TeraTerm Project contains an out-of-bounds read vulnerability. If a user connects to a malicious server, data in Tera Term's memory may be disclosed, or Tera Term may crash.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137697",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:37.637Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-137697",
-      "cwes": [
-        "CWE-125"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9d97a0143be5881833bf56d7",
-      "title": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in a data length calculation for a received packet.",
-      "summary": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in a data length calculation for a received packet. If a user connects to a malicious server, Tera Term may behave unexpectedly or crash.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137696",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:37.463Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-137696",
-      "cwes": [
-        "CWE-191"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_dc0fab92c06dacc893ca19f6",
-      "title": "TTSSH2 provided by TeraTerm Project contains an integer overflow vulnerability.",
-      "summary": "TTSSH2 provided by TeraTerm Project contains an integer overflow vulnerability. If a user connects to a malicious server, Tera Term may behave unexpectedly or crash.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137695",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:37.280Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-137695",
-      "cwes": [
-        "CWE-190"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3320b15e61a78bb3e9c19a5a",
-      "title": "TTProxy provided by TeraTerm Project contains an off-by-one error vulnerability.",
-      "summary": "TTProxy provided by TeraTerm Project contains an off-by-one error vulnerability. If a user connects to a malicious server, Tera Term may behave unexpectedly or crash.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137694",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:37.090Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-137694",
-      "cwes": [
-        "CWE-193"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d16a85ea45824a8ed1ff7d4e",
-      "title": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds write vulnerability.",
-      "summary": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds write vulnerability. If a user connects to a malicious server, the affected product may crash, or arbitrary code may be executed.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137693",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:36.907Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-137693",
-      "cwes": [
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e5aa9a47b6bb2d082e20ab1c",
-      "title": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error handler.",
-      "summary": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error handler. If a user connects to a malicious server, Tera Term may crash, or arbitrary code may be executed.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137692",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:36.640Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-137692",
-      "cwes": [
-        "CWE-191"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_73f877aa1ec3e39bd756506b",
-      "title": "Improper restriction of XML external entity reference vulnerability in JiranSoft CrossEditor4 allows Serialized Data External Linking.",
-      "summary": "Improper restriction of XML external entity reference vulnerability in JiranSoft CrossEditor4 allows Serialized Data External Linking. This issue affects CrossEditor4: from 4.0.0.01 through 4.6.1.06.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109840",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:36.290Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-109840",
-      "cwes": [
-        "CWE-611"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_562ac495c2d5559f971ea17c",
-      "title": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in JiranSoft CrossEditor4 allows Stored XSS.",
-      "summary": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in JiranSoft CrossEditor4 allows Stored XSS. This issue affects CrossEditor4: from 4.0.0.01 through 4.6.1.06.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103638",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:35.983Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-103638",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d94cfb7a71840252e16035ce",
-      "title": "Server-Side request forgery (SSRF) vulnerability in JiranSoft CrossEditor4 allows Server Side Request Forgery.",
-      "summary": "Server-Side request forgery (SSRF) vulnerability in JiranSoft CrossEditor4 allows Server Side Request Forgery. This issue affects CrossEditor4: from 4.0.0.01 through 4.6.1.06.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103637",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T05:19:34.067Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-103637",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_16af60b0303319e6f3fc1808",
-      "title": "The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof certain camera models to access the system.",
-      "summary": "The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof certain camera models to access the system.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86559",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T04:18:04.737Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-86559",
-      "cwes": [
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e61606b5a785122999fb07f0",
-      "title": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.4 determines the client IP address from the client-controlled Forwarded and X-Forwarded-For request headers, via actix-web's…",
-      "summary": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.4 determines the client IP address from the client-controlled Forwarded and X-Forwarded-For request headers, via actix-web's ConnectionInfo::realip_remote_addr, in the mod version download (/v1/mods/{id}/version/{version}/download), GitHub device-flow login (POST /v1/login/github), and login polling (POST /v1/login/github/poll) endpoints. A remote unauthenticated attacker can spoof their IP address to inflate mod download counts, or to bypass the IP binding of GitHub device-flow login attempts and hijack another user's login when combined…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160693",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T04:18:04.500Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-160693",
-      "cwes": [
-        "CWE-348"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f2d8abaa486e9d2abafef14d",
-      "title": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to…",
-      "summary": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP address, can obtain the victim's login attempt identifier and poll POST /v1/login/github/poll to receive the victim's Geode session once the victim completes GitHub authorization, resulting in account…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160692",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T04:18:04.263Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9,
-      "cve": "CVE-2026-160692",
-      "cwes": [
-        "CWE-291"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_447c0d4f8cfaebbe349a8081",
-      "title": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's…",
-      "summary": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160691",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T04:18:04.037Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.5,
-      "cve": "CVE-2026-160691",
-      "cwes": [
-        "CWE-1390"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1698fb91c0be16daadfbd388",
-      "title": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application.",
-      "summary": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth application), can exchange it for a Geode authentication token and take over the victim's Geode account, including verified developer, index staff, or administrator accounts that can publish or approve…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160690",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T04:18:03.797Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.4,
-      "cve": "CVE-2026-160690",
-      "cwes": [
-        "CWE-346"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9a80ef7c5988eb6f1fe4e683",
-      "title": "Geode Server (geode-sdk/server) 0.57.0 before 0.61.4 applies its server-side request forgery (SSRF) destination filter only during DNS resolution, so it is not applied to IP-literal URLs, to…",
-      "summary": "Geode Server (geode-sdk/server) 0.57.0 before 0.61.4 applies its server-side request forgery (SSRF) destination filter only during DNS resolution, so it is not applied to IP-literal URLs, to redirects to IP-literal targets, or to any request when an outbound proxy is configured. The filter also does not block 6to4, NAT64, IPv4-compatible IPv6, Teredo, or 0.0.0.0/8 addresses. An authenticated attacker who can submit mod download URLs can make the server send GET requests to internal network destinations, and can use differing error responses to determine whether those requests succeeded.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160689",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T04:18:03.590Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160689",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -26226,6 +26246,6 @@
         "items": 10
       }
     },
-    "durationMs": 10873
+    "durationMs": 10854
   }
 }
