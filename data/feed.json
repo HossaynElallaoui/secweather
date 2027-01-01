@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:01:18.436Z",
+  "generatedAt": "2027-01-01T03:44:19.675Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_880a690acb0603cc334e87dc",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make…",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "thehackernews",
+      "sourceName": "The Hacker News",
+      "sources": [
+        "thehackernews"
+      ],
+      "kind": "news",
+      "published": "2027-01-01T02:03:26.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_7d4dfa18bdea9e2705dab4ce",
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -1840,162 +1862,6 @@
       "dueDate": null
     },
     {
-      "id": "sw_3fceb9f840dd9d007a103412",
-      "title": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
-      "summary": "### Summary HTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `<%` or `\\x3c%` as `x ejs.render(html); // Unchanged ejs.render(output); // → x ``` The same happens with: ```js await minify(' x ', { decodeEntities: true }); // → \">x await minify(' ', { minifyJS: true }); // → await minify('', { collapseWhitespace: true }); // → \"> await minify(' {{a}} ', { decodeEntities: true }); // → {{a}} ``` ### Impact Attackers who can get text into a page before it is minified can…",
-      "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:52:20.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 0,
-      "cve": "CVE-2026-162103",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            "<= 5.6.3"
-          ],
-          "fixedIn": [
-            "5.6.4"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            "<= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            "<= 8.0.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a58da8a4dd1c80ee3844d79b",
-      "title": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
-      "summary": "With `minifyJS` or `minifyCSS`, HTML Minifier could write escaped ampersands in attribute values (e.g., `\\u0026#34;` in event handlers) as character references, which browsers decode, so that untrusted text could end the string it’s in and run as code. The same problem affects scripts (`minifyJS`) and style sheets (`minifyCSS`) in unencoded `srcdoc` attributes, where it can add markup that runs scripts without user interaction, and `style` attributes (`minifyCSS`), where it can add styles. These affect `html-minifier` from 5.0.0 and `html-minifier-next` (`srcdoc` scripts from 1.4.x, the…",
-      "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:51:28.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162104",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            ">= 0.6.0, <= 5.6.2"
-          ],
-          "fixedIn": [
-            "5.6.3"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            "<= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            "<= 8.0.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9d3f52739d4546899a7bebb8",
-      "title": "HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
-      "summary": "**Fixed in html-minifier 5.6.2.** Users of html-minifier-next should move to html-minifier 5.6.2 or later; users of html-minifier-terser can do so at their discretion, if there is no fix for html-minifier-terser. Beyond what’s reported below: * `` comments in untrusted text have the same effect as template delimiters. * A single text can be enough, e.g., in a single-quoted attribute value, or with `decodeEntities` or `quoteCharacter`. * Versions before html-minifier 5.0.0 are affected, too, though not by the exact proof of concept below. **Workaround:** Setting `ignoreCustomFragments: []`…",
-      "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:43:42.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162106",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            ">= 1.0.0, <= 5.6.1"
-          ],
-          "fixedIn": [
-            "5.6.2"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            ">= 1.0.0, <= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            ">= 5.0.0, <= 8.0.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_22f944a01e2e1d9b60fdb818",
       "title": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
       "summary": "### Summary Under default options (`optimizationLevel: 1`, `noext: false`), `Minimatch.mergeRows()` recomputes the full prefix/suffix key matrix via `this.#mergeKeys()` inside the per-column loop (`for (let k = 0; k () for (const g of groups.values()) { if (g.length this.globParts[i]![k]!) const glob = `@(${alts.join('|')})` if (glob.length > MAX_PATTERN_LENGTH || extglobCount(glob) > MAX_EXTGLOBS) continue this.globParts[first]![k] = glob this.set[first]![k] = this.parse(glob) as Matcher for (const i of rest) drop.add(i) } if (drop.size) { merged = true this.set = this.set.filter((_, i) =>…",
@@ -2056,333 +1922,6 @@
           "fixedIn": [
             "1.12.0"
           ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_bb1f8549fd00c2dc1af8fd40",
-      "title": "Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering",
-      "summary": "### Summary Three Mongoose methods copy user-supplied options with plain assignment: `Query.prototype.setOptions()`, `Query.prototype.tailable()` and `Aggregate.prototype.option()`. If the options object has an own `__proto__` key, as objects produced by `JSON.parse()` can, the copy calls the `__proto__` setter instead of creating a property. That replaces the prototype of the options object with an attacker-controlled object. Mongoose then reads the injected values as if they were inherited options. Applications that pass untrusted objects as query or aggregate options usually remove…",
-      "url": "https://github.com/advisories/GHSA-5cx5-32j5-vrmm",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:15:59.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162116",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "mongoose",
-          "versions": [
-            ">= 6.0.0-0, < 6.13.15"
-          ],
-          "fixedIn": [
-            "6.13.15"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "mongoose",
-          "versions": [
-            ">= 7.0.0-0, < 7.8.17"
-          ],
-          "fixedIn": [
-            "7.8.17"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "mongoose",
-          "versions": [
-            ">= 8.0.0-0, < 8.24.14"
-          ],
-          "fixedIn": [
-            "8.24.14"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "mongoose",
-          "versions": [
-            ">= 9.0.0-0, < 9.13.5"
-          ],
-          "fixedIn": [
-            "9.13.5"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b25617b49cb4a385b133c709",
-      "title": "HTML Minifier: XSS through malformed markup read differently than in browsers",
-      "summary": "### Summary HTML Minifier read some malformed markup differently than browsers do. Text that browsers treat as part of a tag, a comment, or an attribute value could therefore become a tag in the output, and run scripts. Default options are affected. ### Details With default options: 1. **End tags with quoted values.** Browsers ignore attributes on end tags, including any `>` in their values. HTML Minifier ended the tag at the first `>` where the value also contained a `` as an unknown element, HTML Minifier read it as `textarea`, and wrote it that way. 3. **Split tags.** Where `` comments…",
-      "url": "https://github.com/advisories/GHSA-8qm5-hj8f-2jcg",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:14:11.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162107",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            "<= 5.6.0"
-          ],
-          "fixedIn": [
-            "5.6.1"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            "<= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            "<= 8.0.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8e6216480e837f75d9874b9e",
-      "title": "HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements",
-      "summary": "### Summary Browsers read the content of `noscript` (with scripting enabled), `noframes`, and `noembed` elements as text that ends at the first matching end tag, even one in an attribute value, comment, script, or style sheet. HTML Minifier processed this content as markup, without regard for such end tags. Harmless input could therefore become output that runs scripts. ### Details There are two ways this happens: 1. **Decoded end tags.** `decodeEntities`, `minifyCSS`, `minifyJS`, and the minification of `srcdoc` attributes could turn escaped end tags (`</noscript>`, `\\3c/noscript\\3e`,…",
-      "url": "https://github.com/advisories/GHSA-rhj3-8v7v-9x9v",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:10:01.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162109",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            "<= 5.6.0"
-          ],
-          "fixedIn": [
-            "5.6.1"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            "<= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            "<= 8.0.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_294977b59842d033c865f200",
-      "title": "HTML Minifier: Denial of service through quadratic processing time on crafted input",
-      "summary": "### Summary Several regular expressions in HTML Minifier take quadratic time on long runs of whitespace and other characters. Small crafted documents can block the process for seconds, and larger ones for minutes, even with default options. ### Details Doubling the input takes about four times as long. Examples for 64 KB of input with `html-minifier@5.6.0`: | Input | Options | Time | | --- | --- | --- | | `''` | Default | 10.9 s | | `' x '` | Default | 6.7 s | | `''` | Default | 5.7 s | | `' '` | Default | 5.6 s | | `''` | Default | 4.6 s | | `''` | Default | 4.4 s | | `' '` | `minifyJS` |…",
-      "url": "https://github.com/advisories/GHSA-8hjf-fpv2-qp3w",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:08:48.000Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 0,
-      "cve": "CVE-2026-162110",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            "<= 5.6.0"
-          ],
-          "fixedIn": [
-            "5.6.1"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            "<= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            "<= 8.0.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a2d28feab838c54457d22758",
-      "title": "HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts",
-      "summary": "## Summary `createUrlMinifier(site)` in `src/lib/urls.js` uses the WHATWG `URL` parser to decide whether a URL is same-origin, then shortens same-origin URLs to a path-relative or root-relative string. The parser operates on the raw HTML attribute text, not on the value a browser sees after HTML character-reference decoding, and it strips ASCII TAB/LF/CR before parsing. When the input is a safe absolute same-origin URL such as `https://example.com/javascript:alert(1)`, `new URL()` keeps `j` literally (and treats `#106;...` as the fragment), so the URL is classified as same-origin.…",
-      "url": "https://github.com/advisories/GHSA-64vc-xmc6-68xc",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:08:12.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162112",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            "<= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            ">= 0.6.7, <= 5.5.3"
-          ],
-          "fixedIn": [
-            "5.6.0"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            "<= 8.0.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9da572df31bcad12f756500c",
-      "title": "HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled",
-      "summary": "## Summary `processScripts` (documented for client-side template types such as `text/ng-template` and `text/x-handlebars-template`) minifies the body of a matching ` `. That body is HTML raw text: the browser ends it at the first ``: 1. **Attribute values with `decodeEntities`**. `title=\"</script>…\"` becomes `title=\"…\"`. Attribute quoting escapes only quotes. 2. **`textarea`/`title` RCDATA with `decodeEntities`**. `RE_ESCAPE_LT_RAW_TEXT` re-escapes only `' await minify(page(' Hello '), { processScripts: ['text/x-template'], decodeEntities: true }) await minify(page('</script><img src=x…",
-      "url": "https://github.com/advisories/GHSA-w94h-pxwq-2r67",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-30T00:06:35.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162111",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            "<= 9.1.4"
-          ],
-          "fixedIn": [],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            ">= 1.5.0, <= 5.5.3"
-          ],
-          "fixedIn": [
-            "5.6.0"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-terser",
-          "versions": [
-            "<= 8.0.0"
-          ],
-          "fixedIn": [],
           "ecosystem": "npm"
         }
       ],
@@ -2779,95 +2318,6 @@
       "dueDate": null
     },
     {
-      "id": "sw_8f152dba00bebae0f499e93f",
-      "title": "UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection",
-      "summary": "The regular expression patterns used to recognize the `Naver` InApp browser and `Archos` devices can take a very long time to process certain specially crafted User-Agent strings, which can keep a server busy for a long time. Only server-side use of UAParser.js is affected, and the impact is availability only. When UAParser.js runs in a browser, an attacker can only slow down their own page. The fixes are in these commits: - https://github.com/faisalman/ua-parser-js/commit/40a3b94f5e751c16ab5683c31fd0ca0df7e6e6a3 -…",
-      "url": "https://github.com/advisories/GHSA-xmcr-vgrj-vxj8",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T23:15:30.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162117",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "ua-parser-js",
-          "versions": [
-            ">= 0.1.0, <= 0.7.41"
-          ],
-          "fixedIn": [
-            "0.7.42"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "ua-parser-js",
-          "versions": [
-            ">= 1.0.0, <= 1.0.41"
-          ],
-          "fixedIn": [
-            "1.0.42"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "ua-parser-js",
-          "versions": [
-            ">= 2.0.0, <= 2.0.10"
-          ],
-          "fixedIn": [
-            "2.0.11"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "@ua-parser-js/pro-personal",
-          "versions": [
-            ">= 2.0.0, <= 2.0.10"
-          ],
-          "fixedIn": [
-            "2.0.11"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "@ua-parser-js/pro-business",
-          "versions": [
-            ">= 2.0.0, <= 2.0.10"
-          ],
-          "fixedIn": [
-            "2.0.11"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "@ua-parser-js/pro-enterprise",
-          "versions": [
-            ">= 2.0.0, <= 2.0.10"
-          ],
-          "fixedIn": [
-            "2.0.11"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
       "id": "sw_e7d882a4212c240474954fc6",
       "title": "OpenTelemetry-Go: Malformed HTTP input can cause loss of unrelated spans in an OTLP export batch",
       "summary": "### Summary The OpenTelemetry Go OTLP exporters can place a string containing invalid UTF-8 into a protobuf string field. Protobuf marshaling then rejects the entire export request. In a reproduced trace configuration, an unauthenticated HTTP request supplies the malformed string through its `User-Agent` header. When the resulting span shares a batch with spans from other requests, none of the spans in that batch reach the collector. Repeated malformed requests can cause continuing trace loss while the application continues serving requests. ### Affected configuration and attacker capability…",
@@ -3166,221 +2616,6 @@
             "1.48.0"
           ],
           "ecosystem": "go"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7e469de7646bf3377e475a2f",
-      "title": "HTML Minifier: Cross-site scripting via decoded CSS escapes in minified `style` elements",
-      "summary": "### Summary With `minifyCSS` enabled (including the comprehensive preset and the CLI’s `--zero` mode), CSS escapes in strings and `url()` values are decoded by Lightning CSS and the result is written back into `style` elements unchecked. CSS that spells `` only through escapes (e.g., `\\3c /style>`) ends the element early after minification, letting following text be parsed as markup. In inline SVG, decoded `` closes. ### Impact Cross-site scripting where pages place untrusted values into CSS inside `style` elements (e.g., via a template engine’s CSS escaping) and are minified with…",
-      "url": "https://github.com/advisories/GHSA-82cr-xv6r-xmmx",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T23:10:45.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 0,
-      "cve": "CVE-2026-162115",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "html-minifier",
-          "versions": [
-            ">= 5.0.0, <= 5.5.0"
-          ],
-          "fixedIn": [
-            "5.5.1"
-          ],
-          "ecosystem": "npm"
-        },
-        {
-          "vendor": null,
-          "product": "html-minifier-next",
-          "versions": [
-            ">= 4.0.2, <= 9.1.2"
-          ],
-          "fixedIn": [
-            "9.1.3"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_440c14826578529d04e354c5",
-      "title": "node-tar ignores the ustar path prefix when the version field isn't '00', unlike GNU tar and Python",
-      "summary": "## Summary node-tar joins the 155-byte ustar `prefix` field onto the entry name only when the magic+version bytes exactly equal `ustar\\0` + ASCII `00`. A version field of two NUL bytes (`ustar\\0\\0\\0`) — which GNU tar 1.35 and Python `tarfile` both accept as valid ustar and for which they both honor the prefix — causes node-tar to skip the entire prefix-join block, so the path becomes just the short `name` and the attacker-controlled 155-byte prefix (which can carry directory components or `../` traversal) is silently dropped. All three parsers read the archive cleanly; node-tar is the lone…",
-      "url": "https://github.com/advisories/GHSA-8282-h5g3-523j",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T23:09:30.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.7,
-      "cve": "CVE-2026-162097",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "tar",
-          "versions": [
-            "<= 8.0.4"
-          ],
-          "fixedIn": [
-            "8.0.5"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2dbdd9c8482204bfd030bb1a",
-      "title": "node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile",
-      "summary": "## Summary node-tar aborts only when a GNU long-name/long-link entry follows a PAX header (the direction fixed in commit `e14c074`). The symmetric order — a GNU `L`/`K` entry *then* a PAX `x` header for the same entry — is not guarded. node-tar prefers the PAX value (agreeing with GNU tar), but Python `tarfile` (3.13/3.14) prefers the GNU-long value, producing a clean entry-name and symlink-linkpath differential. The maintainer's own `e14c074` commit message asserts \"a PAX header after a GNU long name is read, because all the programs agree on it\" — empirically false on Python 3.14. ## Root…",
-      "url": "https://github.com/advisories/GHSA-844h-fxvq-x544",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T23:08:20.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.7,
-      "cve": "CVE-2026-162099",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "tar",
-          "versions": [
-            "<= 8.0.4"
-          ],
-          "fixedIn": [
-            "8.0.5"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_40512358edb233fde1446e01",
-      "title": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar",
-      "summary": "## Summary When a ustar header declares typeflag `0` (regular file) but has a name ending in `/`, node-tar reclassifies it to a Directory and then force-zeros its size, discarding the non-zero native ustar size field. The parser then interprets the bytes the header declared as its body as the NEXT header blocks, surfacing entries that both GNU tar and Python `tarfile` hide. Because npm extracts packages with node-tar, a supply-chain audit scanner built on GNU tar or Python sees a benign archive while `npm install` (node-tar) extracts the smuggled files. ## Root Cause In `src/header.ts`: -…",
-      "url": "https://github.com/advisories/GHSA-p4w4-63wp-74wq",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T23:01:11.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.7,
-      "cve": "CVE-2026-162100",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "tar",
-          "versions": [
-            "<= 8.0.4"
-          ],
-          "fixedIn": [
-            "8.0.5"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_77a795946aee5b2505b9b4bf",
-      "title": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
-      "summary": "### Summary When a PAX extended header (`x`) is larger than `maxMetaEntrySize` (1 MiB by default), node-tar silently ignores it and continues. If that header carried a `size` record for the next entry, node-tar uses the ustar `size` field instead, so it frames the archive differently from GNU tar and Python `tarfile`. Bytes that those tools treat as the *content* of one file are parsed by node-tar as *additional archive entries* and extracted. The result is a tarball whose contents differ depending on the tool that reads it: a reviewer or scanner using GNU tar / Python sees a harmless…",
-      "url": "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T22:58:20.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.7,
-      "cve": "CVE-2026-162101",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "tar",
-          "versions": [
-            "<= 8.0.3"
-          ],
-          "fixedIn": [
-            "8.0.4"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_41dc430af08351f4ddb79679",
-      "title": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
-      "summary": "### Summary The README says that the parser reads archives in the same way as GNU tar and bsdtar, \"Thus an archive cannot show different entries to this package than to GNU tar or bsdtar\" (README.md, \"What extract() does\"). There is one exception in the code. When the parser refuses a header as TAR_ENTRY_INVALID (\"linkpath forbidden\" or \"linkpath required\"), it moves on by one 512-byte block. The size in that header is not used to skip the body, so the body is read as more headers. The pending PAX and GNU long name fields of the refused header are also not cleared, so they apply to the next…",
-      "url": "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T22:58:02.000Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-162102",
-      "cwes": [],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "tar",
-          "versions": [
-            "<= 8.0.2"
-          ],
-          "fixedIn": [
-            "8.0.3"
-          ],
-          "ecosystem": "npm"
         }
       ],
       "activelyExploited": false,
@@ -3716,6 +2951,1836 @@
       "cwes": [],
       "affected": [],
       "activelyExploited": true,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a41a127eabc2b59ece00cddd",
+      "title": "FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the netsend escalation method of process_escalations() in lib/NMISNG.pm that allows authenticated users with Engineer,…",
+      "summary": "FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the netsend escalation method of process_escalations() in lib/NMISNG.pm that allows authenticated users with Engineer, Manager, or Administrator privileges to execute arbitrary commands as root. The contact part of a netsend: escalation target is interpolated without sanitization into an smbclient (or net send) command executed through Perl backticks, so an attacker who configures an escalation policy with shell metacharacters in the target gets the commands executed by the root escalation process when a matching…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56110",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:22.573Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-56110",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_36159c2c050fd2e9f73f702f",
+      "title": "FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the fping_loop() function of the nmisd daemon that allows authenticated users with Engineer, Manager, or Administrator…",
+      "summary": "FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the fping_loop() function of the nmisd daemon that allows authenticated users with Engineer, Manager, or Administrator privileges to execute arbitrary commands as root. The node host/IP address is not validated when a node is added or edited and is joined into an fping command line that nmisd runs through Perl's open() with a shell, so an attacker who stores shell metacharacters in a node's host field gets the commands executed as root during availability polling.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56108",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:22.403Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-56108",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c810a3c522ebd4283e1e81ba",
+      "title": "FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the SMS notification module (lib/Notify/sms.pm) that allows authenticated users with Engineer, Manager, or Administrator…",
+      "summary": "FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the SMS notification module (lib/Notify/sms.pm) that allows authenticated users with Engineer, Manager, or Administrator privileges to execute arbitrary commands as root. The module concatenates the Mobile field of a contact into a curl command line executed through Perl backticks without sanitization, so an attacker who stores shell metacharacters in a contact's Mobile field and references that contact in an SMS escalation policy gets the commands executed by the root escalation process when a matching event, such…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54392",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:22.200Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-54392",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8f152dba00bebae0f499e93f",
+      "title": "UAParser.js is a JavaScript library to detect browsers, operating systems, CPUs, and devices from user-agent data.",
+      "summary": "UAParser.js is a JavaScript library to detect browsers, operating systems, CPUs, and devices from user-agent data. From 0.1.0 until 0.7.42, 1.0.42, and 2.0.11 in ua-parser-js, and from 2.0.0 until 2.0.11 in the @ua-parser-js/pro-personal, @ua-parser-js/pro-business, and @ua-parser-js/pro-enterprise packages, the regular expressions used for Naver InApp browser and Archos device detection can exhibit polynomial backtracking on crafted User-Agent strings. Server-side parsing can keep a worker busy for an extended period and reduce service availability. Browser-side use only allows an attacker…",
+      "url": "https://github.com/advisories/GHSA-xmcr-vgrj-vxj8",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:21.877Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-162117",
+      "cwes": [
+        "CWE-1333"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "ua-parser-js",
+          "versions": [
+            ">= 0.1.0, <= 0.7.41",
+            ">= 1.0.0, <= 1.0.41",
+            ">= 2.0.0, <= 2.0.10"
+          ],
+          "fixedIn": [
+            "0.7.42",
+            "1.0.42",
+            "2.0.11"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "@ua-parser-js/pro-personal",
+          "versions": [
+            ">= 2.0.0, <= 2.0.10"
+          ],
+          "fixedIn": [
+            "2.0.11"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "@ua-parser-js/pro-business",
+          "versions": [
+            ">= 2.0.0, <= 2.0.10"
+          ],
+          "fixedIn": [
+            "2.0.11"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "@ua-parser-js/pro-enterprise",
+          "versions": [
+            ">= 2.0.0, <= 2.0.10"
+          ],
+          "fixedIn": [
+            "2.0.11"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_bb1f8549fd00c2dc1af8fd40",
+      "title": "Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering",
+      "summary": "Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0-0 until 6.13.15, 7.8.17, 8.24.14, and 9.13.5, applications that pass untrusted objects as query or aggregate options, for example through Model.find() or Model.aggregate(), are vulnerable because the options reach Query.prototype.setOptions(), Query.prototype.tailable(), or Aggregate.prototype.option() and an own __proto__ key can replace the prototype of a copied options object. Mongoose subsequently reads inherited values as options, allowing application filtering based on deletion or…",
+      "url": "https://github.com/advisories/GHSA-5cx5-32j5-vrmm",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:21.633Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.8,
+      "cve": "CVE-2026-162116",
+      "cwes": [
+        "CWE-1321"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "mongoose",
+          "versions": [
+            ">= 6.0.0-0, < 6.13.15",
+            ">= 7.0.0-0, < 7.8.17",
+            ">= 8.0.0-0, < 8.24.14",
+            ">= 9.0.0-0, < 9.13.5"
+          ],
+          "fixedIn": [
+            "6.13.15",
+            "7.8.17",
+            "8.24.14",
+            "9.13.5"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_7e469de7646bf3377e475a2f",
+      "title": "HTML Minifier: Cross-site scripting via decoded CSS escapes in minified `style` elements",
+      "summary": "HTML Minifier is an HTML minifier written in JavaScript. From 5.0.0 until 5.5.1, minifyCSS can decode CSS escapes in strings and URL values and write a literal closing style tag into a style element without re-escaping it. Browsers end the raw-text style element at that sequence, so following attacker-controlled text becomes live markup; inline SVG and CDATA transformations provide related paths to the same boundary failure. Exploitation requires untrusted values in CSS-escaped style content and minifyCSS, including the comprehensive preset or CLI zero mode. This issue is fixed in HTML…",
+      "url": "https://github.com/advisories/GHSA-82cr-xv6r-xmmx",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:21.470Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.7,
+      "cve": "CVE-2026-162115",
+      "cwes": [
+        "CWE-79",
+        "CWE-116"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            ">= 5.0.0, <= 5.5.0"
+          ],
+          "fixedIn": [
+            "5.5.1"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            ">= 4.0.2, <= 9.1.2"
+          ],
+          "fixedIn": [
+            "9.1.3"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_f559d39e10320f1f52b377fa",
+      "title": "janeczku Calibre-Web before 0.6.28 contains a missing authorization vulnerability that allows authenticated users without Edit Public Shelves permission to modify a shared shelf's stored book order…",
+      "summary": "janeczku Calibre-Web before 0.6.28 contains a missing authorization vulnerability that allows authenticated users without Edit Public Shelves permission to modify a shared shelf's stored book order by sending a GET request with a sort parameter to render_show_shelf(), which fails to call check_shelf_edit_permissions() before invoking change_shelf_order(). Attackers can craft a GET request to /shelf// to permanently alter the shelf's book order in the database, affecting the view of all users including the shelf owner and compromising the integrity of shelf ordering.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162114",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:21.263Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-162114",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a2d28feab838c54457d22758",
+      "title": "HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts",
+      "summary": "HTML Minifier is an HTML minifier written in JavaScript. From 0.6.7 until 5.6.0, the minifyURLs option compares and shortens raw attribute text rather than the URL as browsers decode it. The option is disabled by default and is reachable only when it is enabled with the site's URL. Character references, encoded slashes or backslashes, leading control characters, scheme-like relative URLs, and ambiguous host or login text can therefore cause a safe absolute same-origin URL to be emitted as a JavaScript URL or as a scheme-relative URL for another host. A victim clicking a rewritten JavaScript…",
+      "url": "https://github.com/advisories/GHSA-64vc-xmc6-68xc",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:21.093Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.7,
+      "cve": "CVE-2026-162112",
+      "cwes": [
+        "CWE-79",
+        "CWE-601"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            "<= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            ">= 0.6.7, <= 5.5.3"
+          ],
+          "fixedIn": [
+            "5.6.0"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            "<= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_9da572df31bcad12f756500c",
+      "title": "HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled",
+      "summary": "HTML Minifier is an HTML minifier written in JavaScript. From 1.5.0 until 5.6.0, the minifiers can decode escaped closing script or style tags while recursively minifying processScripts template bodies in attributes, textarea or title content, styles, and style attributes. The nested minifier does not account for the outer raw-text element, so the decoded end tag can terminate it and expose following attacker-controlled markup before any client-side template engine runs. The issue requires processScripts with decodeEntities or minifyCSS, including the comprehensive preset, and can cause…",
+      "url": "https://github.com/advisories/GHSA-w94h-pxwq-2r67",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:20.880Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-162111",
+      "cwes": [
+        "CWE-79",
+        "CWE-116"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            "<= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            ">= 1.5.0, <= 5.5.3"
+          ],
+          "fixedIn": [
+            "5.6.0"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            "<= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_294977b59842d033c865f200",
+      "title": "HTML Minifier is a highly effective, configurable, and well-tested web page minifier.",
+      "summary": "### Summary Several regular expressions in HTML Minifier take quadratic time on long runs of whitespace and other characters. Small crafted documents can block the process for seconds, and larger ones for minutes, even with default options. ### Details Doubling the input takes about four times as long. Examples for 64 KB of input with `html-minifier@5.6.0`: | Input | Options | Time | | --- | --- | --- | | `''` | Default | 10.9 s | | `' x '` | Default | 6.7 s | | `''` | Default | 5.7 s | | `' '` | Default | 5.6 s | | `''` | Default | 4.6 s | | `''` | Default | 4.4 s | | `' '` | `minifyJS` |…",
+      "url": "https://github.com/advisories/GHSA-8hjf-fpv2-qp3w",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:20.680Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-162110",
+      "cwes": [
+        "CWE-407",
+        "CWE-1333"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            "<= 5.6.0"
+          ],
+          "fixedIn": [
+            "5.6.1"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            "<= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            "<= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_5ff0f9184bab93caa3bc6374",
+      "title": "A security vulnerability has been detected in doramart DoraCMS up to 1.1.1.",
+      "summary": "A security vulnerability has been detected in doramart DoraCMS up to 1.1.1. Affected by this issue is the function sent of the file routes/users.js. Such manipulation leads to dynamically-determined object attributes. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161525",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:19.920Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-161525",
+      "cwes": [
+        "CWE-913",
+        "CWE-915"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_9108913c229c30234e660d0b",
+      "title": "A weakness has been identified in smithyhq sqladmin up to 0.34.0.",
+      "summary": "A weakness has been identified in smithyhq sqladmin up to 0.34.0. Affected by this vulnerability is the function Admin.ajax_lookup of the file sqladmin/application.py of the component Ajax Lookup. This manipulation causes missing authorization. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161523",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:19.617Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-161523",
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2031cb2e6f068ca20d43fc13",
+      "title": "A security flaw has been discovered in CodeIgniter up to 4.7.6.",
+      "summary": "A security flaw has been discovered in CodeIgniter up to 4.7.6. Affected is the function URI::filterPath/Router::handle of the file system/HTTP/URI.php of the component URI Path Filtering. The manipulation results in double decoding of the same data. The attack may be performed from remote. The exploit has been released to the public and may be used for attacks. Upgrading to version 4.7.7 is able to address this issue. The patch is identified as 9c456e4762668349e9c32f29c9fb82e278c45b32. You should upgrade the affected component. The vendor was contacted early about this disclosure.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161506",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:19.347Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-161506",
+      "cwes": [
+        "CWE-172",
+        "CWE-174"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_20f3c40432d26e739d3ada87",
+      "title": "A vulnerability was identified in IDRIX VeraCrypt up to 1.26.31.",
+      "summary": "A vulnerability was identified in IDRIX VeraCrypt up to 1.26.31. This impacts the function TCOpenVolume of the file src/Driver/Ntvol.c of the component Kernel Driver. The manipulation leads to incorrect authorization. Local access is required to approach this attack. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161504",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:19.100Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.8,
+      "cve": "CVE-2026-161504",
+      "cwes": [
+        "CWE-285",
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e5885ac8c69a01a60a4d5fa5",
+      "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) disables authentication by default on multiple services or API routes, including some that provide or affect…",
+      "summary": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) disables authentication by default on multiple services or API routes, including some that provide or affect administrative actions. Fixed in 10.3.1.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161296",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:18.920Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-161296",
+      "cwes": [
+        "CWE-306",
+        "CWE-1188"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fe514defb6cb5d2cde76216e",
+      "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret service token in plaintext or in an easily recoverable format.",
+      "summary": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret service token in plaintext or in an easily recoverable format. The same token is shared across installations. An attacker can use this token (possibly with other access provided by CVE-2026-161293 or CVE-2026-161294) to gain access to administrative API routes. Fixed in 10.3.1.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161295",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:18.727Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.2,
+      "cve": "CVE-2026-161295",
+      "cwes": [
+        "CWE-257",
+        "CWE-312",
+        "CWE-798"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6a302c65d8a497288172df36",
+      "title": "Simple Client Dashboard (WordPress plugin webmaster-user-role) through 2.1.7.30 contains a privilege escalation vulnerability that allows authenticated users with the restricted webmaster role to…",
+      "summary": "Simple Client Dashboard (WordPress plugin webmaster-user-role) through 2.1.7.30 contains a privilege escalation vulnerability that allows authenticated users with the restricted webmaster role to re-grant themselves capabilities the plugin removes from that role. The POST /wp-json/scd/v1/settings endpoint only requires the manage_options capability, which the webmaster role keeps, and the plugin merges any stored settings key containing webmaster_cap back into the role's capabilities. Attackers can store install_plugins, activate_plugins, edit_users, and promote_users through this endpoint,…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160797",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:18.517Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-160797",
+      "cwes": [
+        "CWE-269"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cc5bb64a48a2bf6b1779c5a2",
+      "title": "Issue summary: A server that uses GOST key exchange cipher suites and requests a client certificate may complete a renegotiation without a CertificateVerify message, because a flag set during the…",
+      "summary": "Issue summary: A server that uses GOST key exchange cipher suites and requests a client certificate may complete a renegotiation without a CertificateVerify message, because a flag set during the GOST key exchange is not cleared for the next handshake. Impact summary: A client able to perform the GOST key exchange, against a server configured with GOST cipher suites and client certificate authentication, can present any certificate the server trusts in a renegotiation and be accepted as its owner without holding the corresponding private key. CWE: CWE-295: Improper Certificate Validation…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136763",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:11.800Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.9,
+      "cve": "CVE-2026-136763",
+      "cwes": [
+        "CWE-295"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_62a4bd2d3bc60dec2295fd42",
+      "title": "Issue summary: Verifying an RSA signature with X9.31 padding may dereference a NULL pointer when the RSA operation produces a zero result.",
+      "summary": "Issue summary: Verifying an RSA signature with X9.31 padding may dereference a NULL pointer when the RSA operation produces a zero result. Impact summary: An attacker can crash an application that verifies RSA signatures with X9.31 padding, causing a Denial of Service. Most affected configurations also require an attacker-controlled public key. CWE: CWE-476: NULL Pointer Dereference Description: X9.31 verification checks the low nibble of the recovered RSA block. A zero result may have no allocated BIGNUM words, but the check reads the first word without testing for that case. The read then…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133887",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:10.513Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.9,
+      "cve": "CVE-2026-133887",
+      "cwes": [
+        "CWE-476"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_18b89d20a0cb587c3bc4bfa2",
+      "title": "The Omada Controller contains a cryptographic vulnerability in its internal cluster communication channel due to missing ciphertext integrity verification and reuse of initialization vector (IV)…",
+      "summary": "The Omada Controller contains a cryptographic vulnerability in its internal cluster communication channel due to missing ciphertext integrity verification and reuse of initialization vector (IV) material. Successful exploitation may allow an attacker to manipulate encrypted communications or potentially disclose sensitive information.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126506",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:09.303Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-126506",
+      "cwes": [
+        "CWE-326",
+        "CWE-329"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_edba930994c053a6c85878be",
+      "title": "The Omada Controller contains a sensitive information exposure vulnerability that causes session-identifying data to be logged in plaintext at the default logging level.",
+      "summary": "The Omada Controller contains a sensitive information exposure vulnerability that causes session-identifying data to be logged in plaintext at the default logging level. Successful exploitation may allow an attacker with access to the application logs to obtain sensitive session information, potentially leading to unauthorized disclosure of session data.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126505",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:09.160Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.3,
+      "cve": "CVE-2026-126505",
+      "cwes": [
+        "CWE-532"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_02afedddf0bf35c4f21612bd",
+      "title": "The Omada Controller contains a missing authentication vulnerability in its internal cluster gRPC service.",
+      "summary": "The Omada Controller contains a missing authentication vulnerability in its internal cluster gRPC service. The affected service allows inter-node coordination functions to be invoked without verifying the caller's identity or authorization. Successful exploitation may allow an unauthenticated attacker with network access to the service to execute unauthorized cluster-coordination operations.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126504",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:09.033Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.8,
+      "cve": "CVE-2026-126504",
+      "cwes": [
+        "CWE-284",
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_06b6cde4eee14c4a06567695",
+      "title": "The Omada Controller contains an unsalted password hashing vulnerability that makes stored administrator credentials susceptible to precomputed and offline brute-force attacks.",
+      "summary": "The Omada Controller contains an unsalted password hashing vulnerability that makes stored administrator credentials susceptible to precomputed and offline brute-force attacks. Successful exploitation may allow an attacker with access to the database to recover administrator passwords and potentially gain unauthorized access.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126503",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:08.913Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.9,
+      "cve": "CVE-2026-126503",
+      "cwes": [
+        "CWE-759"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_de4ac64259fdeb35c7c5f07b",
+      "title": "The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method…",
+      "summary": "The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method invocation. Successful exploitation may allow an attacker with access to the affected service to execute arbitrary code on the Controller.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126502",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:08.787Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-126502",
+      "cwes": [
+        "CWE-470"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e7a1578b729d6643e7361f79",
+      "title": "The Omada Controller contains a hardcoded cryptographic key vulnerability in its internal gRPC service when operating in cluster mode.",
+      "summary": "The Omada Controller contains a hardcoded cryptographic key vulnerability in its internal gRPC service when operating in cluster mode. The encryption key is derived from hardcoded constants, resulting in the same key being used across deployments. Successful exploitation may allow an attacker to decrypt or forge service-to-service communications, potentially leading to information disclosure or unauthorized actions.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126501",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:08.637Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-126501",
+      "cwes": [
+        "CWE-798"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0a57c467e44e03c3d80c8e8a",
+      "title": "Issue summary: When associated data (AAD) for a CCM cipher is supplied in more than one EVP_EncryptUpdate() or EVP_DecryptUpdate() call, only the final chunk is authenticated, and the call still…",
+      "summary": "Issue summary: When associated data (AAD) for a CCM cipher is supplied in more than one EVP_EncryptUpdate() or EVP_DecryptUpdate() call, only the final chunk is authenticated, and the call still reports success. Impact summary: An attacker able to modify or remove associated data in any chunk before the last one can have a forged message accepted by an application that supplies CCM AAD across multiple calls. CWE: CWE-354: Improper Validation of Integrity Check Value Description: A CCM cipher is expected to authenticate all of the associated data (AAD) supplied for a message, accumulating it…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107495",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T20:19:05.340Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.9,
+      "cve": "CVE-2026-107495",
+      "cwes": [
+        "CWE-354"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8e6216480e837f75d9874b9e",
+      "title": "HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements",
+      "summary": "HTML Minifier is an HTML minifier written in JavaScript. Prior to 5.6.1, the minifiers process noscript, noframes, and noembed content as markup even though browsers treat it as raw text ending at the first matching end tag. decodeEntities, minifyCSS, minifyJS, srcdoc minification, or removal of comments, scripts, and styles can decode or remove an end tag and cause a later attacker-controlled end tag to terminate the element. Correctly escaped untrusted values can then become live markup and execute script when a victim loads the page. Default options are not affected. This issue is fixed in…",
+      "url": "https://github.com/advisories/GHSA-rhj3-8v7v-9x9v",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:26:00.880Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-162109",
+      "cwes": [
+        "CWE-79",
+        "CWE-116"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            "<= 5.6.0"
+          ],
+          "fixedIn": [
+            "5.6.1"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            "<= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            "<= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_b25617b49cb4a385b133c709",
+      "title": "HTML Minifier: XSS through malformed markup read differently than in browsers",
+      "summary": "HTML Minifier is an HTML minifier written in JavaScript. Prior to 5.6.1, the minifiers can interpret malformed end tags, unusual tag names, tags split by htmlmin:ignore comments, removed markup after a literal less-than sign, and unclosed or unparsable tags differently from browsers. Minification can therefore turn text that browsers treat as inert tag, comment, or attribute content into executable markup. Default options affect several cases, while removed-markup and unclosed-input cases require continueOnParseError and related transformation options. Applications that minify untrusted HTML…",
+      "url": "https://github.com/advisories/GHSA-8qm5-hj8f-2jcg",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:26:00.630Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-162107",
+      "cwes": [
+        "CWE-79",
+        "CWE-116"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            "<= 5.6.0"
+          ],
+          "fixedIn": [
+            "5.6.1"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            "<= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            "<= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_9d3f52739d4546899a7bebb8",
+      "title": "HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
+      "summary": "HTML Minifier is an HTML minifier written in JavaScript. From 1.0.0 until 5.6.2, the default ignoreCustomFragments patterns can match template delimiters or htmlmin:ignore markers within one attacker-controlled value or across separate values and the markup between them. Placeholder substitution before parsing can then drop real markup between matched fragments, and restoring the fragments can turn previously inert text into live markup and script. Affected sites minify rendered pages containing attacker-controlled values, and a victim triggers the impact by opening the page. This issue is…",
+      "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:26:00.413Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-162106",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            ">= 1.0.0, <= 5.6.1"
+          ],
+          "fixedIn": [
+            "5.6.2"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            ">= 1.0.0, <= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            ">= 5.0.0, <= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_a58da8a4dd1c80ee3844d79b",
+      "title": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
+      "summary": "HTML Minifier is a highly effective, configurable, and well-tested web page minifier. From 0.6.0 until 5.6.3, with minifyJS or minifyCSS enabled, HTML Minifier can write escaped ampersands produced by JavaScript or CSS minification, such as \\u0026#34;, into attribute values as HTML character references, which browsers decode. In event-handler attributes, untrusted text can therefore end the string that contains it and run as script when the handler is triggered. The same problem affects scripts and style sheets in unencoded srcdoc attributes, where it can add markup that runs script without…",
+      "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:26:00.080Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 4.7,
+      "cve": "CVE-2026-162104",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            ">= 0.6.0, <= 5.6.2"
+          ],
+          "fixedIn": [
+            "5.6.3"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            "<= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            "<= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_3fceb9f840dd9d007a103412",
+      "title": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+      "summary": "### Summary HTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `<%` or `\\x3c%` as `x ejs.render(html); // Unchanged ejs.render(output); // → x ``` The same happens with: ```js await minify(' x ', { decodeEntities: true }); // → \">x await minify(' ', { minifyJS: true }); // → await minify('', { collapseWhitespace: true }); // → \"> await minify(' {{a}} ', { decodeEntities: true }); // → {{a}} ``` ### Impact Attackers who can get text into a page before it is minified can…",
+      "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:59.797Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.1,
+      "cve": "CVE-2026-162103",
+      "cwes": [
+        "CWE-116",
+        "CWE-1336"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "html-minifier",
+          "versions": [
+            "<= 5.6.3"
+          ],
+          "fixedIn": [
+            "5.6.4"
+          ],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-next",
+          "versions": [
+            "<= 9.1.4"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        },
+        {
+          "vendor": null,
+          "product": "html-minifier-terser",
+          "versions": [
+            "<= 8.0.0"
+          ],
+          "fixedIn": [],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_41dc430af08351f4ddb79679",
+      "title": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
+      "summary": "### Summary The README says that the parser reads archives in the same way as GNU tar and bsdtar, \"Thus an archive cannot show different entries to this package than to GNU tar or bsdtar\" (README.md, \"What extract() does\"). There is one exception in the code. When the parser refuses a header as TAR_ENTRY_INVALID (\"linkpath forbidden\" or \"linkpath required\"), it moves on by one 512-byte block. The size in that header is not used to skip the body, so the body is read as more headers. The pending PAX and GNU long name fields of the refused header are also not cleared, so they apply to the next…",
+      "url": "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:59.640Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-162102",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "tar",
+          "versions": [
+            "<= 8.0.2"
+          ],
+          "fixedIn": [
+            "8.0.3"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_77a795946aee5b2505b9b4bf",
+      "title": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+      "summary": "### Summary When a PAX extended header (`x`) is larger than `maxMetaEntrySize` (1 MiB by default), node-tar silently ignores it and continues. If that header carried a `size` record for the next entry, node-tar uses the ustar `size` field instead, so it frames the archive differently from GNU tar and Python `tarfile`. Bytes that those tools treat as the *content* of one file are parsed by node-tar as *additional archive entries* and extracted. The result is a tarball whose contents differ depending on the tool that reads it: a reviewer or scanner using GNU tar / Python sees a harmless…",
+      "url": "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:59.457Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.7,
+      "cve": "CVE-2026-162101",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "tar",
+          "versions": [
+            "<= 8.0.3"
+          ],
+          "fixedIn": [
+            "8.0.4"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_40512358edb233fde1446e01",
+      "title": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar",
+      "summary": "## Summary When a ustar header declares typeflag `0` (regular file) but has a name ending in `/`, node-tar reclassifies it to a Directory and then force-zeros its size, discarding the non-zero native ustar size field. The parser then interprets the bytes the header declared as its body as the NEXT header blocks, surfacing entries that both GNU tar and Python `tarfile` hide. Because npm extracts packages with node-tar, a supply-chain audit scanner built on GNU tar or Python sees a benign archive while `npm install` (node-tar) extracts the smuggled files. ## Root Cause In `src/header.ts`: -…",
+      "url": "https://github.com/advisories/GHSA-p4w4-63wp-74wq",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:59.187Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.7,
+      "cve": "CVE-2026-162100",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "tar",
+          "versions": [
+            "<= 8.0.4"
+          ],
+          "fixedIn": [
+            "8.0.5"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_2dbdd9c8482204bfd030bb1a",
+      "title": "node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile",
+      "summary": "## Summary node-tar aborts only when a GNU long-name/long-link entry follows a PAX header (the direction fixed in commit `e14c074`). The symmetric order — a GNU `L`/`K` entry *then* a PAX `x` header for the same entry — is not guarded. node-tar prefers the PAX value (agreeing with GNU tar), but Python `tarfile` (3.13/3.14) prefers the GNU-long value, producing a clean entry-name and symlink-linkpath differential. The maintainer's own `e14c074` commit message asserts \"a PAX header after a GNU long name is read, because all the programs agree on it\" — empirically false on Python 3.14. ## Root…",
+      "url": "https://github.com/advisories/GHSA-844h-fxvq-x544",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:58.990Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.7,
+      "cve": "CVE-2026-162099",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "tar",
+          "versions": [
+            "<= 8.0.4"
+          ],
+          "fixedIn": [
+            "8.0.5"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_313f4b240d9ba041c88c6673",
+      "title": "A flaw was found in Quay.",
+      "summary": "A flaw was found in Quay. Improper validation of Open Authorization (OAuth) redirect addresses allows the system to accept unauthorized sibling paths on the same domain without proper boundary checks. A remote attacker who can control or influence a sibling path on a registered domain can exploit this flaw when a user authenticates. This can lead to information disclosure by exposing an authenticated user's authorization code or access token to an unintended location.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162098",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:58.713Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-162098",
+      "cwes": [
+        "CWE-601"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_440c14826578529d04e354c5",
+      "title": "node-tar ignores the ustar path prefix when the version field isn't '00', unlike GNU tar and Python",
+      "summary": "## Summary node-tar joins the 155-byte ustar `prefix` field onto the entry name only when the magic+version bytes exactly equal `ustar\\0` + ASCII `00`. A version field of two NUL bytes (`ustar\\0\\0\\0`) — which GNU tar 1.35 and Python `tarfile` both accept as valid ustar and for which they both honor the prefix — causes node-tar to skip the entire prefix-join block, so the path becomes just the short `name` and the attacker-controlled 155-byte prefix (which can carry directory components or `../` traversal) is silently dropped. All three parsers read the archive cleanly; node-tar is the lone…",
+      "url": "https://github.com/advisories/GHSA-8282-h5g3-523j",
+      "source": "github-advisories",
+      "sourceName": "GitHub Security Advisories",
+      "sources": [
+        "nvd-recent",
+        "github-advisories"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:58.520Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.7,
+      "cve": "CVE-2026-162097",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [
+        {
+          "vendor": null,
+          "product": "tar",
+          "versions": [
+            "<= 8.0.4"
+          ],
+          "fixedIn": [
+            "8.0.5"
+          ],
+          "ecosystem": "npm"
+        }
+      ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null,
+      "stale": false
+    },
+    {
+      "id": "sw_aac3db75e2ed8d3f0d536bbf",
+      "title": "Mapas Culturais 7.6.0 before 7.9.2 contains a missing authorization vulnerability in the OpportunityWorkplan Workplan controller that only checks authentication, not registration ownership.",
+      "summary": "Mapas Culturais 7.6.0 before 7.9.2 contains a missing authorization vulnerability in the OpportunityWorkplan Workplan controller that only checks authentication, not registration ownership. Any authenticated user, including self-registered accounts, can read, overwrite, or delete goals, deliveries, schedules and budgets of any registration's work plan via /workplan routes.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162083",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:57.963Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-162083",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_565d23ecea8d3713b6c85d88",
+      "title": "gh-dash through 4.28.1 contains an OS command injection vulnerability in runCustomIssueCommand() and runCustomCommand() that renders issue titles unescaped into shell commands.",
+      "summary": "gh-dash through 4.28.1 contains an OS command injection vulnerability in runCustomIssueCommand() and runCustomCommand() that renders issue titles unescaped into shell commands. Attackers can open issues with shell metacharacters in titles to execute commands with a user's privileges when that user triggers an IssueTitle-referencing keybinding.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162082",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:57.760Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.7,
+      "cve": "CVE-2026-162082",
+      "cwes": [
+        "CWE-78"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cce00c2eef8453de1aabb6df",
+      "title": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound…",
+      "summary": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162081",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:57.523Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-162081",
+      "cwes": [
+        "CWE-295"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cef7629a1b7b898f12136e26",
+      "title": "UVdesk core-framework through 1.1.7 contains an authorization bypass vulnerability in AccountXHR::savedFiltersXHR() that loads SavedFilters records without verifying ownership by the requesting agent.",
+      "summary": "UVdesk core-framework through 1.1.7 contains an authorization bypass vulnerability in AccountXHR::savedFiltersXHR() that loads SavedFilters records without verifying ownership by the requesting agent. Authenticated agents can supply another agent's numeric filter ID via the id field or filterId route parameter to rename, reroute, or delete their saved ticket filters.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162080",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:57.290Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-162080",
+      "cwes": [
+        "CWE-639"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e03ae4c3b591fe173cafad4c",
+      "title": "UVdesk core-framework through 1.1.7 contains a missing authorization vulnerability that allows authenticated non-administrator agents to change administrator-level configuration via SwiftMailer,…",
+      "summary": "UVdesk core-framework through 1.1.7 contains a missing authorization vulnerability that allows authenticated non-administrator agents to change administrator-level configuration via SwiftMailer, SwiftMailerXHR, Theme and MicrosoftAppsXHR controller actions lacking ROLE_ADMIN checks. Attackers can create, modify or delete SMTP mailer configurations, change the helpdesk webhook URL and session lifetime, or remove the Microsoft integration to redirect outbound mail and ticket data.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162079",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:57.030Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.2,
+      "cve": "CVE-2026-162079",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4bc036a75d8bde68cbed5741",
+      "title": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized…",
+      "summary": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names. Attackers can email a helpdesk mailbox with an attachment filename containing ../ sequences to write a PHP file into the web root for remote code execution.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162078",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:56.797Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-162078",
+      "cwes": [
+        "CWE-22"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ef31b4e86513e5cbbe9c1d7c",
+      "title": "Rasa through 3.6.21 contains an insufficient verification of data authenticity vulnerability in the /webhook routes of the Twilio, Twilio Voice, Mattermost and Rocket.Chat channels, which never…",
+      "summary": "Rasa through 3.6.21 contains an insufficient verification of data authenticity vulnerability in the /webhook routes of the Twilio, Twilio Voice, Mattermost and Rocket.Chat channels, which never validate the X-Twilio-Signature header or the outgoing-webhook token. Unauthenticated attackers who can reach the webhook URL can forge inbound messages and call events under any sender ID, such as another user's phone number, which the bot processes as genuine traffic.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162077",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:56.557Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-162077",
+      "cwes": [
+        "CWE-345"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_896e23f1259619790ca40845",
+      "title": "Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows arbitrary file writes via unsanitized model server filename headers.",
+      "summary": "Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows arbitrary file writes via unsanitized model server filename headers. Attackers controlling or intercepting model server responses can supply absolute paths or ../ sequences to overwrite cron or startup files, leading to code execution.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162076",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:56.340Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.2,
+      "cve": "CVE-2026-162076",
+      "cwes": [
+        "CWE-22"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e3848327661abf7e27e987ef",
+      "title": "Termix before 26.10.0 contains an authentication bypass vulnerability in the remember-this-device feature that allows attackers to skip second-factor checks by spoofing client-supplied device…",
+      "summary": "Termix before 26.10.0 contains an authentication bypass vulnerability in the remember-this-device feature that allows attackers to skip second-factor checks by spoofing client-supplied device fingerprints. Attackers with a victim's password and localStorage termixDeviceId value can send it via the x-termix-device-id header with a matching User-Agent to obtain a full session without TOTP or WebAuthn.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162075",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:56.090Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.6,
+      "cve": "CVE-2026-162075",
+      "cwes": [
+        "CWE-290"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_281c7c2f31c68dab6b3a1da5",
+      "title": "UVdesk core-framework through 1.1.7 contains an incorrect authorization vulnerability in TicketXHR::getTicketQuickViewDetailsXhr that skips the TicketService::isTicketAccessGranted() access-level…",
+      "summary": "UVdesk core-framework through 1.1.7 contains an incorrect authorization vulnerability in TicketXHR::getTicketQuickViewDetailsXhr that skips the TicketService::isTicketAccessGranted() access-level check. Authenticated agents restricted to their own groups or teams can request /member/ticket/quick-view/{ticketId} with any ticket ID to read customer details, messages and assignments.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162074",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:55.863Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-162074",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1945c5d527ec0cb1849bf632",
+      "title": "qpdf before 12.4.4 contains an allocation of resources without limits vulnerability in Lin::checkHSharedObject() and Lin::checkHPageOffset() that fails to bound per-group object counts.",
+      "summary": "qpdf before 12.4.4 contains an allocation of resources without limits vulnerability in Lin::checkHSharedObject() and Lin::checkHPageOffset() that fails to bound per-group object counts. Attackers can supply a crafted 51 KB linearized PDF checked with --check or --show-linearization to cause minutes of CPU time and multi-GiB memory growth.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162073",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:55.607Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-162073",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4589b5df25c9c3ba2aef0fa4",
+      "title": "qpdf before 12.4.4 contains an allocation of resources without limits vulnerability in Lin::readHPageOffset() that bounds per-page nshared_objects but not their sum across pages.",
+      "summary": "qpdf before 12.4.4 contains an allocation of resources without limits vulnerability in Lin::readHPageOffset() that bounds per-page nshared_objects but not their sum across pages. Attackers can supply a crafted 2 MB linearized PDF with zero-bit shared identifier and numerator fields to trigger multi-GiB memory allocation during qpdf --check or --show-linearization.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162072",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:55.370Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-162072",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_586c2c99034e289dcf38a9cf",
+      "title": "AstronRPA through 1.1.9 contains a code injection vulnerability in the astronverse-cua computer-use agent that allows attackers to execute Python by injecting unescaped model observation and thought…",
+      "summary": "AstronRPA through 1.1.9 contains a code injection vulnerability in the astronverse-cua computer-use agent that allows attackers to execute Python by injecting unescaped model observation and thought text into generated code passed to exec(). Attackers can place prompt-injection content on screen, in web pages or documents, to make the model emit triple single quotes that break out of the string and run Python with the agent's privileges.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162071",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:55.120Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.7,
+      "cve": "CVE-2026-162071",
+      "cwes": [
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d11ee7e4ad0ff56ee0649e52",
+      "title": "DeepWiki-Open through commit ae9300c contains a cross-site scripting vulnerability in the Slides view that renders model-generated slide HTML via dangerouslySetInnerHTML without sanitization.",
+      "summary": "DeepWiki-Open through commit ae9300c contains a cross-site scripting vulnerability in the Slides view that renders model-generated slide HTML via dangerouslySetInnerHTML without sanitization. Attackers controlling repository content such as README files or code comments can induce the model to emit script-bearing markup that executes in the DeepWiki origin when victims open the Slides view.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162070",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:54.880Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.3,
+      "cve": "CVE-2026-162070",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_20be5367134896decc15cf1c",
+      "title": "DeepWiki-Open through commit ae9300c contains a cache poisoning vulnerability in Repo._extract_repo_name that derives clone directories and embedding database keys from only the last two URL path…",
+      "summary": "DeepWiki-Open through commit ae9300c contains a cache poisoning vulnerability in Repo._extract_repo_name that derives clone directories and embedding database keys from only the last two URL path segments. Unauthenticated attackers can index a repository on another host with matching owner and name segments so later target requests serve attacker-controlled wiki and chat content.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162069",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:54.590Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-162069",
+      "cwes": [
+        "CWE-694"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7b96d42e1ef037e20b96cbd3",
+      "title": "Experiential through 0.8.2 contains an incorrect authorization vulnerability in BatchControlPlane.batch_create() that allows virtual key holders to bypass model-alias grants by submitting batch jobs.",
+      "summary": "Experiential through 0.8.2 contains an incorrect authorization vulnerability in BatchControlPlane.batch_create() that allows virtual key holders to bypass model-alias grants by submitting batch jobs. Attackers with any valid virtual key, even one scoped to a single model, can submit POST /v1/batches jobs naming any batch-callable model, billed under the operator's upstream provider credentials.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162068",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:54.337Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-162068",
+      "cwes": [
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1faff138683e226d08a07b71",
+      "title": "DjVuLibre through 3.5.30.1 contains a format string vulnerability in DjVuMessageLite::InsertArg() that passes substituted message text to GUTF8String::format().",
+      "summary": "DjVuLibre through 3.5.30.1 contains a format string vulnerability in DjVuMessageLite::InsertArg() that passes substituted message text to GUTF8String::format(). Attackers can supply crafted DjVu documents with printf specifiers in component or chunk names to disclose memory or crash applications using libdjvulibre.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162067",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:54.097Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-162067",
+      "cwes": [
+        "CWE-134"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a4c9fd7c555e2cebc2a8019f",
+      "title": "DjVuLibre through 3.5.30.1 contains a format string vulnerability in DjVuFile::decode_chunk() that concatenates an indirect INCL chunk component name into a GUTF8String::format() string.",
+      "summary": "DjVuLibre through 3.5.30.1 contains a format string vulnerability in DjVuFile::decode_chunk() that concatenates an indirect INCL chunk component name into a GUTF8String::format() string. Attackers can supply a crafted multi-page DjVu document with printf specifiers in an included component name to disclose stack and heap memory or crash viewers and thumbnailers.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162066",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:53.773Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.9,
+      "cve": "CVE-2026-162066",
+      "cwes": [
+        "CWE-134"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_68713e41f5ccb7f34b1a81c7",
+      "title": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset.",
+      "summary": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxes, transfer files, and execute arbitrary commands via the exec endpoint.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162065",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:53.527Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-162065",
+      "cwes": [
+        "CWE-306"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d2993ef03a2496874876b4bb",
+      "title": "DeepWiki-Open through commit ae9300c contains a sensitive information exposure vulnerability that leaks private-repository access tokens by placing them in URL query strings.",
+      "summary": "DeepWiki-Open through commit ae9300c contains a sensitive information exposure vulnerability that leaks private-repository access tokens by placing them in URL query strings. The repository entry form and Code Viewer pass the token in wiki URLs and GET /codemap/file, letting anyone with browser history, shared links, or logs access victims' private repositories.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162064",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:53.283Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.3,
+      "cve": "CVE-2026-162064",
+      "cwes": [
+        "CWE-598"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bb3d9d1ef0e0f2558830df74",
+      "title": "UnoPim 3.0.0 before 3.1.5 contains a stored cross-site scripting vulnerability that allows authenticated users to inject Vue template expressions through category names.",
+      "summary": "UnoPim 3.0.0 before 3.1.5 contains a stored cross-site scripting vulnerability that allows authenticated users to inject Vue template expressions through category names. Attackers with category create or import permission can store malicious names rendered without v-pre in overview.blade.php and form.blade.php, executing JavaScript in administrators' sessions.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162063",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T19:25:53.023Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.1,
+      "cve": "CVE-2026-162063",
+      "cwes": [
+        "CWE-79"
+      ],
+      "affected": [],
+      "activelyExploited": false,
       "action": null,
       "dueDate": null
     },
@@ -24942,1164 +26007,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_74104d112f23e877b6791881",
-      "title": "LiveHelperChat before 5.09v contains an authorization bypass vulnerability in lhc_web/modules/lhrestapi/surveychat.php that allows authenticated REST API users to access other departments' chat…",
-      "summary": "LiveHelperChat before 5.09v contains an authorization bypass vulnerability in lhc_web/modules/lhrestapi/surveychat.php that allows authenticated REST API users to access other departments' chat surveys. Attackers with the survey permission can iterate sequential chat_id values to read, overwrite, or delete survey responses because hasAccessToRead() and hasAccessToWrite() are never checked.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160962",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:14.043Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160962",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1c5c7b44c3785c3f98a0eded",
-      "title": "LiveHelperChat before 5.09v contains an authorization bypass vulnerability in translatevisitormessage.php that allows authenticated operators to modify messages in unauthorized chats via the msg_id…",
-      "summary": "LiveHelperChat before 5.09v contains an authorization bypass vulnerability in translatevisitormessage.php that allows authenticated operators to modify messages in unauthorized chats via the msg_id parameter. Attackers with translation permission and access to one chat can supply a foreign msg_id to append translations to and alter stored messages in other departments' chats.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160961",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:13.840Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160961",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_adaa2c449a81ba6288bc88de",
-      "title": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete directories via the translation_id URL…",
-      "summary": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete directories via the translation_id URL segment. Attackers using the API token embedded in the unauthenticated index page can send '..' to delete the job and glossary databases, or Windows paths to delete writable directories.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160960",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:13.593Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.8,
-      "cve": "CVE-2026-160960",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3705a34145548c91a464f741",
-      "title": "TranslateBooksWithLLMs before 1.8.3 contains a server-side request forgery vulnerability in the /api/models route that allows network attackers to make the server fetch internal hosts via the…",
-      "summary": "TranslateBooksWithLLMs before 1.8.3 contains a server-side request forgery vulnerability in the /api/models route that allows network attackers to make the server fetch internal hosts via the api_endpoint parameter. Attackers can read the API token from the unauthenticated index page, then target loopback or private services and read response fragments returned in error messages and model-list fields.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160959",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:13.310Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-160959",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_586dff3420615b6342bfe0b6",
-      "title": "Measure before 0.16.0 contains a mass assignment vulnerability in the CreateApp handler that allows authenticated users to create apps in other teams by supplying a team_id in the request body.",
-      "summary": "Measure before 0.16.0 contains a mass assignment vulnerability in the CreateApp handler that allows authenticated users to create apps in other teams by supplying a team_id in the request body. Attackers who own any team can POST to /teams/:id/apps with a victim team_id to obtain a working API key, injecting events and builds into the victim team and consuming its quota.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160958",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:13.050Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160958",
-      "cwes": [
-        "CWE-915"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_abb12c6115848b613d259e43",
-      "title": "SOGo 2.0.0 before 5.12.13 contains an LDAP injection vulnerability in SoObjects/SOGo/LDAPSource.m because the SafeLDAPCriteria macro leaves filter metacharacters (, ) and * unescaped.",
-      "summary": "SOGo 2.0.0 before 5.12.13 contains an LDAP injection vulnerability in SoObjects/SOGo/LDAPSource.m because the SafeLDAPCriteria macro leaves filter metacharacters (, ) and * unescaped. Attackers can inject filter syntax into LDAP directory searches, including unauthenticated via password recovery regardless of the SOGoPasswordRecoveryEnabled setting, to obtain attribute information about chosen directory entries.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160957",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:12.790Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-160957",
-      "cwes": [
-        "CWE-90"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7beda363709f81581d69bc52",
-      "title": "SOGo 3.0.0 before 5.12.13 contains a stack-based buffer overflow in initWithDaysAndOccurrences: in SOPE/NGCards/iCalByDayMask.m that copies recurrence rule day values without length checks.",
-      "summary": "SOGo 3.0.0 before 5.12.13 contains a stack-based buffer overflow in initWithDaysAndOccurrences: in SOPE/NGCards/iCalByDayMask.m that copies recurrence rule day values without length checks. Authenticated attackers can save a calendar event with an overlong recurrence rule day value to crash the worker process or execute code as the SOGo service account.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160956",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:12.533Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.7,
-      "cve": "CVE-2026-160956",
-      "cwes": [
-        "CWE-121"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4694589db69c9bc72387a4a5",
-      "title": "Alinto SOGo 2.0.1 before 5.12.13 contains a path traversal vulnerability in draftFolderPath in SOGoDraftObject.m that appends unsanitized draft names to the mail spool path.",
-      "summary": "Alinto SOGo 2.0.1 before 5.12.13 contains a path traversal vulnerability in draftFolderPath in SOGoDraftObject.m that appends unsanitized draft names to the mail spool path. Authenticated attackers can supply draft names containing ../ sequences to read, write, and delete files accessible to the SOGo service account, including the main configuration file.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160955",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:12.257Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-160955",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f25f176a2acdecf51637f31e",
-      "title": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key.",
-      "summary": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authentication cookie processed by SOGoSession valueForSessionKey: to read or modify the SOGo database and authenticate as existing users.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:11.970Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-160954",
-      "cwes": [
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_559714b41c3dcd1f25fae190",
-      "title": "Audiobookshelf before 2.39.0 contains an incorrect authorization vulnerability in PlaylistController.addBatch() that fails to restrict libraryItemId values to the playlist's library.",
-      "summary": "Audiobookshelf before 2.39.0 contains an incorrect authorization vulnerability in PlaylistController.addBatch() that fails to restrict libraryItemId values to the playlist's library. Library-restricted users can send POST requests to /api/playlists/:id/batch/add with inaccessible item IDs to read expanded metadata from other libraries.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160953",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:11.740Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160953",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_bcd8003c8105102472727d07",
-      "title": "APSW through 3.55.0.0 contains a command injection vulnerability in the shell's .dump command in apsw/shell.py, which writes sqlite_sequence seq values as raw unquoted text.",
-      "summary": "APSW through 3.55.0.0 contains a command injection vulnerability in the shell's .dump command in apsw/shell.py, which writes sqlite_sequence seq values as raw unquoted text. Attackers can supply a crafted database with a multi-line seq value that injects SQL and .shell dot-commands, executing OS commands when the victim restores the dump with .read or sqlite3.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160952",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:11.480Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.5,
-      "cve": "CVE-2026-160952",
-      "cwes": [
-        "CWE-116"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_157c44a7092bf065caf0912f",
-      "title": "Memos 0.25.2 before 26.10.0 contains an incorrect authorization vulnerability in the CEL filter renderer that discards SQL for constant-folded operands but keeps their bind arguments.",
-      "summary": "Memos 0.25.2 before 26.10.0 contains an incorrect authorization vulnerability in the CEL filter renderer that discards SQL for constant-folded operands but keeps their bind arguments. Authenticated users can send a crafted filter to the memo list API so leftover arguments fill SQLite access-check placeholders, exposing a victim's private memos.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160951",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:11.177Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-160951",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f3fd7ddbb5cbacfd397d9b02",
-      "title": "DRYTRIX TimeTracker 4.0.0 before 5.25.1 contains a missing authorization vulnerability in get_deal_contacts() that allows low-privileged users to read client contacts without ownership checks.",
-      "summary": "DRYTRIX TimeTracker 4.0.0 before 5.25.1 contains a missing authorization vulnerability in get_deal_contacts() that allows low-privileged users to read client contacts without ownership checks. Attackers can create a deal with any client_id, then request its contacts endpoint to obtain names, emails, phone numbers, addresses and notes.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160950",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:10.917Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160950",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c1c1f27506a4dd3e9438d20e",
-      "title": "DRYTRIX TimeTracker 4.1.0 before 5.25.1 contains a missing authorization vulnerability in app/services/workflow_engine.py that executes workflow rule actions against any project or task ID without…",
-      "summary": "DRYTRIX TimeTracker 4.1.0 before 5.25.1 contains a missing authorization vulnerability in app/services/workflow_engine.py that executes workflow rule actions against any project or task ID without access checks. Authenticated low-privileged users can create rules via POST /api/workflows and run them through the test endpoint to modify projects, gain restricted project access, change task statuses, and log time as others.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160949",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:10.653Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.2,
-      "cve": "CVE-2026-160949",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fbaadd2a8f0e83906c0dabb0",
-      "title": "msgpack-java jackson-dataformat-msgpack before 0.9.14 contains an object scope desynchronization vulnerability that allows remote attackers to inject fields by sending maps with non-string keys.",
-      "summary": "msgpack-java jackson-dataformat-msgpack before 0.9.14 contains an object scope desynchronization vulnerability that allows remote attackers to inject fields by sending maps with non-string keys. Attackers can supply MessagePack maps with array, map, or nil keys that cause MessagePackParser to emit END_OBJECT early, substituting fields of the enclosing object or causing databind parse failures.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160948",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:10.357Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-160948",
-      "cwes": [
-        "CWE-1286"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_42cfeeea52f413645801a916",
-      "title": "Leantime 3.9.0 before 3.18.0 contains an incorrect authorization vulnerability in PermissionEnforcer::resolveProjectId() that allows authenticated users to bypass project permission checks with…",
-      "summary": "Leantime 3.9.0 before 3.18.0 contains an incorrect authorization vulnerability in PermissionEnforcer::resolveProjectId() that allows authenticated users to bypass project permission checks with non-integer projectId values. Read-only users can send a float projectId to leantime.rpc.Wiki.Wiki.getArticle through /api/jsonrpc to read wiki articles of projects they do not belong to.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160947",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:10.093Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-160947",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4f915a2a69683ade8d53a817",
-      "title": "msgpack-java jackson-dataformat-msgpack before 0.9.14 contains a resource exhaustion vulnerability in MessagePackParser.nextToken() that skips checking nesting depth against StreamReadConstraints…",
-      "summary": "msgpack-java jackson-dataformat-msgpack before 0.9.14 contains a resource exhaustion vulnerability in MessagePackParser.nextToken() that skips checking nesting depth against StreamReadConstraints maxNestingDepth. Remote attackers can supply MessagePack payloads with deeply nested arrays or maps to MessagePackMapper to exhaust heap memory, CPU, or cause unbounded databind recursion.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160946",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:09.843Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-160946",
-      "cwes": [
-        "CWE-770"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b5688d26dc67ed2515fd913f",
-      "title": "Zr.Admin.NET before 4.1.0 contains an sql injection protection bypass in SqlTaskGuard.IsSafe() that allows authenticated administrators to run multiple statements in scheduled SQL tasks.",
-      "summary": "Zr.Admin.NET before 4.1.0 contains an sql injection protection bypass in SqlTaskGuard.IsSafe() that allows authenticated administrators to run multiple statements in scheduled SQL tasks. Attackers with task-editing permission can chain newline-separated statements, such as DELETE followed by SELECT INTO, to modify data and create tables on SQL Server.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160945",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:09.510Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-160945",
-      "cwes": [
-        "CWE-89"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e4c7bf925f942de8639b7721",
-      "title": "Cronicle through 0.9.150 contains an incorrect authorization vulnerability in api_get_history() in lib/api/event.js that checks only category privileges and never calls hasGroupPrivilege().",
-      "summary": "Cronicle through 0.9.150 contains an incorrect authorization vulnerability in api_get_history() in lib/api/event.js that checks only category privileges and never calls hasGroupPrivilege(). Authenticated users or API keys restricted with grp_limit can call the get_history API to read hostnames, event titles, plugin titles and error text from denied server groups.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160944",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:09.210Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160944",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3caf01d51e4d20f9c2c529ba",
-      "title": "markdown-to-jsx 9.3.2 before 9.12.1 contains a cross-site scripting vulnerability in isDangerousAttr() in lib/src/parse.ts that checks attribute names before renderers map them to different…",
-      "summary": "markdown-to-jsx 9.3.2 before 9.12.1 contains a cross-site scripting vulnerability in isDangerousAttr() in lib/src/parse.ts that checks attribute names before renderers map them to different properties. Attackers supplying markdown can use inner-h-t-m-l in Solid output, xlink::href in React SSR, or protocol=\"javascript:\" in Vue output to execute JavaScript in other users' browsers.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160943",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:08.870Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160943",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4db87a794c57713588470cf6",
-      "title": "markdown-to-jsx 9.9.0 before 9.12.1 contains a cross-site scripting vulnerability in the raw HTML event-handler screening of lib/src/parse.ts, where browserTagEnd() and __parseHtmlTag() misread tag…",
-      "summary": "markdown-to-jsx 9.9.0 before 9.12.1 contains a cross-site scripting vulnerability in the raw HTML event-handler screening of lib/src/parse.ts, where browserTagEnd() and __parseHtmlTag() misread tag boundaries. Attackers supplying markdown can hide event handlers in attribute values or unquoted attributes that browsers parse differently, executing JavaScript in victims' browsers with default options.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160942",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:08.567Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160942",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_549c4c6a3638893f8ecd74d9",
-      "title": "ToolJet through 4.0.18-lts contains an incorrect authorization vulnerability in defineAppAbility() that grants the RELEASE feature on every app without checking granular edit access.",
-      "summary": "ToolJet through 4.0.18-lts contains an incorrect authorization vulnerability in defineAppAbility() that grants the RELEASE feature on every app without checking granular edit access. Authenticated builders holding app_release with only view access can call PUT /api/apps/:id/release to publish unreviewed drafts or roll apps back in production.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160941",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:08.207Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.1,
-      "cve": "CVE-2026-160941",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_022ea01a59c8474e5861f9f7",
-      "title": "Path traversal due to an incomplete containment check (string prefix comparison without a path-separator boundary) in RdiffRepo.listdir() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2…",
-      "summary": "Path traversal due to an incomplete containment check (string prefix comparison without a path-separator boundary) in RdiffRepo.listdir() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 allows an authenticated user to list the contents of another user's backup repository whose path shares a string prefix with the attacker's repository path (for example ../alice2 from alice) via a crafted relative path in the repository browse endpoint",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160915",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:07.953Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-160915",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9712bde96654b599c5a5e7d0",
-      "title": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to…",
-      "summary": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to read other users' backups and, as a Maintainer, delete other users' repositories or arbitrary files on the server via a symbolic link stored in the user's own backup repository and a crafted path in the restore, download, history and delete endpoints",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160913",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:07.710Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.9,
-      "cve": "CVE-2026-160913",
-      "cwes": [
-        "CWE-59"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_98a702da55cf2b4758ce32a0",
-      "title": "Osmocom osmo-pcu 0.4.0 through 1.5.3 contains an out-of-bounds write vulnerability in gprs_rlcmac_ul_tbf::handle_egprs_ul_second_seg() in src/tbf_ul.cpp, which merges the two halves of an EGPRS…",
-      "summary": "Osmocom osmo-pcu 0.4.0 through 1.5.3 contains an out-of-bounds write vulnerability in gprs_rlcmac_ul_tbf::handle_egprs_ul_second_seg() in src/tbf_ul.cpp, which merges the two halves of an EGPRS uplink split block into the 74-byte RLC block buffer without checking that their combined length fits. Unauthenticated attackers within radio range of a cell served by osmo-pcu with EGPRS enabled can send two MCS-4 split-block halves for the same block sequence number to write 14 attacker-controlled bytes past the buffer, overwriting the stored block's length and block-info fields.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160781",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:04.807Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.3,
-      "cve": "CVE-2026-160781",
-      "cwes": [
-        "CWE-787"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_94492d41e73e6c1a472badc7",
-      "title": "Missing Authorization vulnerability in YITH YITH WooCommerce Gift Cards yith-woocommerce-gift-cards allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects YITH…",
-      "summary": "Missing Authorization vulnerability in YITH YITH WooCommerce Gift Cards yith-woocommerce-gift-cards allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects YITH WooCommerce Gift Cards: from n/a before 4.40.0.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159857",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:03.880Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-159857",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_74208b3e181a92f3a75c19bc",
-      "title": "Joomla Extension - astroidframe.work - Stored XSS through the banner and menu options of menu items in Astroid Template Framework extension 2.0.0-4.0.1 - The banner title of a menu item was stored…",
-      "summary": "Joomla Extension - astroidframe.work - Stored XSS through the banner and menu options of menu items in Astroid Template Framework extension 2.0.0-4.0.1 - The banner title of a menu item was stored without filtering, and the other banner options and the Astroid menu options of a menu item were printed into the page without escaping, allowing users who can edit menu items but whose text filter does not permit unfiltered HTML to inject arbitrary HTML and JavaScript. The issue is fixed in version 4.0.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159707",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:03.743Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.4,
-      "cve": "CVE-2026-159707",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b08630620423128227e8fd4f",
-      "title": "Joomla Extension - astroidframe.work - Missing category access check in Dynamic Content and the Articles widget in Astroid Template Framework extension 2.0.0-4.0.1 - Dynamic Content and the Articles…",
-      "summary": "Joomla Extension - astroidframe.work - Missing category access check in Dynamic Content and the Articles widget in Astroid Template Framework extension 2.0.0-4.0.1 - Dynamic Content and the Articles widget checked the access level of an article, but not the access level of its category, and the Articles widget also listed articles of unpublished categories. Unauthenticated users can read articles that are protected only through the access level or the state of their category. The issue is fixed in version 4.0.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159706",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:25:03.593Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-159706",
-      "cwes": [
-        "CWE-863"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a181adace98478dd8466c303",
-      "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
-      "summary": "### Summary `pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6. ### Details An RDN can have more than one attribute, such as `O=Good+OU=Evil`. The attributes of all RDNs were compared as one list. RFC 5280, section 7.1, requires that two matching RDNs have the same attributes, in any order. - With a permitted subtree of `O=Good`, the subject `O=Good+OU=Evil` was…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159118",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:43.070Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-159118",
-      "cwes": [
-        "CWE-295"
-      ],
-      "affected": [
-        {
-          "vendor": "digitalbazaar",
-          "product": "forge",
-          "versions": [
-            ">= 1.4.3",
-            "< 1.4.6"
-          ],
-          "fixedIn": [],
-          "ecosystem": null
-        },
-        {
-          "vendor": null,
-          "product": "node-forge",
-          "versions": [
-            ">= 1.4.3, <= 1.4.5"
-          ],
-          "fixedIn": [
-            "1.4.6"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null,
-      "stale": false
-    },
-    {
-      "id": "sw_8a201cd9f098d2fa14065b2d",
-      "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
-      "summary": "### Summary The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0. ### Details Name constraints apply to the CN only if a certificate has no DNS names in subjectAltName. `pki.verifyCertificateChain()` follows this rule, like OpenSSL. The default `verify` callback of `forge.http.createClient()`, which `forge.xhr` uses too, didn't. A certificate with the CN `victim.example`…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159117",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:42.887Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.4,
-      "cve": "CVE-2026-159117",
-      "cwes": [
-        "CWE-297"
-      ],
-      "affected": [
-        {
-          "vendor": "digitalbazaar",
-          "product": "forge",
-          "versions": [
-            ">= 1.4.3",
-            "< 1.5.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": null
-        },
-        {
-          "vendor": null,
-          "product": "node-forge",
-          "versions": [
-            ">= 1.4.3, < 1.5.0"
-          ],
-          "fixedIn": [
-            "1.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null,
-      "stale": false
-    },
-    {
-      "id": "sw_d388fd12f9397e69c9f91020",
-      "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pki.verifyCertificateChain() does not apply basicConstraints, keyUsage, or pathLenConstraint restrictions to a certificate obtained from the CA store when that certificate issues the last certificate supplied in the chain. An attacker with the private key of a trusted certificate that is not a CA, or of a CA below a path-length restriction, can issue certificates for other names that affected applications accept; the issue applies to direct chain verification and forge.tls with…",
-      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:42.693Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.9,
-      "cve": "CVE-2026-159116",
-      "cwes": [
-        "CWE-295"
-      ],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "node-forge",
-          "versions": [
-            "< 1.5.0"
-          ],
-          "fixedIn": [
-            "1.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null,
-      "stale": false
-    },
-    {
-      "id": "sw_5796cd0645f472f69fb8db6e",
-      "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
-      "summary": "### Summary For some PEM strings with more than one message or body, `pem.decode()` skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An application that checks a certificate or CSR with node-forge and then passes the same PEM string to another parser can use one that was not checked. Fixed in node-forge 1.5.0. ### Details There were three cases: - The optional headers of a message could extend past its END line. With a complete first message, then a blank line, another body and an END line, the whole first message was read…",
-      "url": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:42.323Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-159085",
-      "cwes": [
-        "CWE-436"
-      ],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "node-forge",
-          "versions": [
-            "< 1.5.0"
-          ],
-          "fixedIn": [
-            "1.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null,
-      "stale": false
-    },
-    {
-      "id": "sw_18d5d7866366a229e0338e72",
-      "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
-      "summary": "### Summary `pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0. ### Details SmtpUTF8Mailbox (RFC 9598) is a kind of otherName for internationalized mail addresses. RFC 9598, section 6, extends rfc822Name constraints to these names. node-forge only checked rfc822Name entries and emailAddress attributes of the subject against such constraints, and ignored SmtpUTF8Mailbox names. OpenSSL rejects…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159084",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:42.137Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-159084",
-      "cwes": [
-        "CWE-295"
-      ],
-      "affected": [
-        {
-          "vendor": "digitalbazaar",
-          "product": "forge",
-          "versions": [
-            ">= 1.4.3",
-            "< 1.5.0"
-          ],
-          "fixedIn": [],
-          "ecosystem": null
-        },
-        {
-          "vendor": null,
-          "product": "node-forge",
-          "versions": [
-            ">= 1.4.3, < 1.5.0"
-          ],
-          "fixedIn": [
-            "1.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null,
-      "stale": false
-    },
-    {
-      "id": "sw_a8b8dd3eb68a84a20244b0c3",
-      "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
-      "summary": "### Summary `pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints with long directory names could also take that long. Fixed in node-forge 1.5.0. ### Details The signature of each certificate in a chain is verified with the key of the next one, from the end-entity certificate up. Only at the end of the chain is it known if the chain is trusted, so all these keys can be chosen by the…",
-      "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:41.937Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-159083",
-      "cwes": [
-        "CWE-400"
-      ],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "node-forge",
-          "versions": [
-            "< 1.5.0"
-          ],
-          "fixedIn": [
-            "1.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null,
-      "stale": false
-    },
-    {
-      "id": "sw_77f7fef3c74c7c864cf2ca79",
-      "title": "Allocation of Resources Without Limits or Throttling vulnerability in elixir-mint mint allows a malicious HTTP server to consume CPU on the client host and cause a denial of service.",
-      "summary": "Allocation of Resources Without Limits or Throttling vulnerability in elixir-mint mint allows a malicious HTTP server to consume CPU on the client host and cause a denial of service. Mint.HTTP1 and Mint.HTTP2 parse the content-length response header into an integer with no limit on the number of digits, so a value can have as many digits as fit in the header list limit, about 262,000 at the default. In HTTP/1 the client subtracts the size of every received body fragment from that value, which allocates and copies an integer of about 104 KB for each fragment, so a server that sends the body…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155482",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:33.960Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-155482",
-      "cwes": [
-        "CWE-770"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_db23ec4fcd3b68e3ad4ca96d",
-      "title": "Improper Neutralization of CRLF Sequences ('CRLF Injection') vulnerability in ruslandoga mua allows SMTP command injection via the envelope sender and recipient addresses.",
-      "summary": "Improper Neutralization of CRLF Sequences ('CRLF Injection') vulnerability in ruslandoga mua allows SMTP command injection via the envelope sender and recipient addresses. Mua.mail_from/3 and Mua.rcpt_to/3 write the address into the MAIL FROM: and RCPT TO: commands without a check for \\r or \\n. An application that passes an attacker-controlled address to these functions or to Mua.easy_send/5 lets the attacker append SMTP commands to the session with the mail server, such as an additional RCPT TO: recipient. This issue affects mua: from 0.1.0 before 0.2.7.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151200",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:24:30.720Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.1,
-      "cve": "CVE-2026-151200",
-      "cwes": [
-        "CWE-93"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ebe50835751996de58e54fdd",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages?…",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source": "thehackernews",
-      "sourceName": "The Hacker News",
-      "sources": [
-        "thehackernews"
-      ],
-      "kind": "news",
-      "published": "2026-12-28T17:00:39.000Z",
-      "dateAdded": null,
-      "severity": "unknown",
-      "cvss": null,
-      "cve": null,
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1822bca37bef0d275c549920",
-      "title": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript.",
-      "summary": "### Summary node-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its `serialNumber`, while the signature still verified. Fixed in node-forge 1.5.0. ### Details `cert.verify()` and `pki.verifyCertificateChain()` converted the parsed TBSCertificate to DER and hashed the result. For example, a serial number that was changed from 05 to 0005 was converted back to 05, so the signature was valid, but `cert.serialNumber` was '0005'. Lengths…",
-      "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T17:00:10.000Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-159115",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [
-        {
-          "vendor": null,
-          "product": "node-forge",
-          "versions": [
-            "< 1.5.0"
-          ],
-          "fixedIn": [
-            "1.5.0"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null,
-      "stale": false
-    },
-    {
-      "id": "sw_8488b9631e27dd4caa1fca0f",
-      "title": "The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki.",
-      "summary": "The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki. It is not bundled with XWiki Standard by default and must be installed manually; only instances using OpenID Connect Authenticator to authenticate users are affected. The authenticator can accept an ID token received in the authentication response without verifying its signature. An unauthenticated attacker can use this to log in as any user, including administrators, and then execute arbitrary code on the server. The vulnerability has been patched in OpenID Connect 2.26.0.…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160938",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T16:20:06.263Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.3,
-      "cve": "CVE-2026-160938",
-      "cwes": [
-        "CWE-347"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c2f36427ff52eb0fb2ba57f5",
-      "title": "XWiki Platform is a generic wiki platform.",
-      "summary": "XWiki Platform is a generic wiki platform. The sort request parameter of the page Mail.SendMailStatusJSON is inserted into an HQL query without validation. Only administrators can exploit it directly, but an attacker can also get an administrator to load a crafted URL, for example through an image in a page or a comment. This allows extracting data from the database and, with more advanced HQL injection techniques, could allow modifying it. The vulnerability has been patched in XWiki 16.10.18, 17.10.8 and 18.3.0-rc-1 by only allowing a fixed list of sortable fields. There is no known…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160932",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T16:20:06.103Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.6,
-      "cve": "CVE-2026-160932",
-      "cwes": [
-        "CWE-564"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_db8eb0ca942afa46432fd331",
-      "title": "The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki.",
-      "summary": "The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki. It is not bundled with XWiki Standard by default and must be installed manually; only instances where OpenID Connect Provider or OpenID Connect Consent is installed are affected. When a user deletes one of their consents, the identifier sent in the request is not checked. Any registered user can use it to delete any object of any page of any wiki, including the objects that define access rights. This can give access to confidential content and make the wiki unusable. The…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160920",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T16:20:05.957Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-160920",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3fedf3c9448b42016658edc5",
-      "title": "MaxKey through 4.2.0 contains a server-side request forgery vulnerability in Cas30AuthorizeEndpoint.serviceValidate() that passes the unvalidated pgtUrl parameter to HttpRequestAdapter.post().",
-      "summary": "MaxKey through 4.2.0 contains a server-side request forgery vulnerability in Cas30AuthorizeEndpoint.serviceValidate() that passes the unvalidated pgtUrl parameter to HttpRequestAdapter.post(). Authenticated users holding a service ticket for any CAS application can supply a crafted pgtUrl to /authz/cas/p3/serviceValidate, making the server send POST requests to internal hosts and ports.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160899",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T16:20:05.753Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 5.3,
-      "cve": "CVE-2026-160899",
-      "cwes": [
-        "CWE-918"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d725d0d2b4cf085d95b6cfbb",
-      "title": "Teable before 2026-12-27T12-44-51Z.4511 contains an authorization bypass vulnerability that allows authenticated users to control link field storage keys without base validation.",
-      "summary": "Teable before 2026-12-27T12-44-51Z.4511 contains an authorization bypass vulnerability that allows authenticated users to control link field storage keys without base validation. Attackers can set fkHostTableName, selfKeyName and foreignKeyName to target public.users or other tenants' tables, reading password hashes, adding columns, and dropping tables.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160898",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T16:20:05.560Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-160898",
-      "cwes": [
-        "CWE-639"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -26137,6 +26044,6 @@
         "items": 10
       }
     },
-    "durationMs": 10377
+    "durationMs": 10916
   }
 }
