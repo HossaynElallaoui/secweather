@@ -1,8 +1,52 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T11:54:32.555Z",
+  "generatedAt": "2027-01-01T19:33:12.038Z",
   "itemCount": 1000,
   "items": [
+    {
+      "id": "sw_f9dbefea4930ccee60eccfa6",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sources": [
+        "bleepingcomputer"
+      ],
+      "kind": "news",
+      "published": "2027-01-01T13:31:39.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_260a311852d9d475637d2d91",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "summary": "Introduction",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "source": "sans-isc",
+      "sourceName": "SANS Internet Storm Center",
+      "sources": [
+        "sans-isc"
+      ],
+      "kind": "news",
+      "published": "2027-01-01T13:20:57.000Z",
+      "dateAdded": null,
+      "severity": "unknown",
+      "cvss": null,
+      "cve": null,
+      "cwes": [],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
     {
       "id": "sw_aabd29d5942691a834c2ff14",
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -1286,6 +1330,1307 @@
       "dueDate": null
     },
     {
+      "id": "sw_9b72e437422d6e4e9230b7f2",
+      "title": "Mojolicious::Types versions before 9.56 for Perl allow CPU exhaustion via malformed Accept headers when the header size limit has been raised.",
+      "summary": "Mojolicious::Types versions before 9.56 for Perl allow CPU exhaustion via malformed Accept headers when the header size limit has been raised. Mojolicious::Types manages the MIME types of a Mojolicious application. In the pattern that detect applies to each item of the header, a tab matches both the type name and the optional whitespace after it. An item with a long run of tabs that does not match takes time quadratic in the length of the run. A remote client can block the event loop of an application that uses content negotiation and accepts header lines well above the default max_line_size…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160423",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:10.287Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160423",
+      "cwes": [
+        "CWE-1333"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_38e921a2415cc24488c21fcc",
+      "title": "Mojo::Exception versions before 9.56 for Perl allow CPU exhaustion via long exception messages.",
+      "summary": "Mojo::Exception versions before 9.56 for Perl allow CPU exhaustion via long exception messages. Mojo::Exception provides exceptions with context information. inspect searches the message for text of the form \"at FILE line NUMBER\". From every \"at\" the pattern scans the rest of the line, so a message with many incomplete matches takes time quadratic in its length. A remote client can block the event loop of an application for seconds when request data becomes part of an exception message.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160422",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:10.173Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160422",
+      "cwes": [
+        "CWE-1333"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_7f048e34840ac4478eed1ed2",
+      "title": "Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode.",
+      "summary": "Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode. Mojolicious::Command::Author::generate::dockerfile is the command that creates a Dockerfile for a Mojolicious application. The generated Dockerfile starts the prefork server without a mode, and the default is development. In this mode the error page for an exception shows the configuration of the application. A remote client that can trigger an exception can read secrets from the configuration, such as the session secret, and use that…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160338",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:10.067Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160338",
+      "cwes": [
+        "CWE-489"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e31ac9e07534428b61101fd7",
+      "title": "Mojo::URL versions before 9.56 for Perl do not end the host at a backslash, allowing URLs to pass host checks and lead browsers to another site.",
+      "summary": "Mojo::URL versions before 9.56 for Perl do not end the host at a backslash, allowing URLs to pass host checks and lead browsers to another site. Mojo::URL parses and generates URLs. parse ends the host only at a slash, question mark or number sign. Browsers also end it at a backslash. For `https://evil.example\\@trusted.example/` the host method returns trusted.example, and a browser goes to evil.example. An attacker can use such a URL to redirect users to another site from an application that checks the host of a URL before redirecting to it.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160337",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.960Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.1,
+      "cve": "CVE-2026-160337",
+      "cwes": [
+        "CWE-436",
+        "CWE-601"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8d8a117a802dd7d4bd16733f",
+      "title": "Mojo::Path versions before 9.56 for Perl treat an escaped slash as a path separator, allowing path traversal in generated URLs.",
+      "summary": "Mojo::Path versions before 9.56 for Perl treat an escaped slash as a path separator, allowing path traversal in generated URLs. Mojo::Path represents the path of a Mojo::URL object. The path is unescaped before it is split on slashes, so \"..%2Fadmin\" becomes the two segments \"..\" and \"admin\" and is written out as \"../admin\". This happens when a relative path is merged into a URL, even if the value was escaped with url_escape. An attacker who controls a path segment of a URL that an application requests can direct the request to a different resource on the same server.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160336",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.850Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-160336",
+      "cwes": [
+        "CWE-177"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e1b471bb9d46819584ff6c82",
+      "title": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl accept cookies for a whole top-level domain.",
+      "summary": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl accept cookies for a whole top-level domain. Mojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent. collect accepts any Domain attribute that is a suffix of the host name, including one with a single label. A response from attacker.example can set a cookie for the domain \"example\", which is then sent to every host under it. An attacker whose server the user agent visits can set cookies for unrelated sites, for example to make later requests use a session the attacker chose.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160335",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.750Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160335",
+      "cwes": [
+        "CWE-346"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4b8aae2930b691ba536cc0ef",
+      "title": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings without reading the replies.",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings without reading the replies. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. Each ping frame is answered with a pong frame, and the number of pong frames waiting to be written is not limited. When the server does not read them, they are queued in memory. A server can exhaust the memory of a client that opens a WebSocket to it.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160334",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.640Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160334",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5f821556153b5e21ff6798dd",
+      "title": "Mojo::Server::Daemon versions before 9.56 for Perl allow memory exhaustion via WebSocket clients that send pings without reading the replies.",
+      "summary": "Mojo::Server::Daemon versions before 9.56 for Perl allow memory exhaustion via WebSocket clients that send pings without reading the replies. Mojo::Server::Daemon is a non-blocking HTTP and WebSocket server. Each ping frame is answered with a pong frame. The server keeps reading from a connection while earlier output is waiting to be written, so the pong frames for a client that does not read them are queued in memory without a limit. A remote client that can open a WebSocket can exhaust the memory of the server.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160328",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.530Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160328",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_252fa2aab6337f089cc30d76",
+      "title": "Mojo::IOLoop versions before 9.56 for Perl do not count unfinished TLS handshakes toward the connection limit.",
+      "summary": "Mojo::IOLoop versions before 9.56 for Perl do not count unfinished TLS handshakes toward the connection limit. Mojo::IOLoop is the event loop used by the Mojolicious HTTP servers. A server stops accepting connections when their number reaches max_connections. A connection to a TLS listener is only counted once its handshake has finished, so any number of connections can wait in the handshake. A remote client can use up the file descriptors of a server regardless of the configured limit.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160327",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.423Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160327",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_64dbc2f0c337e299b02b391e",
+      "title": "Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout.",
+      "summary": "Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout. Mojo::IOLoop::Server is the non-blocking TCP server used by the Mojolicious HTTP servers. No timer is started when a connection to a TLS listener is accepted. The inactivity timeout only applies once the handshake has finished, so a connection that sends nothing, or stops partway through the handshake, stays open until the client closes it. A remote client can use up the file descriptors of a server by opening idle connections.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160322",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.317Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-160322",
+      "cwes": [
+        "CWE-775"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b5ef804c9a097312afdc1f87",
+      "title": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in the proxy helpers.",
+      "summary": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy->get_p, proxy->post_p and proxy->start_p, which forward a request to a backend server. When the backend response ends, the helpers write the final chunk to the client without checking for an error. A response cut short by a closed connection or a timeout is ended the same way as a complete one. An attacker who can interrupt the connection to the backend…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160305",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.213Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-160305",
+      "cwes": [
+        "CWE-754"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_6d8e32a6ef36c582c67a94be",
+      "title": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl allow unencrypted responses to replace Secure cookies.",
+      "summary": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl allow unencrypted responses to replace Secure cookies. Mojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent. collect checks the domain and path of a new cookie but not whether the response came over HTTPS. add then replaces a stored cookie with the same domain, path and name, even one with the Secure attribute. An attacker who can forge a plain HTTP response for the host can replace a session cookie, and later HTTPS requests are sent with a session the attacker chose.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160304",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.100Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-160304",
+      "cwes": [
+        "CWE-346"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0ae0358fa0ccd8b62a8536a0",
+      "title": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl share backend cookies between clients in the proxy helpers.",
+      "summary": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl share backend cookies between clients in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy->get_p, proxy->post_p and proxy->start_p, which forward a request to a backend server. The helpers send the request with the user agent of the application, which has one cookie jar for all clients. A cookie the backend sets for one client is stored there and sent with the proxied requests of others. When the backend uses cookies for its sessions, a client can read…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160303",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:09.000Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.5,
+      "cve": "CVE-2026-160303",
+      "cwes": [
+        "CWE-488"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_75de858834cafa45c68e7f14",
+      "title": "Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies.",
+      "summary": "Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies. Mojo::Server is the base class of the Mojolicious HTTP servers. Setting trusted_proxies turns on reverse_proxy for every connection. The list is used to evaluate X-Forwarded-For, but \"X-Forwarded-Proto: https\" sets the request scheme whoever sent it. A client that connects to the server directly can make a plaintext request appear as HTTPS to is_secure, and bypass redirects or checks that require HTTPS.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160302",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.893Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160302",
+      "cwes": [
+        "CWE-348"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ba225ea99acbe01a56c4bd5c",
+      "title": "Mojo::UserAgent::CookieJar versions from 9.35 before 9.56 for Perl save cookie files readable by other users and write them through a predictable temporary path.",
+      "summary": "Mojo::UserAgent::CookieJar versions from 9.35 before 9.56 for Perl save cookie files readable by other users and write them through a predictable temporary path. Mojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent. save writes the cookies to the file name with the process id appended and renames that file into place. The file gets the permissions the umask allows, commonly 0644, and the write follows a symbolic link at the temporary path. Other local users can read the saved cookies. A local user with write access to the directory can make save overwrite another file.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160292",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.780Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-160292",
+      "cwes": [
+        "CWE-59",
+        "CWE-732"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_08005b8032fd7b099e767a07",
+      "title": "Mojo::UserAgent versions before 9.56 for Perl discard response size limits and event subscribers when a server sends a 1xx informational response.",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl discard response size limits and event subscribers when a server sends a 1xx informational response. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. After an unexpected 1xx response the transaction replaces its response object with a new one. The new object has the default limits and none of the subscribers attached to the original. A server can precede its response with a 1xx response to exceed a max_response_size the application set, and to bypass handlers that stream or check the body.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160291",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.670Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160291",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fd190968762d545d26c22408",
+      "title": "Mojo::UserAgent versions before 9.56 for Perl connect to the local host for URLs with the empty bracketed host \"[]\".",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl connect to the local host for URLs with the empty bracketed host \"[]\". Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. Mojo::URL keeps \"[]\" as the host. When the user agent connects, the brackets are removed and the empty address defaults to 127.0.0.1. An application that checks the host of a URL before fetching it does not see a loopback address, and the request goes to a service on the local host.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160290",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.563Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-160290",
+      "cwes": [
+        "CWE-1286"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3879fcfae441059f7d4dcc1d",
+      "title": "Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the insecure attribute is turned off.",
+      "summary": "Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the insecure attribute is turned off. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. With insecure set, the user agent writes SSL_verify_mode 0 into the hash held by its tls_options attribute, not into a copy. The setting stays there when insecure is cleared and applies to every later connection. An application that reuses one user agent for an unverified request and then for verified ones accepts any certificate on the later connections.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160289",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.460Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160289",
+      "cwes": [
+        "CWE-295"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_53f55885c8b70f66c829e0ee",
+      "title": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in one read.",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in one read. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. client_read calls itself for each 1xx response left in the data it was given, with no limit on their number. Many short 1xx responses in one read drive the recursion until memory runs out. A server can exhaust the memory of a client that sends it a request.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160288",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.347Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160288",
+      "cwes": [
+        "CWE-674"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_ba97bab33ffe03d6edb7173c",
+      "title": "Mojo::Message versions before 9.56 for Perl allow memory exhaustion via form bodies with many small parameters.",
+      "summary": "Mojo::Message versions before 9.56 for Perl allow memory exhaustion via form bodies with many small parameters. Mojo::Message is the base class for HTTP requests and responses. body_params splits an application/x-www-form-urlencoded body into parameters with no limit on their number. Each pair is decoded and kept as two values, so a body of minimal \"a=&\" fields uses several times the memory of a body of the same size with one field. A remote client can use large amounts of memory in a worker with a single request below max_message_size.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160286",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.237Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160286",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_54fa13681fa2c61d9a8a9779",
+      "title": "Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers.",
+      "summary": "Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers. Mojo::Content is the base class for HTTP message content. A Content-Length that is not a number, including the joined value of two Content-Length headers, is treated as 0 and the request is accepted. Mojo::Server::Daemon then parses the body as the next request on the connection. Behind a reverse proxy that forwards such a request and frames it by the first value, an attacker can send a request the proxy did not inspect.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160283",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.113Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160283",
+      "cwes": [
+        "CWE-444"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4dc59cbc3434452e748450f2",
+      "title": "Mojo::Content versions before 9.56 for Perl merge trailer fields of chunked requests into the request headers.",
+      "summary": "Mojo::Content versions before 9.56 for Perl merge trailer fields of chunked requests into the request headers. Mojo::Content is the base class for HTTP message content. The trailer section after the last chunk is parsed into the same header object as the request headers. No field names are excluded, and the fields need not be announced in a Trailer header. A client can add values to headers such as X-Forwarded-For, Cookie and Authorization that a reverse proxy or filter did not see in the header section.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160282",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:08.007Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-160282",
+      "cwes": [
+        "CWE-444"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_59cf30c4a8ba4e3052d87e99",
+      "title": "Mojolicious::Controller versions from 9.39 before 9.56 for Perl accept the value of one encrypted cookie under the name of another.",
+      "summary": "Mojolicious::Controller versions from 9.39 before 9.56 for Perl accept the value of one encrypted cookie under the name of another. Mojolicious::Controller is the controller base class of the Mojolicious web framework. encrypted_cookie encrypts the value with ChaCha20-Poly1305 and empty associated data, so the ciphertext is not bound to the cookie name. All encrypted cookies of an application share one key. signed_cookie authenticates the name together with the value. A user can move a value they hold from one encrypted cookie to another, for example from a display name to a role.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160280",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.887Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160280",
+      "cwes": [
+        "CWE-325"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_cf26f2ca9a1f8a1346bc479f",
+      "title": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via long runs of whitespace in attribute values matched by class selectors.",
+      "summary": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via long runs of whitespace in attribute values matched by class selectors. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. For class selectors and the \"~=\" attribute operator, Mojo::DOM::CSS matches the attribute value of each candidate element against a pattern that backtracks over runs of whitespace, in time quadratic in the length of the run. An application that runs such a selector, for example find('.foo'), on HTML from an untrusted source can be blocked for seconds by one long class attribute.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160279",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.750Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.6,
+      "cve": "CVE-2026-160279",
+      "cwes": [
+        "CWE-1333"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_74339467a20868752543250d",
+      "title": "Mojo::DOM versions from 9.51 before 9.56 for Perl allow CPU exhaustion via HTML with many CDATA sections, processing instructions or DOCTYPE declarations.",
+      "summary": "Mojo::DOM versions from 9.51 before 9.56 for Perl allow CPU exhaustion via HTML with many CDATA sections, processing instructions or DOCTYPE declarations. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. In HTML mode each of these tokens is matched up to its long terminator, such as \"]]>\", and then cut at the first \">\". Parsing resumes after that \">\", so with one terminator at the end of the document every token scans the rest of it again. Parse time is quadratic in the size of the document. An attacker who supplies HTML to an application that parses it can block the process for a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160278",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.627Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160278",
+      "cwes": [
+        "CWE-407"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_541e69e58ecb0bea4675318d",
+      "title": "Mojo::UserAgent versions before 9.56 for Perl send cookies for HTTPS sites to the HTTP proxy in cleartext.",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl send cookies for HTTPS sites to the HTTP proxy in cleartext. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The cookie jar is applied to the CONNECT request that opens a tunnel through the proxy. Cookies for the target site, Secure ones included, are added to that request, which is sent before TLS starts. A Set-Cookie header in the reply of the proxy is stored for the target site. The proxy operator, or anyone on the path to the proxy, can read session cookies and set cookies for the site.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160276",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.523Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160276",
+      "cwes": [
+        "CWE-319"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8c88d9285b32f41f241864fb",
+      "title": "Mojo::Util versions before 9.56 for Perl allow CPU exhaustion via long entity names in html_unescape.",
+      "summary": "Mojo::Util versions before 9.56 for Perl allow CPU exhaustion via long entity names in html_unescape. Mojo::Util provides utility functions for Mojolicious. An ampersand followed by word characters is matched as an entity name of any length. The name is looked up by removing one character at a time until a known entity is left, in time quadratic in its length. Mojo::DOM decodes every text node and attribute value this way. An attacker who supplies text or HTML to an application that decodes or parses it can block the process for a long time with a small input.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160274",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.410Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160274",
+      "cwes": [
+        "CWE-407"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_13aba6ccbc6f169d0bb3ec39",
+      "title": "Mojo::Headers versions before 9.56 for Perl allow HTTP request smuggling via whitespace between a header name and the colon.",
+      "summary": "Mojo::Headers versions before 9.56 for Perl allow HTTP request smuggling via whitespace between a header name and the colon. Mojo::Headers holds the headers of an HTTP message. parse keeps whitespace before the colon as part of the header name, so \"Content-Length : 24\" is stored under a name nothing reads. The request is taken to have no body, and Mojo::Server::Daemon parses the body bytes as the next request on the connection. Behind a reverse proxy that honours and forwards such a header, an attacker can send a request the proxy did not inspect.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160273",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.307Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-160273",
+      "cwes": [
+        "CWE-444"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bd7f42c5407e71f38880f05e",
+      "title": "Mojo::Message versions before 9.56 for Perl allow memory exhaustion via unknown charset names in the Content-Type of form requests.",
+      "summary": "Mojo::Message versions before 9.56 for Perl allow memory exhaustion via unknown charset names in the Content-Type of form requests. Mojo::Message is the base class for HTTP requests and responses. Form parameters are decoded with the charset named in the request Content-Type. Mojo::Util caches encoding lookups by name and keeps an entry for a name that does not resolve. The cache is never pruned. A remote client can grow the memory of a worker without bound by sending requests with distinct charset names.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160272",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.197Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160272",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f2356bf6089a733766fca2c7",
+      "title": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via HTML with many incomplete start tags.",
+      "summary": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via HTML with many incomplete start tags. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. An unquoted attribute value may contain \"<\", so the attributes of a start tag that is never closed are matched through every later tag to the end of the document. The parser then goes back, treats the \"<\" as text and repeats the scan at the next tag. Parse time is quadratic in the number of such tags. An attacker who supplies HTML to an application that parses it can block the process for seconds with a few kilobytes.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160271",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:07.077Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160271",
+      "cwes": [
+        "CWE-407"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_d7943b4dc0803ea5ebdc78d4",
+      "title": "Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via a Content-Length sent with a chunked request body.",
+      "summary": "Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via a Content-Length sent with a chunked request body. Mojo::Content is the base class for HTTP message content. After a chunked body is decoded, a Content-Length the client sent as a header or as a trailer field is kept and used to frame the same request again. A larger value appends the next request on the connection to the body. A smaller value leaves decoded body bytes behind, and Mojo::Server::Daemon parses them as the next request. Behind a reverse proxy that forwards both headers or the trailer fields, an attacker…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160270",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.950Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.3,
+      "cve": "CVE-2026-160270",
+      "cwes": [
+        "CWE-444"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_0d6588dc865a747af26c8dd6",
+      "title": "Mojo::Message::Request versions before 9.56 for Perl allow CPU exhaustion via whitespace before the request line.",
+      "summary": "Mojo::Message::Request versions before 9.56 for Perl allow CPU exhaustion via whitespace before the request line. Mojo::Message::Request represents an HTTP request. A request that begins with a line feed bypasses the max_line_size check on the start line. extract_start_line then matches a pattern that backtracks over the leading whitespace, in time quadratic in its length. A remote client can block the event loop of a server for seconds with a few kilobytes of whitespace.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160268",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.847Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160268",
+      "cwes": [
+        "CWE-1333"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_8157a761bac37011f6f3ec1c",
+      "title": "Mojo::Cookie::Request versions before 9.56 for Perl allow CPU exhaustion via Cookie headers with many names without values.",
+      "summary": "Mojo::Cookie::Request versions before 9.56 for Perl allow CPU exhaustion via Cookie headers with many names without values. Mojo::Cookie::Request parses and generates HTTP request cookies. The header splitter in Mojo::Util tries several patterns after each name. When no value or separator follows, each of them scans the rest of the header before it fails, so parsing takes time quadratic in the number of names. A remote client can block a server for seconds with one request inside the default header limits, on any route that reads a cookie or the session.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160267",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.743Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160267",
+      "cwes": [
+        "CWE-407"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_1477ed405ca3d75ca48f85c6",
+      "title": "Mojo::Headers versions before 9.56 for Perl do not count folded header lines toward max_lines.",
+      "summary": "Mojo::Headers versions before 9.56 for Perl do not count folded header lines toward max_lines. Mojo::Headers holds the headers of an HTTP message. parse compares max_lines with the number of headers, and a continuation line is appended to the previous header without adding one. A header can therefore grow by any number of continuation lines. A remote client can make a server hold a header of up to max_message_size, 16 MiB by default, in memory for each connection.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160266",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.637Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160266",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_912f789d56f840a51c922111",
+      "title": "Mojo::Content versions before 9.56 for Perl allow CPU exhaustion via a multipart Content-Type that is matched again on every read of the body.",
+      "summary": "Mojo::Content versions before 9.56 for Perl allow CPU exhaustion via a multipart Content-Type that is matched again on every read of the body. Mojo::Content is the base class for HTTP message content. The pattern that extracts the multipart boundary is not anchored and takes time quadratic in the length of a Content-Type that repeats the word \"multipart\". When it finds no boundary it runs again each time more of the body arrives. A remote client that sends a body in small pieces can keep a server process busy.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160265",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.533Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160265",
+      "cwes": [
+        "CWE-1333"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_80c330c7b983fe601193c351",
+      "title": "Mojo::Content versions from 9.41 before 9.56 for Perl allow CPU exhaustion via requests with a text/event-stream body.",
+      "summary": "Mojo::Content versions from 9.41 before 9.56 for Perl allow CPU exhaustion via requests with a text/event-stream body. Mojo::Content is the base class for HTTP message content. The body of any message with this Content-Type, requests included, is parsed as Server-Sent Events. Each read searches the whole buffer for the end of an event again, up to the max_buffer_size of 256 KiB. A remote client that sends a body in small pieces can keep a server process busy. The application does not need to use Server-Sent Events.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160264",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.430Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160264",
+      "cwes": [
+        "CWE-407"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_770c3b42261516b1a6e3bedb",
+      "title": "Mojo::Message versions before 9.56 for Perl decode form parameters with any charset named in the request Content-Type.",
+      "summary": "Mojo::Message versions before 9.56 for Perl decode form parameters with any charset named in the request Content-Type. Mojo::Message is the base class for HTTP requests and responses. The charset is read from anywhere in the header, including the quoted value of another parameter, and any encoding known to Encode is accepted. With UTF-7, the value \"+ADw-script+AD4-\" reaches the application as \"",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160263",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.327Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160263",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_4bfb4fb9ace4a2185e61dfa0",
+      "title": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel is reused.",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel is reused. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. A Proxy-Authorization header is generated from the credentials in the proxy URL. It is suppressed for the request that opens the tunnel to an HTTPS server, but not for later requests sent through the same connection. A server that receives a second request on a kept-alive connection gets the user name and password of the proxy.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160261",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.220Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-160261",
+      "cwes": [
+        "CWE-201"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e428cf511e8ce2fe545c269b",
+      "title": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect.",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The Proxy-Authorization header generated from the proxy URL is stored in the headers of the request. When max_redirects is set, these headers are copied to the next request and Proxy-Authorization is not removed. It reaches the new server if that server is contacted over HTTPS or without the proxy. A server that answers a proxied request can redirect it to obtain the user name and password of the proxy.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160258",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.117Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-160258",
+      "cwes": [
+        "CWE-201"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e1113db5e4aae1d2cdd80235",
+      "title": "Mojo::Server::Daemon versions before 9.56 for Perl pass requests that exceed the header limits to the application without any headers.",
+      "summary": "Mojo::Server::Daemon versions before 9.56 for Perl pass requests that exceed the header limits to the application without any headers. Mojo::Server::Daemon is a non-blocking HTTP and WebSocket server. When a request exceeds max_lines or max_line_size, Mojo::Headers stops parsing before it stores any header. The server logs the error and dispatches the request anyway. Behind a reverse proxy the request arrives without X-Forwarded-For, so remote_address returns the address of the proxy. A client can use this to pass address checks that trust the proxy.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160257",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:06.013Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160257",
+      "cwes": [
+        "CWE-636"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_91863ce677e86fbc4b36961b",
+      "title": "Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host.",
+      "summary": "Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host. Mojo::URL parses and generates URLs. A URL without a host is written out with its path unchanged, so the path //example.com/x becomes a reference to the host example.com. In an application with a wildcard route at the root, url_for, url_with and redirect_to for the current route produce such a URL from the request path. An attacker can craft a link to the application whose response redirects to, or contains links and form actions for, a host the attacker chose.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160256",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:05.903Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160256",
+      "cwes": [
+        "CWE-601"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_62c27cf1bf04262d329b7119",
+      "title": "Mojo::Cookie::Request versions before 9.56 for Perl read additional cookies from the value of a single cookie.",
+      "summary": "Mojo::Cookie::Request versions before 9.56 for Perl read additional cookies from the value of a single cookie. Mojo::Cookie::Request parses and generates HTTP request cookies. An unquoted cookie value ends at a space or comma, and the text after it is parsed as another cookie. Browsers send everything up to the next semicolon as one value. Parsing also stops at text it can not read, which hides the cookies that follow. An attacker who can set a cookie from another subdomain can inject a cookie with a __Host- or __Secure- name, which browsers do not let that subdomain set, and replace the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160254",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:05.800Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160254",
+      "cwes": [
+        "CWE-436"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dbcb4debf3bde55a13dd265b",
+      "title": "Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application.",
+      "summary": "Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application. Mojolicious is a web framework. A partial route, the kind Mojolicious::Plugin::Mount creates, matches its prefix without requiring a separator after it. With an application mounted at /app, a request for /appadmin is dispatched to its /admin route. A remote client can bypass an access check on /app/admin in the host application or in a reverse proxy.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160253",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:05.697Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-160253",
+      "cwes": [
+        "CWE-187"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dfce8c53161e9420e9a6d0d9",
+      "title": "Mojolicious::Static versions before 9.56 for Perl serve files for non-canonical paths, bypassing access checks on the request path.",
+      "summary": "Mojolicious::Static versions before 9.56 for Perl serve files for non-canonical paths, bypassing access checks on the request path. Mojolicious::Static serves static files for Mojolicious applications. dispatch removes empty, \".\" and \"...\" segments and resolves \"..\" before it looks up the file. Hooks that run earlier see the path as it was sent, so a check for /private does not match //private/file.txt or /.../private/file.txt. A remote client can read static files that a before_dispatch hook is meant to protect.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160252",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:05.580Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160252",
+      "cwes": [
+        "CWE-647"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_bce51e24d1530c53d5e2afb5",
+      "title": "Mojo::Headers versions before 9.56 for Perl allow HTTP header injection via line breaks in values set through the per-header methods.",
+      "summary": "Mojo::Headers versions before 9.56 for Perl allow HTTP header injection via line breaks in values set through the per-header methods. Mojo::Headers holds the headers of an HTTP message. The methods generated for common headers, such as location, content_type and content_disposition, store their arguments without the check for carriage return and line feed that add applies. to_string writes the values out unchanged. An application that passes untrusted text to one of these methods lets an attacker add response headers such as Set-Cookie.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160251",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:05.467Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.5,
+      "cve": "CVE-2026-160251",
+      "cwes": [
+        "CWE-113"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e58445c16916df553642a9be",
+      "title": "Nginx Proxy Manager before 2.15.0 contains an information exposure vulnerability that writes DNS provider credentials to logs when setupCertbotPlugins() passes credential-embedding shell commands to…",
+      "summary": "Nginx Proxy Manager before 2.15.0 contains an information exposure vulnerability that writes DNS provider credentials to logs when setupCertbotPlugins() passes credential-embedding shell commands to utils.exec(). Attackers with read access to container output, log files, or log aggregation systems can extract DNS provider API credentials when debug logging is enabled and modify DNS records of affected domains.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71507",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T01:18:04.923Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 6.8,
+      "cve": "CVE-2025-71507",
+      "cwes": [
+        "CWE-532"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5f62ba26e497aac8ff7f60f2",
+      "title": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619.",
+      "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:15.360Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 10,
+      "cve": "CVE-2026-161581",
+      "cwes": [
+        "CWE-285",
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_5acb0b920b60734596df5201",
+      "title": "A vulnerability was found in Xinhu Rainrock RockOA up to 2.7.7.",
+      "summary": "A vulnerability was found in Xinhu Rainrock RockOA up to 2.7.7. This vulnerability affects the function backAction of the file webmain/task/api/qywxplatAction.php of the component qywxplat WeCom Callback Module. Performing a manipulation of the argument userid results in sql injection. The attack may be initiated remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161540",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:15.107Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-161540",
+      "cwes": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c7fa44193b10c41955d450da",
+      "title": "A vulnerability has been found in Xinhu RockOA up to 2.7.7.",
+      "summary": "A vulnerability has been found in Xinhu RockOA up to 2.7.7. This affects the function downimgnewAction of the file webmain/task/api/loginAction.php of the component API. Such manipulation of the argument path leads to server-side request forgery. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161539",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:14.850Z",
+      "dateAdded": null,
+      "severity": "medium",
+      "cvss": 5.5,
+      "cve": "CVE-2026-161539",
+      "cwes": [
+        "CWE-918"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_3957c5eccb317de4cc1d37f2",
+      "title": "A flaw has been found in Star Micronics TSP100 up to 20261202.",
+      "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:14.583Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-161538",
+      "cwes": [
+        "CWE-259",
+        "CWE-798"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f8eb72cb62fb2e11b3d5abf3",
+      "title": "Mojo::Content::MultiPart versions before 9.56 for Perl allow memory exhaustion via deeply nested multipart bodies.",
+      "summary": "Mojo::Content::MultiPart versions before 9.56 for Perl allow memory exhaustion via deeply nested multipart bodies. Mojo::Content::MultiPart parses HTTP multipart content. A part with a multipart Content-Type of its own is parsed as nested multipart content, with no limit on the depth. Each read is passed down through every open level, and each level keeps its own copy of the data in a buffer. max_buffer_size is checked for each level separately. A remote client can make a server use more than 1 GB of memory with a request of about 2 MB.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146561",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:14.470Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.1,
+      "cve": "CVE-2026-146561",
+      "cwes": [
+        "CWE-770"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_03c6f696f438aa2bd45df95c",
+      "title": "Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag.",
+      "summary": "Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag. Audio::Scan is a fast C metadata and tag reader for all common audio file formats APE tags are read from Monkey's Audio, Musepack, WavPack and MP3 files. The key of each tag item is scanned for its NUL terminator with no bound, and the value is scanned up to an item size taken from the file that is never checked against the data remaining in the tag. A key without a terminator, or an item size larger than the remaining data, moves the scan past the end of the tag buffer. An attacker who…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114632",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:14.340Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.1,
+      "cve": "CVE-2026-114632",
+      "cwes": [
+        "CWE-126"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_a9135229111f254b7fff4f0a",
+      "title": "Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server has already removed it.",
+      "summary": "Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server has already removed it. Mojo::Message::Request represents an HTTP request. Any text at the start of PATH_INFO that matches SCRIPT_NAME is removed, without requiring a separator after it. With an application mounted at /app, requests for /app/app/admin and /app/appadmin are both dispatched to the route for /admin. A remote client can bypass a path rule for /app/admin in the web server or a reverse proxy.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110272",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:14.227Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.8,
+      "cve": "CVE-2026-110272",
+      "cwes": [
+        "CWE-706"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_f0aac7a2bb3a077d89b08039",
+      "title": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived…",
+      "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-mail such as root@codefever.cn and submit it to resetPassword() to take over administrator accounts.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-30T00:19:13.773Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2023-54432",
+      "cwes": [
+        "CWE-1394"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
       "id": "sw_79d59a9e7a83dfa6e36de180",
       "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
@@ -1511,6 +2856,130 @@
           "ecosystem": "go"
         }
       ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c771b44a1a08bcc9940b2bd8",
+      "title": "NASA CryptoLib versions 1.5.0 through 1.5.2 do not validate mandatory TC authentication bit mask coverage.",
+      "summary": "NASA CryptoLib versions 1.5.0 through 1.5.2 do not validate mandatory TC authentication bit mask coverage. An authentication-only Security Association with an all-zero mask produces an authentication payload independent of frame contents. An attacker able to observe a valid frame and replace a same-length frame in the same authentication context can reuse its MAC, causing CryptoLib to accept modified TC data. Exploitation requires the invalid mask to be active.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87717",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T23:18:21.707Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7,
+      "cve": "CVE-2026-87717",
+      "cwes": [
+        "CWE-354"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_b79a8df0551f4e129f220486",
+      "title": "A vulnerability was detected in DRYTRIX TimeTracker up to 5.22.0.",
+      "summary": "A vulnerability was detected in DRYTRIX TimeTracker up to 5.22.0. Affected by this vulnerability is the function list_payments/get_payment/create_payment/update_payment/delete_payment of the file app/routes/api_v1_payments.py of the component Payments API. The manipulation results in missing authorization. It is possible to launch the attack remotely. The exploit is now public and may be used. Upgrading to version 5.23.0 addresses this issue. The patch is identified as c5ff0eba3b770070373bc4e57034aa13863e65b2. Upgrading the affected component is advised.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161537",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T23:18:10.817Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-161537",
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_2e3684b4a72324ae14d0396a",
+      "title": "A security vulnerability has been detected in DRYTRIX TimeTracker up to 5.22.0.",
+      "summary": "A security vulnerability has been detected in DRYTRIX TimeTracker up to 5.22.0. Affected is the function send_invoice_peppol_api of the file app/routes/api_v1_invoices.py of the component Invoices API v1. The manipulation leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 5.23.0 is able to address this issue. The identifier of the patch is c5ff0eba3b770070373bc4e57034aa13863e65b2. It is recommended to upgrade the affected component.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161536",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T23:18:10.560Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-161536",
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_c29b74badf15e1bafdbe382c",
+      "title": "A weakness has been identified in Pimcore.",
+      "summary": "A weakness has been identified in Pimcore. This impacts the function getPhpDocClassString of the file models/DataObject/ClassDefinition/Data.php of the component DataObject Class Definition. Executing a manipulation of the argument classes can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. Upgrading to version 2026.3.0 will fix this issue. This patch is called 030c9f21f94c02e8d3bbefc7199196742e715366. Upgrading the affected component is recommended.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161535",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T23:18:10.260Z",
+      "dateAdded": null,
+      "severity": "low",
+      "cvss": 2.1,
+      "cve": "CVE-2026-161535",
+      "cwes": [
+        "CWE-74",
+        "CWE-94"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_e499020cd2a9bdea07276a2c",
+      "title": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40.",
+      "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to check whether such a vulnerability exists or any method for them to patch the potential vulnerability, confirming that no fix is planned for this product. This vulnerability only affects products…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T23:18:09.977Z",
+      "dateAdded": null,
+      "severity": "critical",
+      "cvss": 9.3,
+      "cve": "CVE-2026-161531",
+      "cwes": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -1809,6 +3278,55 @@
           "ecosystem": "composer"
         }
       ],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_dbab68ba5f392f8cbf473ed1",
+      "title": "Skyline DataMiner Orchestrator contains a missing authorization vulnerability in its deployment handling that allows attackers with access to the DataMiner NATS message bus to execute arbitrary code…",
+      "summary": "Skyline DataMiner Orchestrator contains a missing authorization vulnerability in its deployment handling that allows attackers with access to the DataMiner NATS message bus to execute arbitrary code as NT AUTHORITY\\SYSTEM. The Orchestrator accepts deployment requests from any client on the message bus without authorizing the producer and performs no package signature or trusted-publisher validation, so an attacker can discover a node, upload an arbitrary MSI with a self-supplied checksum, and request its installation, which the LocalSystem service runs through msiexec.exe. Combined with…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89018",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T22:19:41.850Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 7.7,
+      "cve": "CVE-2026-89018",
+      "cwes": [
+        "CWE-862"
+      ],
+      "affected": [],
+      "activelyExploited": false,
+      "action": null,
+      "dueDate": null
+    },
+    {
+      "id": "sw_fc57ee2bc07ece8d4df7ea67",
+      "title": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions.",
+      "summary": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. Prior to 7.1.5, serialize() reads the space, isJSON, unsafe, and ignoreFunction options through the prototype chain. If another vulnerability pollutes Object.prototype, attacker-selected inherited option values can be applied to calls that did not set them. A polluted space value can insert executable syntax into output that is later evaluated, while a polluted unsafe value can disable HTML escaping and permit cross-site scripting when output is embedded in a script…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162294",
+      "source": "nvd-recent",
+      "sourceName": "NVD (recent CVEs)",
+      "sources": [
+        "nvd-recent"
+      ],
+      "kind": "vulnerability",
+      "published": "2026-12-29T22:19:41.640Z",
+      "dateAdded": null,
+      "severity": "high",
+      "cvss": 8.1,
+      "cve": "CVE-2026-162294",
+      "cwes": [
+        "CWE-94",
+        "CWE-1321"
+      ],
+      "affected": [],
       "activelyExploited": false,
       "action": null,
       "dueDate": null
@@ -6525,54 +8043,6 @@
       "cve": "CVE-2026-162056",
       "cwes": [
         "CWE-78"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_abef943ea6677ae6d38779d6",
-      "title": "Documenso through 2.23.1 contains an authentication bypass vulnerability in getEnvelopeForDirectTemplateSigning() that treats TWO_FACTOR_AUTH and EXTERNAL_TWO_FACTOR_AUTH access requirements as…",
-      "summary": "Documenso through 2.23.1 contains an authentication bypass vulnerability in getEnvelopeForDirectTemplateSigning() that treats TWO_FACTOR_AUTH and EXTERNAL_TWO_FACTOR_AUTH access requirements as always satisfied. Unauthenticated attackers holding a template's direct link token can view the template envelope and its contents without providing any user or two-factor code.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162055",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T19:25:51.097Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-162055",
-      "cwes": [
-        "CWE-287"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5f400ca08f9f1010c3bd7834",
-      "title": "Documenso through 2.23.1 contains an authentication bypass vulnerability in handleV1Loader() that allows unauthenticated attackers to view two-factor protected direct templates without a code.",
-      "summary": "Documenso through 2.23.1 contains an authentication bypass vulnerability in handleV1Loader() that allows unauthenticated attackers to view two-factor protected direct templates without a code. Attackers holding a template's direct link token can request the /d/ route to read the template's title, sender, recipients, fields and document data.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162054",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-29T19:25:50.860Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.9,
-      "cve": "CVE-2026-162054",
-      "cwes": [
-        "CWE-287"
       ],
       "affected": [],
       "activelyExploited": false,
@@ -14850,8 +16320,8 @@
     },
     {
       "id": "sw_9829d82d0ea57bac103a698f",
-      "title": "GNOME Evolution 3.35.1 through 3.62.2 contains an origin validation error in mail preview click handlers that react to any element bearing Evolution's preview control class names.",
-      "summary": "GNOME Evolution 3.35.1 through 3.62.2 contains an origin validation error in mail preview click handlers that react to any element bearing Evolution's preview control class names. Attackers can send HTML messages with forged controls that crash Evolution via a NULL pointer dereference in mail_part_vcard_save_clicked_cb() or trigger remote content and Autocrypt key import prompts.",
+      "title": "GNOME Evolution from 3.35.1 through 3.62.2 contains an origin validation error in mail preview click handling that allows remote attackers to trigger Evolution UI prompts by forging control elements.",
+      "summary": "GNOME Evolution from 3.35.1 through 3.62.2 contains an origin validation error in mail preview click handling that allows remote attackers to trigger Evolution UI prompts by forging control elements. Attackers can send HTML emails containing elements with Evolution's CSS class names so clicks open the remote content popover or offer an Autocrypt key import.",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161545",
       "source": "nvd-recent",
       "sourceName": "NVD (recent CVEs)",
@@ -19875,7 +21345,6 @@
       "source": "thehackernews",
       "sourceName": "The Hacker News",
       "sources": [
-        "bleepingcomputer",
         "thehackernews"
       ],
       "kind": "news",
@@ -19888,8 +21357,7 @@
       "affected": [],
       "activelyExploited": true,
       "action": null,
-      "dueDate": null,
-      "stale": false
+      "dueDate": null
     },
     {
       "id": "sw_5afdbba45c16175c6ab09cad",
@@ -24093,1510 +25561,6 @@
       "activelyExploited": false,
       "action": null,
       "dueDate": null
-    },
-    {
-      "id": "sw_60aa04463be5dc36ebe11e9d",
-      "title": "Template::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by passing a macro reference to INCLUDE.",
-      "summary": "Template::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by passing a macro reference to INCLUDE. Template::Context is the runtime context in which templates are processed. process() treats any code reference as a compiled template and calls it with the live Template::Context. A template can create a reference to one of its own macros, and INCLUDE of that reference binds the macro's argument to the context. Through the context a template author can turn EVAL_PERL back on and run arbitrary Perl with the permissions of the rendering process.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155556",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:23.653Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-155556",
-      "cwes": [
-        "CWE-749"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b8bd765bd99440b93cc3c716",
-      "title": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a template variable is used as a variable name.",
-      "summary": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a template variable is used as a variable name. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a template variable holding a list is used as a variable name, do_getset() walks that list as the identifier and passes the argument lists in it to each lookup without holding a reference. A macro called during the lookup can assign to the variable and free arguments still in use, such as the separator list_dot_join() is appending. A template author can print…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155555",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:23.487Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-155555",
-      "cwes": [
-        "CWE-416"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_1ff6fc95f652f0760ea8968c",
-      "title": "Template::Stash::XS versions before 3.107 for Perl build malformed UTF-8 strings when the list join virtual method joins UTF-8 items with a byte separator.",
-      "summary": "Template::Stash::XS versions before 3.107 for Perl build malformed UTF-8 strings when the list join virtual method joins UTF-8 items with a byte separator. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. list_dot_join() appends the separator as raw bytes after a UTF-8 item has upgraded the result, so a separator byte above 0x7F leaves the joined value flagged as UTF-8 but malformed. Where request data supplies the items or the separator, substr on the result can copy heap memory from before the string into the page, and the trim and collapse…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155554",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:23.377Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-155554",
-      "cwes": [
-        "CWE-176"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_61005cbea01b40c093f98207",
-      "title": "Template::Filters versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a PerlIO layer in the redirect filter binmode option.",
-      "summary": "Template::Filters versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a PerlIO layer in the redirect filter binmode option. Template::Filters provides the post-processing filters for template blocks. The redirect filter passes its binmode option to binmode() unchecked. A :scalar layer naming a package variable, such as the one holding the prefix the code generator writes before every output statement, sends the redirected text into that variable instead of the file. A template author can plant Perl that runs in every template the process compiles afterwards,…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155553",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:23.263Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-155553",
-      "cwes": [
-        "CWE-914"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3278a28ca2cf62cae04f80bc",
-      "title": "Template::Parser versions before 3.107 for Perl allow cross-site scripting into other templates via a DEBUG directive honoured without DEBUG_DIRS.",
-      "summary": "Template::Parser versions before 3.107 for Perl allow cross-site scripting into other templates via a DEBUG directive honoured without DEBUG_DIRS. Template::Parser compiles template documents into Perl code. The manual says DEBUG directives are ignored unless the DEBUG_DIRS option is set, but [% DEBUG on %] turns DEBUG_DIRS on in the parser even when it was not configured. The provider reuses that parser, so every template the same Template object compiles afterwards prints the stored DEBUG format before each directive, outside any filter. A template author can insert markup or script into…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155552",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:23.150Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.1,
-      "cve": "CVE-2026-155552",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9986a4ceda3e0c351b45ee20",
-      "title": "Template::Stash::XS versions before 3.107 for Perl return an object's hash field in place of a method's error when the error quotes Perl's missing-method text.",
-      "summary": "Template::Stash::XS versions before 3.107 for Perl return an object's hash field in place of a method's error when the error quotes Perl's missing-method text. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a method called from a template dies with a string, the stash treats the method as missing if Perl's missing-method text appears anywhere in the error. Nothing checks whether the class defines the method, and the stash falls back to the object's hash entry of the same name. A remote user who passes that text to a method which quotes its…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155551",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:23.040Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-155551",
-      "cwes": [
-        "CWE-1023"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_40e2e15f2c03b7f8e8e3e4cb",
-      "title": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a hash with a variable first key in a CALL directive.",
-      "summary": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a hash with a variable first key in a CALL directive. Template::Directive generates the Perl code for template directives. call() emits the compiled CALL expression as the start of a Perl statement. For a hash such as { $title => 1 }, Perl parses the opening brace as a bare block, so a following / starts a pattern match that swallows the opening quote of the next string literal, and the rest of that literal compiles as Perl. A template author can run arbitrary Perl with the permissions…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155550",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.940Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-155550",
-      "cwes": [
-        "CWE-94"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_53418132547129b23efef43c",
-      "title": "Template::VMethods versions before 3.107 for Perl expose and delete private members via a key argument to the item, exists, defined, delete and sort virtual methods.",
-      "summary": "Template::VMethods versions before 3.107 for Perl expose and delete private members via a key argument to the item, exists, defined, delete and sort virtual methods. Template::VMethods implements the virtual methods of template variables. Template Toolkit hides members whose names start with _ or . from templates. The hash methods item, exists, defined and delete, and the field arguments of the list sort method, do not apply that rule to a key passed as an argument. The check in item compares against a copy of the private-name pattern taken before it is set, so it never matches. Where a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155549",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.837Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-155549",
-      "cwes": [
-        "CWE-862"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_60daa9c5a4b43dc675f570df",
-      "title": "Template::View versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via unchecked base and map view options.",
-      "summary": "Template::View versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via unchecked base and map view options. Template::View implements the VIEW directive. Each view keeps its Template::Context as a private member. _init() checks only that base is true before copying its data member into the new view's data, and uses map as given. A template can supply another view object as that data member, or as map, and so read that view's private members, including its Template::Context. A template author can call the perl filter through that context and run arbitrary Perl…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155548",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.740Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.3,
-      "cve": "CVE-2026-155548",
-      "cwes": [
-        "CWE-1287"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e84123ca1844528f8f2d1871",
-      "title": "Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached templates that run in other users' pages via blocks().",
-      "summary": "Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached templates that run in other users' pages via blocks(). Template::Document is the compiled template object, which the provider caches and shares between requests. blocks() returns the document's own table of named blocks rather than a copy, and a template can call it on a cached document, for example one fetched through a VIEW. Processing the document puts that table ahead of the providers when names are looked up, so an entry a template adds replaces the template of that name. A template author can…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155547",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.637Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-155547",
-      "cwes": [
-        "CWE-375"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_4400a0151737c50d468614bb",
-      "title": "Template::Plugin::Assert versions before 3.107 for Perl expose one request's template variables to later templates via the assert virtual methods.",
-      "summary": "Template::Plugin::Assert versions before 3.107 for Perl expose one request's template variables to later templates via the assert virtual methods. Template::Plugin::Assert traps undefined values in templates. load() installs the hash and list assert virtual methods for the whole process, as a closure over the variables of the request that first loads the plugin. Every later assert result, in any template the process renders, carries those variables. A template author can read the variables of that earlier request, such as another user's account data or session tokens.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155546",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.533Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.1,
-      "cve": "CVE-2026-155546",
-      "cwes": [
-        "CWE-488"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_84d7142774c4c5e3f3c47f6a",
-      "title": "Template::Plugin::Datafile versions before 3.107 for Perl allow templates to read Perl package variables via PerlIO layers in the encoding option.",
-      "summary": "Template::Plugin::Datafile versions before 3.107 for Perl allow templates to read Perl package variables via PerlIO layers in the encoding option. Template::Plugin::Datafile constructs records from a simple data file. new() places the encoding option inside an :encoding() layer of the open() mode without checking it. A value such as UTF-8):scalar( closes that layer early and adds a :scalar layer, which reads the Perl package variable named by the file name instead. A template author can print package variables the application never passed to the template, such as keys or passwords loaded at…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155545",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.427Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-155545",
-      "cwes": [
-        "CWE-914"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_492314c00fbfa2d1df43685b",
-      "title": "Template::Provider versions before 3.107 for Perl allow reading files outside INCLUDE_PATH on Windows and Cygwin via backslash parent-directory elements in a template name.",
-      "summary": "Template::Provider versions before 3.107 for Perl allow reading files outside INCLUDE_PATH on Windows and Cygwin via backslash parent-directory elements in a template name. Template::Provider loads and compiles templates for Template Toolkit. With the RELATIVE option off, the default, fetch() and load() refuse a template name containing ../ but treat a backslash as an ordinary character. On Windows and Cygwin a name such as ..\\secret.txt passes that check and is joined to an INCLUDE_PATH directory as a path to its parent. An attacker who controls a template name can read files outside…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155544",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.323Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-155544",
-      "cwes": [
-        "CWE-22"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0582762d418611d8828735d9",
-      "title": "Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods and run Perl by assigning to a member of a string.",
-      "summary": "Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods and run Perl by assigning to a member of a string. Template::Stash::Context is an experimental stash, selected with the STASH option, that lets templates choose list or scalar context. _assign() treats any value that is not a hash or a list as an object, a plain string included. An assignment to a member of a string therefore calls that member as a class method of the package the string names, with the assigned value as its argument. Where request data supplies the string, the member name and the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155543",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T22:19:22.217Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-155543",
-      "cwes": [
-        "CWE-470"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_8d4dde8a0434fab8ea353632",
-      "title": "ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key.",
-      "summary": "ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161260",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:32.847Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.5,
-      "cve": "CVE-2026-161260",
-      "cwes": [
-        "CWE-843"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_35abd79bad0688b20366e378",
-      "title": "ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket (supplied by a caller) belongs to a local interface.",
-      "summary": "ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket (supplied by a caller) belongs to a local interface. It can allow use of an AF_UNIX socket.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161258",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:32.680Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.5,
-      "cve": "CVE-2026-161258",
-      "cwes": [
-        "CWE-843"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a06938988645478e179d9270",
-      "title": "ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key (i.e., one stored in a hardware authenticator's memory) even if there is a control character in its application string.",
-      "summary": "ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key (i.e., one stored in a hardware authenticator's memory) even if there is a control character in its application string.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161257",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:32.493Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.2,
-      "cve": "CVE-2026-161257",
-      "cwes": [
-        "CWE-791"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_151642fd1c5f974492ed3aa2",
-      "title": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
-      "summary": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161256",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:32.273Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.6,
-      "cve": "CVE-2026-161256",
-      "cwes": [
-        "CWE-362"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_2d1b087794b2c5e0c713c23f",
-      "title": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
-      "summary": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161255",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:32.103Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.6,
-      "cve": "CVE-2026-161255",
-      "cwes": [
-        "CWE-362"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_558a60027dcac649e315b763",
-      "title": "ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, control character, or negated pattern.",
-      "summary": "ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, control character, or negated pattern.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161253",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:31.927Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.2,
-      "cve": "CVE-2026-161253",
-      "cwes": [
-        "CWE-791"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3b364e2bc5c2e8a28a252eed",
-      "title": "ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known_hosts entries for the destination constraints of an \"ssh-add -h\" action.",
-      "summary": "ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known_hosts entries for the destination constraints of an \"ssh-add -h\" action.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161252",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:31.737Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-161252",
-      "cwes": [
-        "CWE-324"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a8d7de511a0951fc075cbc83",
-      "title": "ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has expired or has been dropped.",
-      "summary": "ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has expired or has been dropped.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161251",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:31.547Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.6,
-      "cve": "CVE-2026-161251",
-      "cwes": [],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_bbea9fa56deaca857a46058d",
-      "title": "ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a failed session-bind@openssh.com request.",
-      "summary": "ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a failed session-bind@openssh.com request.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161250",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:31.367Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.2,
-      "cve": "CVE-2026-161250",
-      "cwes": [
-        "CWE-754"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_6bee603f600d85a65895a862",
-      "title": "ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS#11 provider with an identical key is loaded.",
-      "summary": "ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS#11 provider with an identical key is loaded.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161249",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:31.200Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.2,
-      "cve": "CVE-2026-161249",
-      "cwes": [
-        "CWE-669"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5492498ae6fb1ff881d2b493",
-      "title": "In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files (mode 0666) if a server response lacks permission data.",
-      "summary": "In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files (mode 0666) if a server response lacks permission data.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161248",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:31.033Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.5,
-      "cve": "CVE-2026-161248",
-      "cwes": [
-        "CWE-279"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_82296e39c09fcda16df99383",
-      "title": "In OpenSSH before 10.7, a recursive upload (with scp or sftp) can experience a race condition in which \"stat\" file metadata is mishandled.",
-      "summary": "In OpenSSH before 10.7, a recursive upload (with scp or sftp) can experience a race condition in which \"stat\" file metadata is mishandled. This occurs because LSETSTAT is not used.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161247",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:30.857Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.2,
-      "cve": "CVE-2026-161247",
-      "cwes": [
-        "CWE-362"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_6345f0611074cdcf990ad858",
-      "title": "In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, upload, or crossload.",
-      "summary": "In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, upload, or crossload.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161246",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:30.697Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.2,
-      "cve": "CVE-2026-161246",
-      "cwes": [
-        "CWE-279"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d4eb5003fb26d5d740823342",
-      "title": "In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall be treated as a directory.",
-      "summary": "In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall be treated as a directory.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161245",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:30.530Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161245",
-      "cwes": [
-        "CWE-843"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_54ad78cdd7aca90d691756cf",
-      "title": "ArangoDB is a native multi-model database for documents, graphs, and key-values.",
-      "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, the HTTP/2 request path buffers DATA frames without enforcing the per-request body-size limit used by HTTP/1.1, and authentication is deferred until the stream ends. An unauthenticated remote client can retain large bodies across streams and connections until the arangod process exhausts memory, causing a server-wide denial of service. This issue is fixed in version 3.12.12.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161203",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:27.943Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-161203",
-      "cwes": [
-        "CWE-770"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_491ce2f546e8a3c0f3eca332",
-      "title": "Typebot versions 2.26.0 prior to 3.21.0 contain a filter injection vulnerability in the NocoDB block's Search Records and Update Existing Record actions, where convertFilterToWhereClause()…",
-      "summary": "Typebot versions 2.26.0 prior to 3.21.0 contain a filter injection vulnerability in the NocoDB block's Search Records and Update Existing Record actions, where convertFilterToWhereClause() concatenates filter fields and values into the NocoDB where parameter without neutralizing NocoDB filter syntax. Unauthenticated remote attackers interacting with a published bot that uses a variable in a NocoDB block filter can supply an answer containing filter syntax to alter the query, causing the block to read or update records of the configured table that the filter was meant to exclude.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160786",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:20.790Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.3,
-      "cve": "CVE-2026-160786",
-      "cwes": [
-        "CWE-943"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cd4f2031ec4456a6af7dacde",
-      "title": "Mojo::DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea elements, allowing cross-site scripting through sanitized HTML.",
-      "summary": "Mojo::DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea elements, allowing cross-site scripting through sanitized HTML. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. Entities in these elements are decoded when the document is parsed, and the decoded text is written out unescaped. An escaped end tag such as \"\" becomes a real one, and the text after it becomes markup. An application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in the browser of a user.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160285",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:18.357Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.1,
-      "cve": "CVE-2026-160285",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_05d695e6b677d0533d746c39",
-      "title": "Mojo::DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comments or processing instructions.",
-      "summary": "Mojo::DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comments or processing instructions. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. For each \"<!--\" or \"<?\" the parser searches the rest of the document for the end of the token. When there is none it treats the \"<\" as text and repeats the search at the next one, in time quadratic in their number. An attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160284",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:18.243Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-160284",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cc9e44486c95f00f52cee657",
-      "title": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in deeply nested HTML.",
-      "summary": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in deeply nested HTML. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. Start tags such as li, dd, td and tr close an open element of the same kind. The search for it checks every ancestor up to the enclosing list or table, or to the root if there is none, so parsing takes time quadratic in the size of the document. An attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146564",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:08.237Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-146564",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_7d868f9dfc4695fcf70478f3",
-      "title": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against :nth-child, :has and sibling selectors.",
-      "summary": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against :nth-child, :has and sibling selectors. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. For selectors that depend on the position of an element, the list of its siblings is built again for every candidate. For \":has\" the descendants of every candidate are searched, and in nested elements these overlap. Both take time quadratic in the number of elements. An application that uses such a selector on HTML from an untrusted source can be blocked for seconds by a small document.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146563",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:08.127Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-146563",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d0692b9d582a0fd6ea3b50a6",
-      "title": "Mojo::Content::MultiPart versions before 9.55 for Perl allow memory exhaustion via multipart bodies with many small parts.",
-      "summary": "Mojo::Content::MultiPart versions before 9.55 for Perl allow memory exhaustion via multipart bodies with many small parts. Mojo::Content::MultiPart parses HTTP multipart content. An object is created and kept for each part, with no limit on their number. A body of many empty parts uses several times the memory of a body of the same size with one part. A remote client can use large amounts of memory in a server with a request below the default max_message_size, before it is routed.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146562",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:08.020Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-146562",
-      "cwes": [
-        "CWE-770"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_d77004849a02064087a9376c",
-      "title": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via deeply nested block elements.",
-      "summary": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via deeply nested block elements. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. A start tag of a block element such as div closes an open p element. To find one, the parser checks every ancestor of the current element, so parsing takes time quadratic in the nesting depth. An attacker who supplies HTML to an application that parses it can block the process for seconds with a document of less than 100 kilobytes.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146560",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:07.910Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-146560",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_ea7be0e51edaaf0f8e99563a",
-      "title": "Mojo::DOM versions from 9.51 before 9.55 for Perl allow CPU exhaustion via script, style, title and textarea elements in deeply nested HTML.",
-      "summary": "Mojo::DOM versions from 9.51 before 9.55 for Perl allow CPU exhaustion via script, style, title and textarea elements in deeply nested HTML. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. For each of these start tags the parser checks the ancestors of the element for svg and math elements. With many such tags inside deeply nested elements, parsing takes time quadratic in the size of the document. An attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146559",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:07.793Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-146559",
-      "cwes": [
-        "CWE-407"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_27e75c609f2deaef0a7c0b6f",
-      "title": "Mojo::UserAgent versions before 9.54 for Perl accept truncated responses as complete when the connection is closed early.",
-      "summary": "Mojo::UserAgent versions before 9.54 for Perl accept truncated responses as complete when the connection is closed early. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. A closed connection is only reported as an error if no status line has been received. A response cut short in the headers or the body is returned without an error, even if it is shorter than its Content-Length or its last chunk is missing. An attacker who can interrupt the connection, including one protected by TLS, can make an application use partial data as if it were complete.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136273",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:07.563Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-136273",
-      "cwes": [
-        "CWE-754"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_5ec9f777da77d8f80584a914",
-      "title": "Mojo::DOM versions before 9.51 for Perl do not end CDATA sections, processing instructions and DOCTYPE declarations where browsers do, allowing cross-site scripting through sanitized HTML.",
-      "summary": "Mojo::DOM versions before 9.51 for Perl do not end CDATA sections, processing instructions and DOCTYPE declarations where browsers do, allowing cross-site scripting through sanitized HTML. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. In HTML documents these tokens are read up to a terminator such as \"]]>\" and written out unchanged. Browsers end them at the first \">\", so the text after it is markup to a browser but not to Mojo::DOM. An application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110277",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:07.453Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.1,
-      "cve": "CVE-2026-110277",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3a9545e5974856c456413848",
-      "title": "Mojo::DOM versions before 9.51 for Perl write the content of style and script elements unescaped where browsers read it as markup, allowing cross-site scripting through sanitized HTML.",
-      "summary": "Mojo::DOM versions before 9.51 for Perl write the content of style and script elements unescaped where browsers read it as markup, allowing cross-site scripting through sanitized HTML. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. The content of these elements is stored as raw text and never escaped. Browsers parse it as markup inside svg and math elements, and also after strip has removed the surrounding style or script element. An application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110276",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:07.350Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6.1,
-      "cve": "CVE-2026-110276",
-      "cwes": [
-        "CWE-79"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_024ff1740283564c0e17b995",
-      "title": "Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte.",
-      "summary": "Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte. Mojolicious::Static serves static files for Mojolicious applications. For \"Range: bytes=0-0\" the response declares a length of 1. Mojo::Asset::Memory treats an end offset of 0 as no limit, so the whole asset is sent. Only assets held in memory are affected, such as files in the DATA section of an application. A reverse proxy that reuses the connection may read the additional data as the response to the request of another client.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110274",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:07.237Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 7.5,
-      "cve": "CVE-2026-110274",
-      "cwes": [
-        "CWE-444"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3011000ac1a6d9ece48395d2",
-      "title": "Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake.",
-      "summary": "Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake. Mojo::Server::Daemon is a non-blocking HTTP and WebSocket server. Data that arrives with the handshake request is parsed as a new HTTP request, which replaces the WebSocket as the transaction of the connection. The WebSocket is then not closed when the connection ends. A remote client can make an application that frees resources in a finish handler keep them for every such connection.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110271",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T21:18:07.110Z",
-      "dateAdded": null,
-      "severity": "critical",
-      "cvss": 9.1,
-      "cve": "CVE-2026-110271",
-      "cwes": [
-        "CWE-404"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_fe296c420d280edfda3de3a9",
-      "title": "Validator has remote code execution in the checker service through request-supplied schemas",
-      "summary": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared…",
-      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
-      "source": "github-advisories",
-      "sourceName": "GitHub Security Advisories",
-      "sources": [
-        "cisa-kev",
-        "nvd-recent",
-        "github-advisories"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:30:37.000Z",
-      "dateAdded": "2026-12-29T00:00:00.000Z",
-      "severity": "critical",
-      "cvss": 9.8,
-      "cve": "CVE-2026-161211",
-      "cwes": [
-        "CWE-73",
-        "CWE-94"
-      ],
-      "affected": [
-        {
-          "vendor": "Validator",
-          "product": "Nu.Validator",
-          "versions": [],
-          "fixedIn": [],
-          "ecosystem": null
-        },
-        {
-          "vendor": "validator",
-          "product": "the_nu_html_checker",
-          "versions": [
-            "< 26.12.22"
-          ],
-          "fixedIn": [],
-          "ecosystem": null
-        },
-        {
-          "vendor": null,
-          "product": "nu.validator:validator",
-          "versions": [
-            "<= 26.12.12"
-          ],
-          "fixedIn": [],
-          "ecosystem": "maven"
-        },
-        {
-          "vendor": null,
-          "product": "vnu-jar",
-          "versions": [
-            "< 26.12.22"
-          ],
-          "fixedIn": [
-            "26.12.22"
-          ],
-          "ecosystem": "npm"
-        }
-      ],
-      "activelyExploited": true,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2027-01-01T00:00:00.000Z",
-      "stale": false
-    },
-    {
-      "id": "sw_347dc7f71d1fc35ebdb692ad",
-      "title": "In sftp in OpenSSH before 10.7, process_get is passed the server-expanded pathname instead of the client filename.",
-      "summary": "In sftp in OpenSSH before 10.7, process_get is passed the server-expanded pathname instead of the client filename.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161244",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:48.827Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-161244",
-      "cwes": [
-        "CWE-669"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_b4cd7865d3e97dec64110eed",
-      "title": "sftp in OpenSSH before 10.7 omits escaping of certain characters such as { and } in the globbing and tab-completion implementations.",
-      "summary": "sftp in OpenSSH before 10.7 omits escaping of certain characters such as { and } in the globbing and tab-completion implementations.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161243",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:48.593Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161243",
-      "cwes": [
-        "CWE-116"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_15b899a52e15bd9f87f62fb3",
-      "title": "makeargv in sftp in OpenSSH before 10.7, when tab completion is used, has a stack-based buffer overflow.",
-      "summary": "makeargv in sftp in OpenSSH before 10.7, when tab completion is used, has a stack-based buffer overflow.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161242",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:48.397Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6,
-      "cve": "CVE-2026-161242",
-      "cwes": [
-        "CWE-121"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e898635a5f9766632b788642",
-      "title": "scp in OpenSSH before 10.7 on the Cygwin platform mishandles a backslash character in a received filename.",
-      "summary": "scp in OpenSSH before 10.7 on the Cygwin platform mishandles a backslash character in a received filename.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161241",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:48.170Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-161241",
-      "cwes": [
-        "CWE-150"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_a014a0cd49cb38c012b61e6c",
-      "title": "scp in OpenSSH before 10.7 mishandles recursive filename filtering at the top level.",
-      "summary": "scp in OpenSSH before 10.7 mishandles recursive filename filtering at the top level.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161240",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:47.940Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161240",
-      "cwes": [
-        "CWE-674"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0491fd64ff60b3399f454130",
-      "title": "scp in OpenSSH before 10.7, when -O is used, sometimes does not keep protocol control records intact in the case of a newline or long error message.",
-      "summary": "scp in OpenSSH before 10.7, when -O is used, sometimes does not keep protocol control records intact in the case of a newline or long error message.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161239",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:47.620Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161239",
-      "cwes": [
-        "CWE-754"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0d2a7851642e9edf680fcd5a",
-      "title": "scp in OpenSSH before 10.7 mishandles ~user expansion and related escaping.",
-      "summary": "scp in OpenSSH before 10.7 mishandles ~user expansion and related escaping.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161238",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:47.430Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161238",
-      "cwes": [
-        "CWE-669"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_0729b827db1f3768138d1700",
-      "title": "OpenSSH before 10.7 can insert unexpected characters, for example newlines, into certain string data such as log entries.",
-      "summary": "OpenSSH before 10.7 can insert unexpected characters, for example newlines, into certain string data such as log entries.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161236",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:47.263Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.7,
-      "cve": "CVE-2026-161236",
-      "cwes": [
-        "CWE-93"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_e8fcd8d77991fb502b30c356",
-      "title": "ssh in OpenSSH before 10.7 allows use of unexpected hostname case to evade a CNAME pattern that should have denied a hostname.",
-      "summary": "ssh in OpenSSH before 10.7 allows use of unexpected hostname case to evade a CNAME pattern that should have denied a hostname.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161235",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:47.093Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161235",
-      "cwes": [
-        "CWE-178"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_cc384fc9ee7994a3172fb069",
-      "title": "xauth in ssh in OpenSSH before 10.7 can sometimes exhibit fail-open behavior because ForwardX11Timeout=0 is mishandled.",
-      "summary": "xauth in ssh in OpenSSH before 10.7 can sometimes exhibit fail-open behavior because ForwardX11Timeout=0 is mishandled.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161234",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:46.923Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 4.2,
-      "cve": "CVE-2026-161234",
-      "cwes": [
-        "CWE-636"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c7ee8e03831e443f875fc808",
-      "title": "AddKeysToAgent in ssh in OpenSSH before 10.7 can overwrite key data for a constrained key that is already in an agent.",
-      "summary": "AddKeysToAgent in ssh in OpenSSH before 10.7 can overwrite key data for a constrained key that is already in an agent.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161231",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:46.763Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161231",
-      "cwes": [
-        "CWE-669"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9adf8a255c04ddc1d1704c5d",
-      "title": "ssh in OpenSSH before 10.7 allows forwarding permissions to persist after a failed dynamic remote forward (with -R).",
-      "summary": "ssh in OpenSSH before 10.7 allows forwarding permissions to persist after a failed dynamic remote forward (with -R).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161230",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:46.600Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161230",
-      "cwes": [
-        "CWE-669"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_c9f1a02114aa588455f0e9a0",
-      "title": "ssh in OpenSSH before 10.7, in certain ambiguous configurations, can encounter a ControlPath multiplexing collision because of challenges in parsing the ProxyJump data format.",
-      "summary": "ssh in OpenSSH before 10.7, in certain ambiguous configurations, can encounter a ControlPath multiplexing collision because of challenges in parsing the ProxyJump data format.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161229",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:46.437Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 2.6,
-      "cve": "CVE-2026-161229",
-      "cwes": [
-        "CWE-573"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_765c02a75de55fe877cd6e53",
-      "title": "ssh in OpenSSH before 10.7 proceeds unsafely in certain StrictHostKeyChecking=no scenarios such as -O proxy.",
-      "summary": "ssh in OpenSSH before 10.7 proceeds unsafely in certain StrictHostKeyChecking=no scenarios such as -O proxy.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161218",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:46.270Z",
-      "dateAdded": null,
-      "severity": "low",
-      "cvss": 3.1,
-      "cve": "CVE-2026-161218",
-      "cwes": [
-        "CWE-290"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_f6509a1d3f8492f011f2a9e7",
-      "title": "DStarRepeater prior to commit 0a6760d contains an infinite loop vulnerability in the repeater threads' network frame processing and in CSplitController::processAMBE(), where…",
-      "summary": "DStarRepeater prior to commit 0a6760d contains an infinite loop vulnerability in the repeater threads' network frame processing and in CSplitController::processAMBE(), where CRepeaterProtocolHandler::readData() and CGatewayProtocolHandler::readData() accept a voice frame sequence number from 21 to 31 without checking it against the D-Star range of 0 to 20, so the loop that counts missing frames forward from the expected number never reaches it. Unauthenticated remote attackers who know the repeater's callsign can send a single D-Star transmission through the gateway with an out-of-range…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160785",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:42.570Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.7,
-      "cve": "CVE-2026-160785",
-      "cwes": [
-        "CWE-835"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_afdd2502d049f0101276140a",
-      "title": "NXDNGateway prior to commit 8923086, including 1.0, contains a stack-based buffer overflow vulnerability in CGPSHandler::processIcom(), which formats the position from a received $GPRMC sentence with…",
-      "summary": "NXDNGateway prior to commit 8923086, including 1.0, contains a stack-based buffer overflow vulnerability in CGPSHandler::processIcom(), which formats the position from a received $GPRMC sentence with sprintf() into a 300-byte stack buffer without bounding the output length. Unauthenticated attackers within radio range of the repeater can transmit an NXDN data call carrying a GPRMC sentence with out-of-range latitude and longitude values to overflow the buffer and crash NXDNGateway, causing a denial of service. Only deployments with [APRS] Enable=1 are affected.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160784",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:42.400Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6,
-      "cve": "CVE-2026-160784",
-      "cwes": [
-        "CWE-121"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_3bb048fd5c28674440693cde",
-      "title": "NXDNGateway prior to commit 8923086, including 1.0, contains a heap-based buffer overflow vulnerability in CGPSHandler::processData(), which appends 20 bytes per NXDN data-call frame to a 320-byte…",
-      "summary": "NXDNGateway prior to commit 8923086, including 1.0, contains a heap-based buffer overflow vulnerability in CGPSHandler::processData(), which appends 20 bytes per NXDN data-call frame to a 320-byte heap buffer without checking the accumulated length. Unauthenticated attackers within radio range of the repeater can transmit an NXDN data call of 17 or more frames to write past the end of the buffer and crash NXDNGateway, causing a denial of service. Only deployments with [APRS] Enable=1 are affected.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160783",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:42.230Z",
-      "dateAdded": null,
-      "severity": "medium",
-      "cvss": 6,
-      "cve": "CVE-2026-160783",
-      "cwes": [
-        "CWE-122"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
-    },
-    {
-      "id": "sw_9eba455765abd18f89e7da5d",
-      "title": "NXDNGateway prior to commit 8923086, including 1.0, contains an integer underflow vulnerability in CKenwoodNetwork::readRTP() and CKenwoodNetwork::readRTCP(), which accept any datagram with a…",
-      "summary": "NXDNGateway prior to commit 8923086, including 1.0, contains an integer underflow vulnerability in CKenwoodNetwork::readRTP() and CKenwoodNetwork::readRTCP(), which accept any datagram with a positive length and then copy length - 12 bytes, so a datagram shorter than the 12-byte header wraps the copy size to nearly 4 GB. Unauthenticated remote attackers who can send a UDP datagram carrying the Kenwood repeater's source IP address to the RTP or RTCP port can crash NXDNGateway with a single 1 to 11 byte packet, causing a denial of service. Only deployments with RptProtocol=Kenwood are affected.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160782",
-      "source": "nvd-recent",
-      "sourceName": "NVD (recent CVEs)",
-      "sources": [
-        "nvd-recent"
-      ],
-      "kind": "vulnerability",
-      "published": "2026-12-28T20:19:42.047Z",
-      "dateAdded": null,
-      "severity": "high",
-      "cvss": 8.2,
-      "cve": "CVE-2026-160782",
-      "cwes": [
-        "CWE-125",
-        "CWE-191"
-      ],
-      "affected": [],
-      "activelyExploited": false,
-      "action": null,
-      "dueDate": null
     }
   ],
   "stats": {
@@ -25623,7 +25587,7 @@
       },
       "krebs": {
         "ok": true,
-        "items": 4
+        "items": 3
       },
       "securityweek": {
         "ok": true,
@@ -25634,6 +25598,6 @@
         "items": 10
       }
     },
-    "durationMs": 10748
+    "durationMs": 10928
   }
 }
